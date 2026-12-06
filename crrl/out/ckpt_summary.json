@@ -1,0 +1,241 @@
+{
+ "top_keys": [
+  "cfg",
+  "kind",
+  "model",
+  "step"
+ ],
+ "step": 724051358,
+ "kind": "ppo",
+ "n_tensors": 285,
+ "n_params": 35386365,
+ "dtypes": [
+  "torch.float32",
+  "torch.int64"
+ ],
+ "noop_bias": 1.8971199989318848,
+ "buffers_like": [
+  "stem.1.running_mean",
+  "stem.1.running_var",
+  "stem.1.num_batches_tracked",
+  "down.1.running_mean"
+ ],
+ "ext_keys": [
+  "ext_ab.weight",
+  "ext_extra.weight",
+  "ext_hand.weight",
+  "ext_opp.weight",
+  "ext_ent.weight"
+ ],
+ "priv_keys": [
+  "priv_mlp.0.weight",
+  "priv_mlp.0.bias",
+  "priv_mlp.2.weight",
+  "priv_mlp.2.bias",
+  "priv_value_head.0.weight",
+  "priv_value_head.0.bias"
+ ],
+ "cfg": {
+  "seed": 1,
+  "paths": {
+   "engine_base": "re/snap/base_1019",
+   "logic_dir": "auto",
+   "assets": "cr_ai/assets",
+   "deck": "cr_ai/configs/deck_graveyard.yaml",
+   "deck_pool": "cr_ai/configs/deck_pool_mix.yaml",
+   "replays": "data/il_replay",
+   "runs": "runs"
+  },
+  "engine": {
+   "backend": "c",
+   "king_level": 16,
+   "card_level": 16,
+   "tower_level": 16,
+   "tower_troop": "tower-princess"
+  },
+  "env": {
+   "frame_skip": 5,
+   "max_ticks": 6000,
+   "min_deploy_tick": 90,
+   "deploy_delay_ticks": 20,
+   "grid_w": 18,
+   "grid_h": 32,
+   "max_abilities": 2,
+   "regulation_ticks": 3600,
+   "double_elixir_tick": 2400,
+   "triple_elixir_tick": 4800,
+   "elixir_per_tick": [
+    0.0178,
+    0.0357,
+    0.0537
+   ],
+   "start_elixir": 6.0,
+   "elixir_max": 10.0
+  },
+  "latency": {
+   "d_act_steps": [
+    0
+   ],
+   "d_obs_steps": [
+    0
+   ]
+  },
+  "reward": {
+   "win": 1.0,
+   "shaping_scale": 0.3,
+   "princess_w": 0.25,
+   "king_w": 0.5,
+   "shaping_c_start": 0.0,
+   "shaping_c_end": 0.0,
+   "shaping_anneal_steps": 100000000,
+   "gamma": 0.9995,
+   "overflow_penalty": 0.0005
+  },
+  "obs": {
+   "max_units": 128,
+   "speed_norm": 100.0,
+   "deploy_norm_ms": 1000.0,
+   "count_norm": 4.0,
+   "wait_norm_s": 10.0,
+   "since_norm_s": 30.0,
+   "show_effects": true,
+   "king_shots": true,
+   "ext": false
+  },
+  "vec_env": {
+   "workers": 8,
+   "priority": "idle",
+   "omp_threads": 1
+  },
+  "model": {
+   "channels": 192,
+   "skip_channels": 64,
+   "res_blocks": 8,
+   "hidden": 1536,
+   "place_res_blocks": 4,
+   "place_film_full": true,
+   "deck_pool": "mlp",
+   "hand_slot": "next",
+   "entity": true,
+   "entity_dim": 64,
+   "entity_layers": 4,
+   "entity_grid_channels": 32,
+   "ln": false,
+   "head_hidden": 256,
+   "exit_channels": 128,
+   "grid_dim": 512,
+   "obs_ext": true,
+   "priv_value": true,
+   "value_prior": 0.5,
+   "value_prior_reg": [
+    1.35,
+    -0.6,
+    4.1,
+    1.0,
+    0.25,
+    -0.9
+   ],
+   "value_prior_ot": [
+    2.8,
+    1.2,
+    0.5
+   ]
+  },
+  "ppo": {
+   "bc_ckpt": "runs/bc_v2_ft3/bc_final.pt",
+   "init_ckpt": null,
+   "workers": 28,
+   "actors": 2,
+   "actor_threads": null,
+   "steps_per_env": 1536,
+   "seq_len": 256,
+   "epochs": 1,
+   "minibatches": 4,
+   "micro_batches": 16,
+   "gamma": 0.9995,
+   "gae_lambda": 0.97,
+   "policy_lambda": 0.95,
+   "clip": 0.2,
+   "lr": 0.0001,
+   "lr_decay_steps": 200000000,
+   "lr_floor": 0.1,
+   "vf_coef": 0.5,
+   "ent_card": 0.005,
+   "ent_place": 0.002,
+   "kl_bc_start": 0.2,
+   "kl_bc_end": 0.02,
+   "kl_bc_anneal_steps": 50000000,
+   "ab_floor": 0.0,
+   "ab_floor_hold_until": 0,
+   "ab_floor_until": 0,
+   "bc_ref_every": 1,
+   "grad_clip": 0.5,
+   "noise_lambdas": [
+    0.9,
+    0.95,
+    0.97
+   ],
+   "noise_lambda_every": 4,
+   "critic_warmup_steps": 1000000,
+   "critic_rewarm_until": 550165650,
+   "critic_warmup_lr": 0.0003,
+   "forget_bias": -4.0,
+   "total_steps": 735432210,
+   "ckpt_every_updates": 10,
+   "snapshot_every_steps": 1000000,
+   "eval_every_steps": 8000000,
+   "eval_games": 100,
+   "eval_workers": 6,
+   "max_actor_restarts": 5,
+   "actor_restart_wait": 20,
+   "ready_timeout": 600,
+   "eval_suite": "bc_pool,pool:bc_pool",
+   "gauntlet_every_steps": 0,
+   "gauntlet_games": 100,
+   "gauntlet_examiners": "cr_ai/configs/examiners_v2.yaml"
+  },
+  "league": {
+   "mode": "league",
+   "opponents": {
+    "self": 0.8,
+    "hist": 0.2,
+    "bc": 0,
+    "rule": 0
+   },
+   "opp_main_prob": 0.0,
+   "hist_slots": 4,
+   "hist_games_per_snap": 4,
+   "agent_main_prob": 0.3,
+   "self_opp_weight": 0.5,
+   "max_snapshots": 50,
+   "recent_snapshots": 30,
+   "old_snapshots": 20,
+   "seed_snapshots": "ppo_v2/ppo_step*.pt",
+   "seed_elo": {
+    "0": -41,
+    "4015872": -48,
+    "8757504": 23,
+    "13547520": 189,
+    "18289152": 140,
+    "23030784": 207,
+    "27530496": 214,
+    "32126976": 259,
+    "36626688": 232,
+    "40981248": 294,
+    "45335808": 253
+   },
+   "init_elo": 253,
+   "pfsp_floor": 0.01,
+   "stat_decay": 0.995,
+   "elo_k": 4.0,
+   "deck_pfsp": 0.5
+  }
+ },
+ "ext_absmax": {
+  "ext_ab.weight": 0.0013548171846196055,
+  "ext_extra.weight": 0.0020099959801882505,
+  "ext_hand.weight": 0.009470743127167225,
+  "ext_opp.weight": 0.0024496635887771845,
+  "ext_ent.weight": 0.0013889380497857928
+ }
+}

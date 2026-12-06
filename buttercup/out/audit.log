@@ -1,0 +1,18 @@
+{"seed": 9100, "buttercup_seat": 0, "decks": [27, 50], "winner": 0, "stats": {"decisions": 737, "model_calls": 535, "plays": 24, "abilities": 0, "given_plays": 24, "given_abilities": 0, "leak_elixir": 0.0, "ticks": 3680, "p_play_sum": 19.997749972690507, "no_legal": 202, "unknown_units": 0}}
+{"seed": 9101, "buttercup_seat": 1, "decks": [100, 194], "winner": 1, "stats": {"decisions": 702, "model_calls": 303, "plays": 23, "abilities": 0, "given_plays": 23, "given_abilities": 0, "leak_elixir": 0.625, "ticks": 3505, "p_play_sum": 25.85789309814378, "no_legal": 399, "unknown_units": 0}}
+{"seed": 9102, "buttercup_seat": 0, "decks": [26, 190], "winner": 0, "stats": {"decisions": 737, "model_calls": 500, "plays": 24, "abilities": 0, "given_plays": 24, "given_abilities": 0, "leak_elixir": 2.589285714285714, "ticks": 3680, "p_play_sum": 27.61231718007668, "no_legal": 237, "unknown_units": 0}}
+{"seed": 9103, "buttercup_seat": 1, "decks": [159, 121], "winner": 1, "stats": {"decisions": 737, "model_calls": 534, "plays": 24, "abilities": 0, "given_plays": 24, "given_abilities": 0, "leak_elixir": 1.785714285714285, "ticks": 3680, "p_play_sum": 28.364505201840203, "no_legal": 203, "unknown_units": 0}}
+{
+ "decisions": 2913,
+ "model_calls": 1872,
+ "input_mismatch": 0,
+ "action_mismatch": 0,
+ "plays_given": 95,
+ "play_masked": 0,
+ "play_refused": 0,
+ "pending_point_mismatch": 0,
+ "fields_differing": {},
+ "pending_max_offset_units": 1,
+ "pending_point_ok": 95,
+ "pending_offset_nonzero": 41
+}

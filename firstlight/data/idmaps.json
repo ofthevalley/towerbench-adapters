@@ -1,0 +1,9799 @@
+{
+"ability": {
+"26000000": {
+"ability_id": "Knight_hero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000002": {
+"ability_id": "GoblinHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": false
+},
+"26000003": {
+"ability_id": "GiantHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000006": {
+"ability_id": "BalloonHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000011": {
+"ability_id": "ValkyrieHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 3.0,
+"hero": false
+},
+"26000014": {
+"ability_id": "Musketeer_hero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 3.0,
+"hero": false
+},
+"26000017": {
+"ability_id": "WizardHeroAbility",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": false
+},
+"26000018": {
+"ability_id": "MiniPekkHeroAbility",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": false
+},
+"26000023": {
+"ability_id": "IceWizardHero_ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000027": {
+"ability_id": "DarkPrinceHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 3.0,
+"hero": false
+},
+"26000034": {
+"ability_id": "BowlerHeroAbility",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000038": {
+"ability_id": "IceGolemiteHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000039": {
+"ability_id": "MegaMinion_Teleport_Ability",
+"charges": 1,
+"cooldown_ms": 1000,
+"cost": 2.0,
+"hero": false
+},
+"26000042": {
+"ability_id": "ElectroWizardHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000062": {
+"ability_id": "EliteArcherHero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": false
+},
+"26000065": {
+"ability_id": "MightyMinerLaneSwitch",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": true
+},
+"26000069": {
+"ability_id": "SkeletonKing",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": true
+},
+"26000072": {
+"ability_id": "ArcherQueenRapid",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": true
+},
+"26000074": {
+"ability_id": "GoldenKnightChain",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": true
+},
+"26000077": {
+"ability_id": "Deflect",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": true
+},
+"26000093": {
+"ability_id": "ChampGuardianAbility",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 3.0,
+"hero": true
+},
+"26000099": {
+"ability_id": "goblinstein_ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 2.0,
+"hero": true
+},
+"26000102": {
+"ability_id": "BerserkerHeroAbility",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 3.0,
+"hero": false
+},
+"26000103": {
+"ability_id": "BossBandit_ability",
+"charges": 2,
+"cooldown_ms": 3000,
+"cost": 1.0,
+"hero": true
+},
+"27000009": {
+"ability_id": "Tombstone_hero_Ability",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 5.0,
+"hero": false
+},
+"28000015": {
+"ability_id": "BarbLogHeroAbility",
+"charges": 1,
+"cooldown_ms": null,
+"cost": 1.0,
+"hero": false
+}
+},
+"buff": {
+"ArcherQueenRapid": 9000034,
+"AxeMan_crazy_1_tornado": 628653024,
+"BabyDragon_EV1_wind_buff_negative": 2428333743,
+"BabyDragon_EV1_wind_buff_positive": 3433981347,
+"Barbarian_EVO_Rage": 143000001,
+"BatsEV1_Heal": 143000005,
+"BattleHealerAll": 9000038,
+"BattleHealerSelf": 9000036,
+"BattleHealerSpawnBuff": 9000032,
+"BattleHealer_crazy_2_BUFF": 21227600,
+"Berserk_Rage": 2741340854,
+"BerserkerHero_buff": 841002743,
+"Berserker_crazy_1_Heal": 2206049554,
+"BlowdartPoisonBuff": 1508843548,
+"BolaSnare": 9000015,
+"BolaSnare_crazy_1": 2290940711,
+"BolaSnare_crazy_2": 2307718330,
+"BossBandit_ability_buff": 3636674466,
+"BowlerHero_ability_buff": 2169370302,
+"BushInvisibility": 2598058465,
+"Cannon_EV1_barrage_damage_buff": 3979700331,
+"ChefTower_increase_level_buff": 3181413909,
+"Clone": 9000006,
+"ContinueFreeze": 9000023,
+"DarkElixirBuff": 9000046,
+"DropBomb": 9000029,
+"DummyCollisionBoostEpic": 9000027,
+"Earthquake": 9000013,
+"Earthquake_crazy2_buff": 481475833,
+"ElectroGiantZapFreeze": 9000024,
+"ElectroGiant_EV1_Pulse_Debuff": 3021197,
+"ElectroGiant_crazy_1_tornado_buff": 2243219435,
+"ElectroWizardHero_Ability_Buff": 2458410394,
+"ElectroWizardHero_Recovery_Buff": 2066430885,
+"ElectroWizardHero_Recovery_Root_Buff": 780096648,
+"EliteArcherHero_Ability_Buff": 3551419423,
+"Event_Berserk_OnStartBuff": 1456532256,
+"Event_Freeze": 3989602366,
+"Event_FreezeTimer": 3273701983,
+"Event_Global_VoodooCurse": 9000061,
+"Event_LoveBuff": 4224257620,
+"Event_increase_level_buff": 1781893132,
+"FireballProjectile": 9000028,
+"FirecrackerFireworks_EV1": 143000002,
+"Fisherman_crazy_4_incapacitate_target": 3891548165,
+"Freeze": 9000001,
+"GhostInvisibility": 4203217716,
+"Ghost_EV1_Invisibility": 1988136752,
+"Ghost_EV1_Summon_Invisibility": 2132882366,
+"GiantHero_Slap_Stun": 1310345289,
+"GoblinCage_EV1_incapacitate_target": 2141322421,
+"GoblinCurse": 195008827,
+"GoblinCurseDamage": 2203678362,
+"GoblinCurseDamage_1": 3168120938,
+"GoblinCurseDamage_2": 3151343319,
+"GoblinCurseDamage_3": 3134565700,
+"GoblinCurseFoe": 9000018,
+"GoblinCurseFriend": 9000016,
+"GoblinCurse_1": 3478616679,
+"GoblinCurse_2": 3495394298,
+"GoblinCurse_3": 3512171917,
+"GoblinDemolisher_ResetTargetBuff": 3263358259,
+"GoblinDemolisher_ResetTargetBuff_1": 752737903,
+"GoblinDemolisher_ResetTargetBuff_2": 769515522,
+"GoblinHero_Last_To_Fall_Override_Effect_Buff": 3638022401,
+"GoldenKnightCharge": 9000017,
+"Golem_crazy_1_shield_buff": 2764112210,
+"GrowthBoost": 9000025,
+"Heal": 9000007,
+"HealModeHeal": 9000040,
+"HealSpiritBuff": 9000030,
+"HeroWizardNoMove": 3261942469,
+"Hunter_EV1_bear_trap_snare_large": 3588250062,
+"Hunter_EV1_bear_trap_snare_medium": 549368524,
+"Hunter_EV1_bear_trap_snare_no_effect": 2180748724,
+"Hunter_EV1_bear_trap_snare_small": 3452248914,
+"Hunter_crazy_2_Invisibility": 495282289,
+"IceGolemiteHero_Slow_Buff_Base": 501685361,
+"IceGolemiteHero_Slow_Buff_Large": 3763506163,
+"IceGolemiteHero_Slow_Buff_Medium": 2624462219,
+"IceGolemiteHero_Slow_Buff_Small": 3543190603,
+"IceGolemiteHero_Slow_Buff_Tower": 2931868889,
+"IceSpirits_Target_EV1": 3638384568,
+"IceWizardCold": 9000012,
+"IceWizardHeroCold": 2284422054,
+"IceWizardHeroSlow": 3499778881,
+"IceWizardHero_FreezeBuff": 2914410171,
+"IceWizardHero_FreezeBuff_dummy": 2617692512,
+"IceWizardHero_SlowBuff": 994553349,
+"IceWizardSlowDown": 9000003,
+"IgnoreBarrel": 3419469910,
+"ImmuneToWeakPushback": 387862703,
+"Invisibility": 9000009,
+"InvisibilityRemoveOnAttack": 9000019,
+"InvisibilityTemp": 9000045,
+"JumpHack_Ignore_Pushback_Buff": 2523220774,
+"KingTower_CrazyArena": 1403077337,
+"KingTower_CrazyArena_Buff": 1793533575,
+"Knight_Fortify_EV1": 143000003,
+"Knight_crazy_2_stun": 4272321527,
+"Knight_crazy_3_curse": 1577150548,
+"Knight_hero_AbilitySelfBuff": 93293732,
+"Knight_hero_IsTauntedBuff": 1667638521,
+"LevelUp": 9000020,
+"Lightning_crazy2_slow_buff": 2880762142,
+"Lightning_crazy3_register_buff": 2223538569,
+"LittlePrinceLvl1": 2778511204,
+"LittlePrinceLvlMax": 323382977,
+"LoveCharm": 1955287055,
+"MegaMinionHeroBuffForBots": 2912964542,
+"MegaMinion_crazy_2_buff": 3632976205,
+"MegaMinion_crazy_3_invisible": 65737816,
+"MegaMinion_hero_Damage_Buff": 3335868329,
+"MiniPekkaHero_buff_for_tag": 3002037164,
+"MinionHorde_EV1_GhostBuff": 3604381780,
+"MinionHorde_EV1_Reapply_Shadow_Buff": 1451423734,
+"MysteryBuff_DeathSpawn_Bomb": 9000064,
+"MysteryBuff_DeathSpawn_Skeleton": 9000055,
+"MysteryBuff_DeathSpawn_Wallbreaker": 9000065,
+"MysteryBuff_DoubleBrawler": 1745352259,
+"MysteryBuff_Heal": 9000059,
+"MysteryBuff_Invisibility": 9000060,
+"MysteryBuff_Poison": 3941849001,
+"MysteryBuff_Projectile_Axeman": 9000058,
+"MysteryBuff_Projectile_BlowDartGoblin": 1433422533,
+"MysteryBuff_Projectile_BombTower": 9000054,
+"MysteryBuff_Projectile_Bomber": 9000053,
+"MysteryBuff_Projectile_SkeletonDragon": 9000056,
+"MysteryBuff_Projectile_SpearGoblin": 4248240435,
+"MysteryBuff_Projectile_Witch": 9000052,
+"MysteryBuff_Spawn_Hog": 9000057,
+"MysteryBuff_Spawn_Skeleton": 9000051,
+"MysteryBuff_ZapFreeze": 3275137455,
+"NOTINUSEBUFF7": 427242469,
+"NOTINUSEBUFF8": 444020088,
+"NOTINUSEBUFF9": 460797707,
+"Neutral_Rage": 9000031,
+"PancakesCurse": 9000035,
+"PekkaEV1_HealMax": 3434482317,
+"PekkaEV1_HealMed": 3769343149,
+"PekkaEV1_HealMin": 3064094771,
+"Poison": 9000002,
+"PoisonModePoison": 9000011,
+"Poison_buff_crazy2_2": 3582405921,
+"Poison_buff_crazy2_3": 3565628302,
+"Poison_buff_crazy2_4": 3615961159,
+"Poison_buff_crazy2_5": 3599183540,
+"Poison_buff_crazy2_6": 3649516397,
+"Poison_buff_crazy2_7": 3632738778,
+"Poison_buff_crazy2_8": 3414629731,
+"Poison_buff_crazy3": 2743218559,
+"PrinceRageBuff1": 9000048,
+"PrinceRageBuff2": 9000049,
+"PrinceRageBuff3": 9000050,
+"PrincessTower_CrazyArena": 19793033,
+"PrincessTower_CrazyArena_Buff": 2061441367,
+"Rage": 9000000,
+"RageBarbarianEvoGhostForeverInvisibleBuff": 862922673,
+"RageBarbarianEvoGhostLifeControllerBuff": 1394962325,
+"RageDummyBuff": 2778964406,
+"RageModeRage": 9000010,
+"RamRider_crazy_1_snare_large": 46669444,
+"RamRider_crazy_1_snare_medium": 2289170406,
+"RamRider_crazy_1_snare_no_effect": 1714434122,
+"RamRider_crazy_1_snare_small": 3450114972,
+"RamRider_crazy_2_snare_large": 462958281,
+"RamRider_crazy_2_snare_medium": 4078945797,
+"RamRider_crazy_2_snare_no_effect": 600577979,
+"RamRider_crazy_2_snare_small": 45974061,
+"RecruitsCharge_EV1": 143000004,
+"RegenT": 9000047,
+"ShieldBoost": 9000026,
+"ShieldBoostMonk": 9000022,
+"SkeletonArmy_EV1_Spectral_Invisibility_Buff": 1475614006,
+"SkeletonCurseFoe": 9000063,
+"SkeletonCurseFriend": 9000062,
+"SkeletonDuplication_EV1": 143000000,
+"Stun": 9000008,
+"SuperArcherTornado": 9000033,
+"SuperEliteArcherCharm": 9000014,
+"SuperHogJumpCharge": 9000043,
+"SuperKnight_ShieldBuff": 1283373187,
+"SuperKnight_ShieldBuff_other": 2093075382,
+"SuperMiniPekkaPancakesHeal": 9000042,
+"SuperRage": 9000039,
+"Tesla_EV1_WithDamage": 239689206,
+"ThreeMusketeers_crazy_1_target_buff": 2613881686,
+"ThreeMusketeers_crazy_2_buff_1": 1541820877,
+"ThreeMusketeers_crazy_2_buff_2": 1491488020,
+"Tombstone_hero_Monster_NoAttacksBuff": 2318134927,
+"Tombstone_hero_Monster_StandStillBuff": 607335421,
+"Tornado": 9000005,
+"Tornado_crazy2_buff": 4144055361,
+"TripleDamage": 9000021,
+"ValkyrieHero_AttackChain": 487153463,
+"ValkyrieHero_Charge": 2127091678,
+"ValkyrieHero_Damage_Reduction_Buff": 3323041387,
+"ValkyrieHero_Forbid_Attack_After_Whirlwind_Buff": 3788843891,
+"Valkyrie_MiniTornado_EV1_BUFF": 3494296693,
+"Valkyrie_NotPushed_BUF": 851182504,
+"Valkyrie_crazy_3_Momentum_100": 1302246328,
+"Valkyrie_crazy_3_Momentum_33": 1308166231,
+"Valkyrie_crazy_3_Momentum_66": 3406104081,
+"Vines_Trap_Snare_Base": 3898303697,
+"Vines_Trap_Snare_Base_1": 3917756257,
+"Vines_Trap_Snare_Base_2": 3867423400,
+"Vines_Trap_Snare_Base_3": 3884201019,
+"Vines_Trap_Snare_Large": 1679448531,
+"Vines_Trap_Snare_Large_1": 160651983,
+"Vines_Trap_Snare_Large_2": 177429602,
+"Vines_Trap_Snare_Large_3": 194207221,
+"Vines_Trap_Snare_Medium": 1971544043,
+"Vines_Trap_Snare_Medium_1": 1457922967,
+"Vines_Trap_Snare_Medium_2": 1474700586,
+"Vines_Trap_Snare_Medium_3": 1491478205,
+"Vines_Trap_Snare_No_Effect": 2616709981,
+"Vines_Trap_Snare_No_Effect_1": 4130891829,
+"Vines_Trap_Snare_No_Effect_2": 4080558972,
+"Vines_Trap_Snare_No_Effect_3": 4097336591,
+"Vines_Trap_Snare_Small": 1034572331,
+"Vines_Trap_Snare_Small_1": 1678718039,
+"Vines_Trap_Snare_Small_2": 1695495658,
+"Vines_Trap_Snare_Small_3": 1712273277,
+"Vines_Trap_Snare_XLarge": 533437219,
+"Vines_Trap_Snare_XLarge_1": 2190709727,
+"Vines_Trap_Snare_XLarge_2": 2207487346,
+"Vines_Trap_Snare_XLarge_3": 2224264965,
+"Vines_Trap_Snare_XXLarge": 3622977139,
+"Vines_Trap_Snare_XXLarge_1": 961856815,
+"Vines_Trap_Snare_XXLarge_2": 978634434,
+"Vines_Trap_Snare_XXLarge_3": 995412053,
+"VoodooCurse": 9000037,
+"VoodooCurse_crazy_1": 2963687622,
+"VoodooCurse_crazy_2": 2946910003,
+"VoodooCurse_crazy_3": 2930132384,
+"WarmUp": 3997667108,
+"Witch_EV1_Heal_Buff": 1046757415,
+"Witch_EV1_Healing_Skeleton_Tint": 884875717,
+"WizardHeroAbilityBuff": 3226769646,
+"WizardHero_MiniTornadoBuff": 3119630377,
+"Wizard_EV1_ShieldVFX": 1869453062,
+"ZapFreeze": 9000004,
+"buff_goblinstein_doctor": 2785734344,
+"crazy_ChickenRun": 2935183490,
+"crazy_FatalStrike": 4217937878,
+"crazy_FullFire": 304378743,
+"crazy_IronWall": 2388168080,
+"crazy_LifeSpring": 438379653,
+"crazy_LightningStrike": 3336856266,
+"crazy_SlightReach": 2138657952,
+"crazy_ThreadtheNeedle": 3878784570,
+"crazy_UnmatchedSpeed": 4220817334,
+"electro_dragon_hit_buff": 351031272,
+"goblinstein_doctor_aura": 4149650028,
+"kingTower_buff": 1537446404,
+"princessTower_buff": 1445666772,
+"ronin_crazy_1_rage_buff": 2825019922,
+"ronin_crazy_2_shield_buff": 859737771,
+"ronin_reflect_stun_buff": 949768197,
+"snowball_spell_ev1_after_release": 422676021,
+"snowball_spell_ev1_hit": 347869696,
+"snowball_spell_ev1_incapacitate_target": 1695637917
+},
+"card": {
+"AngryBarbarians": 26000043,
+"AngryBarbarians_EV1": 13000043,
+"AngryBarbarians_hero": 203000043,
+"Archer": 26000001,
+"ArcherQueen": 26000072,
+"ArcherQueen_EV1": 13000069,
+"Archer_EV1": 13000001,
+"Archer_hero": 203000001,
+"Arrows": 28000001,
+"Arrows_EV1": 13000078,
+"Arrows_hero": 203000093,
+"Assassin": 26000046,
+"Assassin_EV1": 13000046,
+"Assassin_hero": 203000046,
+"AxeMan": 26000045,
+"AxeMan_EV1": 13000045,
+"AxeMan_hero": 203000045,
+"BabyDragon": 26000015,
+"BabyDragon_EV1": 13000015,
+"BabyDragon_hero": 203000015,
+"Balloon": 26000006,
+"Balloon_EV1": 13000006,
+"Balloon_hero": 203000006,
+"BarbLog": 28000015,
+"BarbLog_EV1": 13000092,
+"BarbLog_hero": 203000107,
+"BarbarianHut": 27000005,
+"BarbarianHut_EV1": 13000101,
+"BarbarianHut_hero": 203000084,
+"BarbarianLauncher": 27000011,
+"Barbarians": 26000008,
+"Barbarians_EV1": 13000008,
+"Barbarians_hero": 203000008,
+"Bats": 26000049,
+"Bats_EV1": 13000049,
+"Bats_hero": 203000049,
+"BattleHealer": 26000068,
+"BattleHealer_EV1": 13000067,
+"BattleHealer_hero": 203000066,
+"BattleRam": 26000036,
+"BattleRam_EV1": 13000036,
+"BattleRam_hero": 203000036,
+"Berserker": 26000102,
+"Berserker_hero": 203000076,
+"BlowdartGoblin": 26000040,
+"BlowdartGoblin_EV1": 13000040,
+"BlowdartGoblin_hero": 203000040,
+"BombTower": 27000004,
+"BombTower_EV1": 13000100,
+"BombTower_hero": 203000083,
+"Bomber": 26000013,
+"Bomber_EV1": 13000013,
+"Bomber_hero": 203000013,
+"BossBandit": 26000103,
+"Bowler": 26000034,
+"Bowler_EV1": 13000034,
+"Bowler_hero": 203000034,
+"CHAR_DISABLED_1": 26000076,
+"CHAR_DISABLED_3": 26000088,
+"CHAR_DISABLED_4": 26000089,
+"CHAR_DISABLED_5": 26000090,
+"CHAR_DISABLED_6": 26000091,
+"CHAR_DISABLED_7": 26000092,
+"Cannon": 27000000,
+"Cannon_EV1": 13000096,
+"Cannon_hero": 203000079,
+"Clone": 28000013,
+"Clone_EV1": 13000090,
+"Clone_hero": 203000105,
+"DarkElixir_Bottle": 27000015,
+"DarkMagic": 28000023,
+"DarkMagic_hero": 203000110,
+"DarkPrince": 26000027,
+"DarkPrince_EV1": 13000027,
+"DarkPrince_hero": 203000027,
+"DarkWitch": 26000048,
+"DarkWitch_EV1": 13000048,
+"DarkWitch_hero": 203000048,
+"DartBarrell": 26000057,
+"DartBarrell_EV1": 13000057,
+"DartBarrell_hero": 203000057,
+"Earthquake": 28000014,
+"Earthquake_EV1": 13000091,
+"Earthquake_hero": 203000106,
+"ElectroDragon": 26000063,
+"ElectroDragon_EV1": 13000063,
+"ElectroDragon_hero": 203000063,
+"ElectroGiant": 26000085,
+"ElectroGiant_EV1": 13000075,
+"ElectroGiant_hero": 203000070,
+"ElectroSpirit": 26000084,
+"ElectroSpirit_EV1": 13000074,
+"ElectroSpirit_hero": 203000069,
+"ElectroWizard": 26000042,
+"ElectroWizard_EV1": 13000042,
+"ElectroWizard_hero": 203000042,
+"EliteArcher": 26000062,
+"EliteArcher_EV1": 13000062,
+"EliteArcher_hero": 203000062,
+"Elixir Collector": 27000007,
+"Elixir Collector_EV1": 13000103,
+"Elixir Collector_hero": 203000086,
+"ElixirBarrel": 27000016,
+"ElixirGolem": 26000067,
+"ElixirGolem_EV1": 13000066,
+"ElixirGolem_hero": 203000065,
+"FireSpirits": 26000031,
+"FireSpirits_EV1": 13000031,
+"FireSpirits_hero": 203000031,
+"Fireball": 28000000,
+"Fireball_EV1": 13000077,
+"Fireball_hero": 203000092,
+"Firecracker": 26000064,
+"Firecracker_EV1": 13000064,
+"Firecracker_hero": 203000064,
+"FirespiritHut": 27000010,
+"FirespiritHut_EV1": 13000106,
+"FirespiritHut_hero": 203000089,
+"Fisherman": 26000061,
+"Fisherman_EV1": 13000061,
+"Fisherman_hero": 203000061,
+"Freeze": 28000005,
+"Freeze_EV1": 13000082,
+"Freeze_hero": 203000097,
+"Ghost": 26000050,
+"Ghost_EV1": 13000050,
+"Ghost_hero": 203000050,
+"Giant": 26000003,
+"GiantBuffer": 26000101,
+"GiantBuffer_hero": 203000075,
+"GiantSkeleton": 26000020,
+"GiantSkeleton_EV1": 13000020,
+"GiantSkeleton_hero": 203000020,
+"Giant_EV1": 13000003,
+"Giant_hero": 203000003,
+"GlobalClone": 28000019,
+"GlobalLightning": 28000022,
+"GoblinBarrel": 28000004,
+"GoblinBarrel_EV1": 13000081,
+"GoblinBarrel_hero": 203000096,
+"GoblinCage": 27000012,
+"GoblinCage_EV1": 13000107,
+"GoblinCage_hero": 203000090,
+"GoblinCurse": 28000024,
+"GoblinCurse_hero": 203000111,
+"GoblinDemolisher": 26000095,
+"GoblinDemolisher_hero": 203000072,
+"GoblinDrill": 27000013,
+"GoblinDrill_EV1": 13000108,
+"GoblinDrill_hero": 203000091,
+"GoblinGang": 26000041,
+"GoblinGang_EV1": 13000041,
+"GoblinGang_hero": 203000041,
+"GoblinGiant": 26000060,
+"GoblinGiant_EV1": 13000060,
+"GoblinGiant_hero": 203000060,
+"GoblinHut": 27000001,
+"GoblinHut_EV1": 13000097,
+"GoblinHut_hero": 203000080,
+"GoblinMachine": 26000096,
+"GoblinMachine_hero": 203000073,
+"GoblinPartyHut": 27000014,
+"GoblinPartyRocket": 28000020,
+"GoblinRocketSilo": 27000017,
+"Goblins": 26000002,
+"Goblins_EV1": 13000002,
+"Goblins_hero": 203000002,
+"Goblinstein": 26000099,
+"GoldenKnight": 26000074,
+"GoldenKnight_EV1": 13000070,
+"Golem": 26000009,
+"Golem_EV1": 13000009,
+"Golem_hero": 203000009,
+"Graveyard": 28000010,
+"Graveyard_EV1": 13000087,
+"Graveyard_hero": 203000102,
+"Heal": 28000016,
+"Heal_EV1": 13000093,
+"Heal_hero": 203000077,
+"HogRider": 26000021,
+"HogRider_EV1": 13000021,
+"HogRider_hero": 203000021,
+"Hunter": 26000044,
+"Hunter_EV1": 13000044,
+"Hunter_hero": 203000044,
+"IceGolemite": 26000038,
+"IceGolemite_EV1": 13000038,
+"IceGolemite_hero": 203000038,
+"IceSpirits": 26000030,
+"IceSpirits_EV1": 13000030,
+"IceSpirits_hero": 203000030,
+"IceWizard": 26000023,
+"IceWizard_EV1": 13000023,
+"IceWizard_hero": 203000023,
+"InfernoDragon": 26000037,
+"InfernoDragon_EV1": 13000037,
+"InfernoDragon_hero": 203000037,
+"InfernoTower": 27000003,
+"InfernoTower_EV1": 13000099,
+"InfernoTower_hero": 203000082,
+"Knight": 26000000,
+"Knight_EV1": 13000000,
+"Knight_hero": 203000000,
+"LavaHound": 26000029,
+"LavaHound_EV1": 13000029,
+"LavaHound_hero": 203000029,
+"Lightning": 28000007,
+"Lightning_EV1": 13000084,
+"Lightning_hero": 203000099,
+"LittlePrince": 26000093,
+"Log": 28000011,
+"Log_EV1": 13000088,
+"Log_hero": 203000103,
+"MegaKnight": 26000055,
+"MegaKnight_EV1": 13000055,
+"MegaKnight_hero": 203000055,
+"MegaMinion": 26000039,
+"MegaMinion_EV1": 13000039,
+"MegaMinion_hero": 203000039,
+"MergeMaiden": 28000025,
+"MergeMaiden_Mounted": 26000105,
+"MergeMaiden_Normal": 26000104,
+"MergeMaiden_hero": 203000078,
+"MightyMiner": 26000065,
+"MightyMiner_EV1": 13000065,
+"Miner": 26000032,
+"Miner_EV1": 13000032,
+"Miner_hero": 203000032,
+"MiniPekka": 26000018,
+"MiniPekka_EV1": 13000018,
+"MiniPekka_hero": 203000018,
+"MiniSparkys": 26000052,
+"MiniSparkys_EV1": 13000052,
+"MiniSparkys_hero": 203000052,
+"MinionGiant": 26000107,
+"MinionHorde": 26000022,
+"MinionHorde_EV1": 13000022,
+"MinionHorde_hero": 203000022,
+"Minions": 26000005,
+"Minions_EV1": 13000005,
+"Minions_hero": 203000005,
+"Mirror": 28000006,
+"Mirror_EV1": 13000083,
+"Mirror_hero": 203000098,
+"Monk": 26000077,
+"Monk_EV1": 13000071,
+"Mortar": 27000002,
+"Mortar_EV1": 13000098,
+"Mortar_hero": 203000081,
+"MovingCannon": 26000054,
+"MovingCannon_EV1": 13000054,
+"MovingCannon_hero": 203000054,
+"Musketeer": 26000014,
+"Musketeer_EV1": 13000014,
+"Musketeer_hero": 203000014,
+"Pekka": 26000004,
+"Pekka_EV1": 13000004,
+"Pekka_hero": 203000004,
+"Phoenix": 26000087,
+"Phoenix_EV1": 13000076,
+"Phoenix_hero": 203000071,
+"Poison": 28000009,
+"Poison_EV1": 13000086,
+"Poison_hero": 203000101,
+"Prince": 26000016,
+"PrinceBuff": 26000086,
+"Prince_EV1": 13000016,
+"Prince_hero": 203000016,
+"Princess": 26000026,
+"Princess_EV1": 13000026,
+"Princess_hero": 203000026,
+"Rage": 28000002,
+"RageBarbarian": 26000035,
+"RageBarbarian_EV1": 13000035,
+"RageBarbarian_hero": 203000035,
+"Rage_EV1": 13000079,
+"Rage_hero": 203000094,
+"RamRider": 26000051,
+"RamRider_EV1": 13000051,
+"RamRider_hero": 203000051,
+"Rascals": 26000053,
+"Rascals_EV1": 13000053,
+"Rascals_hero": 203000053,
+"Rocket": 28000003,
+"Rocket_EV1": 13000080,
+"Rocket_hero": 203000095,
+"Ronin": 26000106,
+"RoyalDelivery": 28000018,
+"RoyalDelivery_EV1": 13000095,
+"RoyalDelivery_hero": 203000109,
+"RoyalGiant": 26000024,
+"RoyalGiant_EV1": 13000024,
+"RoyalGiant_hero": 203000024,
+"RoyalHogs": 26000059,
+"RoyalHogs_EV1": 13000059,
+"RoyalHogs_hero": 203000059,
+"RoyalRecruits": 26000047,
+"RoyalRecruits_Chess": 26000079,
+"RoyalRecruits_EV1": 13000047,
+"RoyalRecruits_hero": 203000047,
+"SkeletonArmy": 26000012,
+"SkeletonArmy_EV1": 13000012,
+"SkeletonArmy_hero": 203000012,
+"SkeletonBalloon": 26000056,
+"SkeletonBalloon_EV1": 13000056,
+"SkeletonBalloon_hero": 203000056,
+"SkeletonDragons": 26000080,
+"SkeletonDragons_EV1": 13000072,
+"SkeletonDragons_hero": 203000067,
+"SkeletonKing": 26000069,
+"SkeletonKing_EV1": 13000068,
+"SkeletonWarriors": 26000025,
+"SkeletonWarriors_EV1": 13000025,
+"SkeletonWarriors_SpookyChess": 26000100,
+"SkeletonWarriors_hero": 203000025,
+"Skeletons": 26000010,
+"Skeletons_EV1": 13000010,
+"Skeletons_hero": 203000010,
+"Snowball": 28000017,
+"Snowball_EV1": 13000094,
+"Snowball_hero": 203000108,
+"SpearGoblins": 26000019,
+"SpearGoblins_EV1": 13000019,
+"SpearGoblins_hero": 203000019,
+"SuperArcher": 26000078,
+"SuperEliteArcher": 26000071,
+"SuperHogRider": 26000073,
+"SuperHogRiderTerry": 26000081,
+"SuperIceGolemite": 26000075,
+"SuperKnight": 26000098,
+"SuperLavaHound": 26000070,
+"SuperMiniPekka": 26000082,
+"SuperWitch": 26000066,
+"SuspiciousBush": 26000097,
+"SuspiciousBush_hero": 203000074,
+"Tesla": 27000006,
+"Tesla_EV1": 13000102,
+"Tesla_hero": 203000085,
+"ThreeMusketeers": 26000028,
+"ThreeMusketeers_EV1": 13000028,
+"ThreeMusketeers_hero": 203000028,
+"Tombstone": 27000009,
+"Tombstone_EV1": 13000105,
+"Tombstone_hero": 203000088,
+"Tornado": 28000012,
+"Tornado_EV1": 13000089,
+"Tornado_hero": 203000104,
+"TriWizards": 26000094,
+"Valkyrie": 26000011,
+"Valkyrie_EV1": 13000011,
+"Valkyrie_hero": 203000011,
+"Vines": 28000026,
+"Vines_hero": 203000112,
+"Wallbreakers": 26000058,
+"Wallbreakers_EV1": 13000058,
+"Wallbreakers_hero": 203000058,
+"WarmSpell": 28000021,
+"Witch": 26000007,
+"WitchMother": 26000083,
+"WitchMother_EV1": 13000073,
+"WitchMother_hero": 203000068,
+"Witch_EV1": 13000007,
+"Witch_hero": 203000007,
+"Wizard": 26000017,
+"Wizard_EV1": 13000017,
+"Wizard_hero": 203000017,
+"Xbow": 27000008,
+"Xbow_EV1": 13000104,
+"Xbow_hero": 203000087,
+"Zap": 28000008,
+"ZapMachine": 26000033,
+"ZapMachine_EV1": 13000033,
+"ZapMachine_hero": 203000033,
+"Zap_EV1": 13000085,
+"Zap_hero": 203000100
+},
+"content_sha": "062a11e0500c03cc041f123413b1ef1846b539a4",
+"data_version": "16.635.8",
+"deck_card": {
+"AngryBarbarians": 26000043,
+"Archer": 26000001,
+"ArcherQueen": 26000072,
+"Arrows": 28000001,
+"Assassin": 26000046,
+"AxeMan": 26000045,
+"BabyDragon": 26000015,
+"Balloon": 26000006,
+"BarbLog": 28000015,
+"BarbarianHut": 27000005,
+"BarbarianLauncher": 27000011,
+"Barbarians": 26000008,
+"Bats": 26000049,
+"BattleHealer": 26000068,
+"BattleRam": 26000036,
+"Berserker": 26000102,
+"BlowdartGoblin": 26000040,
+"BombTower": 27000004,
+"Bomber": 26000013,
+"BossBandit": 26000103,
+"Bowler": 26000034,
+"CHAR_DISABLED_1": 26000076,
+"CHAR_DISABLED_3": 26000088,
+"CHAR_DISABLED_4": 26000089,
+"CHAR_DISABLED_5": 26000090,
+"CHAR_DISABLED_6": 26000091,
+"CHAR_DISABLED_7": 26000092,
+"Cannon": 27000000,
+"Clone": 28000013,
+"DarkElixir_Bottle": 27000015,
+"DarkMagic": 28000023,
+"DarkPrince": 26000027,
+"DarkWitch": 26000048,
+"DartBarrell": 26000057,
+"Earthquake": 28000014,
+"ElectroDragon": 26000063,
+"ElectroGiant": 26000085,
+"ElectroSpirit": 26000084,
+"ElectroWizard": 26000042,
+"EliteArcher": 26000062,
+"Elixir Collector": 27000007,
+"ElixirBarrel": 27000016,
+"ElixirGolem": 26000067,
+"FireSpirits": 26000031,
+"Fireball": 28000000,
+"Firecracker": 26000064,
+"FirespiritHut": 27000010,
+"Fisherman": 26000061,
+"Freeze": 28000005,
+"Ghost": 26000050,
+"Giant": 26000003,
+"GiantBuffer": 26000101,
+"GiantSkeleton": 26000020,
+"GlobalClone": 28000019,
+"GlobalLightning": 28000022,
+"GoblinBarrel": 28000004,
+"GoblinCage": 27000012,
+"GoblinCurse": 28000024,
+"GoblinDemolisher": 26000095,
+"GoblinDrill": 27000013,
+"GoblinGang": 26000041,
+"GoblinGiant": 26000060,
+"GoblinHut": 27000001,
+"GoblinMachine": 26000096,
+"GoblinPartyHut": 27000014,
+"GoblinPartyRocket": 28000020,
+"GoblinRocketSilo": 27000017,
+"Goblins": 26000002,
+"Goblinstein": 26000099,
+"GoldenKnight": 26000074,
+"Golem": 26000009,
+"Graveyard": 28000010,
+"Heal": 28000016,
+"HogRider": 26000021,
+"Hunter": 26000044,
+"IceGolemite": 26000038,
+"IceSpirits": 26000030,
+"IceWizard": 26000023,
+"InfernoDragon": 26000037,
+"InfernoTower": 27000003,
+"Knight": 26000000,
+"LavaHound": 26000029,
+"Lightning": 28000007,
+"LittlePrince": 26000093,
+"Log": 28000011,
+"MegaKnight": 26000055,
+"MegaMinion": 26000039,
+"MergeMaiden": 28000025,
+"MergeMaiden_Mounted": 26000105,
+"MergeMaiden_Normal": 26000104,
+"MightyMiner": 26000065,
+"Miner": 26000032,
+"MiniPekka": 26000018,
+"MiniSparkys": 26000052,
+"MinionGiant": 26000107,
+"MinionHorde": 26000022,
+"Minions": 26000005,
+"Mirror": 28000006,
+"Monk": 26000077,
+"Mortar": 27000002,
+"MovingCannon": 26000054,
+"Musketeer": 26000014,
+"Pekka": 26000004,
+"Phoenix": 26000087,
+"Poison": 28000009,
+"Prince": 26000016,
+"PrinceBuff": 26000086,
+"Princess": 26000026,
+"Rage": 28000002,
+"RageBarbarian": 26000035,
+"RamRider": 26000051,
+"Rascals": 26000053,
+"Rocket": 28000003,
+"Ronin": 26000106,
+"RoyalDelivery": 28000018,
+"RoyalGiant": 26000024,
+"RoyalHogs": 26000059,
+"RoyalRecruits": 26000047,
+"RoyalRecruits_Chess": 26000079,
+"SkeletonArmy": 26000012,
+"SkeletonBalloon": 26000056,
+"SkeletonDragons": 26000080,
+"SkeletonKing": 26000069,
+"SkeletonWarriors": 26000025,
+"SkeletonWarriors_SpookyChess": 26000100,
+"Skeletons": 26000010,
+"Snowball": 28000017,
+"SpearGoblins": 26000019,
+"SuperArcher": 26000078,
+"SuperEliteArcher": 26000071,
+"SuperHogRider": 26000073,
+"SuperHogRiderTerry": 26000081,
+"SuperIceGolemite": 26000075,
+"SuperKnight": 26000098,
+"SuperLavaHound": 26000070,
+"SuperMiniPekka": 26000082,
+"SuperWitch": 26000066,
+"SuspiciousBush": 26000097,
+"Tesla": 27000006,
+"ThreeMusketeers": 26000028,
+"Tombstone": 27000009,
+"Tornado": 28000012,
+"TriWizards": 26000094,
+"Valkyrie": 26000011,
+"Vines": 28000026,
+"Wallbreakers": 26000058,
+"WarmSpell": 28000021,
+"Witch": 26000007,
+"WitchMother": 26000083,
+"Wizard": 26000017,
+"Xbow": 27000008,
+"Zap": 28000008,
+"ZapMachine": 26000033
+},
+"evo_rows": [
+"Archer_EV1",
+"AxeMan_EV1",
+"BabyDragon_EV1",
+"Barbarian_EV1",
+"Bat_EV1",
+"BattleRam_EV1",
+"BlowdartGoblin_EV1",
+"Bomber_EV1",
+"Cannon_EV1",
+"ElectroGiant_EV1",
+"Firecracker_EV1",
+"Furnace_EV1",
+"Ghost_EV1",
+"GoblinCage_EV1_TEMPNAME",
+"GoblinDrill_EV1_Dig",
+"GoblinGiant_EV1",
+"Hunter_EV1",
+"IceSpirits_EV1",
+"InfernoDragon_EV1",
+"Knight",
+"Knight_EV1",
+"MegaKnight_EV1",
+"MinionHorde_EV1",
+"Mortar_EV1",
+"Musketeer_EV1",
+"Pekka_EV1",
+"Princess_EV1",
+"RageBarbarian_EV1",
+"Recruit_EV1",
+"RoyalGiant_EV1",
+"RoyalHog_EV1",
+"SkeletonArmy_EV1_Soldier",
+"SkeletonBalloon_EV1",
+"Skeleton_EV1",
+"Tesla_EV1",
+"Valkyrie_EV1",
+"Wallbreaker_EV1",
+"Witch_EV1",
+"Wizard_EV1",
+"electro_dragon_ev1"
+],
+"evolution": {
+"26000000": [
+2,
+"Knight",
+"Knight_EV1"
+],
+"26000001": [
+2,
+"Archer",
+"Archer_EV1"
+],
+"26000003": [
+1,
+"Giant",
+"Giant_EV1"
+],
+"26000004": [
+1,
+"Pekka",
+"Pekka_EV1"
+],
+"26000007": [
+1,
+"Witch",
+"Witch_EV1"
+],
+"26000008": [
+1,
+"Barbarians",
+"Barbarians_EV1"
+],
+"26000010": [
+2,
+"Skeletons",
+"Skeletons_EV1"
+],
+"26000011": [
+2,
+"Valkyrie",
+"Valkyrie_EV1"
+],
+"26000012": [
+2,
+"SkeletonArmy",
+"SkeletonArmy_EV1"
+],
+"26000013": [
+2,
+"Bomber",
+"Bomber_EV1"
+],
+"26000014": [
+2,
+"Musketeer",
+"Musketeer_EV1"
+],
+"26000015": [
+2,
+"BabyDragon",
+"BabyDragon_EV1"
+],
+"26000017": [
+1,
+"Wizard",
+"Wizard_EV1"
+],
+"26000022": [
+1,
+"MinionHorde",
+"MinionHorde_EV1"
+],
+"26000024": [
+1,
+"RoyalGiant",
+"RoyalGiant_EV1"
+],
+"26000026": [
+2,
+"Princess",
+"Princess_EV1"
+],
+"26000030": [
+2,
+"IceSpirits",
+"IceSpirits_EV1"
+],
+"26000035": [
+2,
+"RageBarbarian",
+"RageBarbarian_EV1"
+],
+"26000036": [
+2,
+"BattleRam",
+"BattleRam_EV1"
+],
+"26000037": [
+2,
+"InfernoDragon",
+"InfernoDragon_EV1"
+],
+"26000040": [
+2,
+"BlowdartGoblin",
+"BlowdartGoblin_EV1"
+],
+"26000043": [
+1,
+"AngryBarbarians",
+"AngryBarbarians_EV1"
+],
+"26000044": [
+2,
+"Hunter",
+"Hunter_EV1"
+],
+"26000045": [
+1,
+"AxeMan",
+"AxeMan_EV1"
+],
+"26000047": [
+1,
+"RoyalRecruits",
+"RoyalRecruits_EV1"
+],
+"26000049": [
+2,
+"Bats",
+"Bats_EV1"
+],
+"26000050": [
+2,
+"Ghost",
+"Ghost_EV1"
+],
+"26000055": [
+1,
+"MegaKnight",
+"MegaKnight_EV1"
+],
+"26000056": [
+2,
+"SkeletonBalloon",
+"SkeletonBalloon_EV1"
+],
+"26000058": [
+2,
+"Wallbreakers",
+"Wallbreakers_EV1"
+],
+"26000059": [
+2,
+"RoyalHogs",
+"RoyalHogs_EV1"
+],
+"26000060": [
+1,
+"GoblinGiant",
+"GoblinGiant_EV1"
+],
+"26000063": [
+1,
+"ElectroDragon",
+"ElectroDragon_EV1"
+],
+"26000064": [
+2,
+"Firecracker",
+"Firecracker_EV1"
+],
+"26000085": [
+1,
+"ElectroGiant",
+"ElectroGiant_EV1"
+],
+"27000000": [
+2,
+"Cannon",
+"Cannon_EV1"
+],
+"27000002": [
+2,
+"Mortar",
+"Mortar_EV1"
+],
+"27000006": [
+2,
+"Tesla",
+"Tesla_EV1"
+],
+"27000010": [
+2,
+"FirespiritHut",
+"FirespiritHut_EV1"
+],
+"27000012": [
+2,
+"GoblinCage",
+"GoblinCage_EV1"
+],
+"27000013": [
+2,
+"GoblinDrill",
+"GoblinDrill_EV1"
+],
+"28000004": [
+2,
+"GoblinBarrel",
+"GoblinBarrel_EV1"
+],
+"28000006": [
+1,
+"Mirror",
+"Mirror_EV1"
+],
+"28000008": [
+2,
+"Zap",
+"Zap_EV1"
+],
+"28000017": [
+2,
+"Snowball",
+"Snowball_EV1"
+]
+},
+"footprint": {
+"27000000": [
+3.0,
+3.0
+],
+"27000001": [
+3.0,
+3.0
+],
+"27000002": [
+3.0,
+3.0
+],
+"27000003": [
+3.0,
+3.0
+],
+"27000004": [
+3.0,
+3.0
+],
+"27000005": [
+3.0,
+3.0
+],
+"27000006": [
+2.0,
+2.0
+],
+"27000007": [
+3.0,
+3.0
+],
+"27000008": [
+3.0,
+3.0
+],
+"27000009": [
+3.0,
+3.0
+],
+"27000012": [
+3.0,
+3.0
+]
+},
+"hero_form_rows": [
+"AngryBarbarian",
+"Archer",
+"Assassin",
+"AxeMan",
+"BabyDragon",
+"BalloonHero",
+"Barbarian",
+"BarbarianHut",
+"Bat",
+"BattleHealer",
+"BattleRam",
+"BerserkerHero",
+"BlowdartGoblin",
+"BombTower",
+"Bomber",
+"BowlerHero",
+"Cannon",
+"DarkPrinceHero",
+"DarkWitch",
+"DartBarrell",
+"ElectroDragon",
+"ElectroGiant",
+"ElectroSpirit",
+"EliteArcherHero",
+"ElixirCollector",
+"ElixirGolem1",
+"FireSpirits",
+"Firecracker",
+"Fisherman",
+"Furnace_rework",
+"Ghost",
+"GiantBuffer",
+"GiantHero",
+"GiantSkeleton",
+"GoblinCage",
+"GoblinDemolisher",
+"GoblinDrillDig",
+"GoblinGiant",
+"GoblinHero",
+"GoblinHut_Rework",
+"GoblinMachine",
+"Goblin_Stab",
+"Golem",
+"HealSpirit",
+"HogRider",
+"Hunter",
+"IceGolemiteHero",
+"IceSpirits",
+"InfernoDragon",
+"InfernoTower",
+"KnightHero",
+"LavaHound",
+"MegaKnight",
+"MegaMinionHero",
+"Miner",
+"MiniPekkaHero",
+"MiniZapMachine",
+"Minion",
+"Mortar",
+"MovingCannon",
+"MusketeerHero",
+"Pekka",
+"Phoenix",
+"Prince",
+"Princess",
+"RageBarbarian",
+"RageBottle",
+"Ram",
+"RascalBoy",
+"Recruit",
+"RoyalGiant",
+"RoyalHog",
+"Skeleton",
+"SkeletonBalloon",
+"SkeletonDragon",
+"SkeletonWarrior",
+"SpearGoblin",
+"SuspiciousBush",
+"Tesla",
+"ValkyrieHero",
+"Wallbreaker",
+"Witch",
+"WitchMother",
+"WizardHero",
+"Xbow",
+"ZapMachine"
+],
+"row": {
+"AOE_goblinstein_ability": {
+"gid": 3705606934,
+"type": "AreaEffect"
+},
+"AirBowProjectile": {
+"gid": 10000060,
+"type": "Projectile"
+},
+"AngryBarbarian": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000042,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"AngryBarbarian_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1043953944,
+"projectile": "AngryBarbarian_EV1_RangedProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"AngryBarbarian_EV1_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2548884181,
+"projectile": "AngryBarbarian_EV1_RangedProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"AngryBarbarian_EV1_RageAEO": {
+"gid": 535181410,
+"type": "AreaEffect"
+},
+"AngryBarbarian_EV1_RangedProjectile": {
+"gid": 3772870319,
+"type": "Projectile"
+},
+"AngryBarbarians_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 244925144,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"AngryBarbarians_crazy_1_barb": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 171722152,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"AngryBarbarians_crazy_1_normal_ebarb": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 957759351,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"AngryBarbarians_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 295258001,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"AngryBarbarians_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 278480382,
+"projectile": "AngryBarbarian_EV1_RangedProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Archer": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000001,
+"projectile": "ArcherArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ArcherArrow": {
+"gid": 10000002,
+"type": "Projectile"
+},
+"ArcherQueen": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000093,
+"projectile": "ArcherQueenArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ArcherQueenArrow": {
+"gid": 10000073,
+"type": "Projectile"
+},
+"ArcherQueenArrow_Chess": {
+"gid": 10000086,
+"type": "Projectile"
+},
+"ArcherQueen_Chess": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000114,
+"projectile": "ArcherQueenArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Archer_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000001,
+"projectile": "Archer_EV1_Arrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Archer_EV1_Arrow": {
+"gid": 3459002866,
+"type": "Projectile"
+},
+"Archer_EV1_ArrowDoubleDamage": {
+"gid": 2780738542,
+"type": "Projectile"
+},
+"Archer_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4236432093,
+"projectile": "SuperArcherChargeArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Archer_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4186099236,
+"projectile": "FirecrackerProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Archer_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4202876855,
+"projectile": "Archer_crazy_3_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Archer_crazy_3_projectile": {
+"gid": 3744698693,
+"type": "Projectile"
+},
+"ArrowsSpell": {
+"gid": 10000004,
+"type": "Projectile"
+},
+"ArrowsSpellDeco": {
+"gid": 10000005,
+"type": "Projectile"
+},
+"ArrowsSpell_crazy1": {
+"gid": 599735103,
+"type": "Projectile"
+},
+"ArrowsSpell_crazy2": {
+"gid": 616512722,
+"type": "Projectile"
+},
+"ArrowsSpell_crazy2_archer_queen": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 354153927,
+"projectile": "ArcherQueenArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ArrowsSpell_crazy2_dummy_aeo": {
+"gid": 1458803806,
+"type": "AreaEffect"
+},
+"ArrowsSpell_crazy2_first_projectile": {
+"gid": 3218276659,
+"type": "Projectile"
+},
+"ArrowsSpell_crazy3_projectile": {
+"gid": 2130744909,
+"type": "Projectile"
+},
+"Assassin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000044,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Assassin_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1605132907,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Assassin_crazy_1_clone": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 144161873,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Assassin_crazy_1_clone_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2415334952,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Assassin_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1621910526,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Assassin_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1638688145,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"AxeMan": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000043,
+"projectile": "AxeManProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"AxeManProjectile": {
+"gid": 10000035,
+"type": "Projectile"
+},
+"AxeManProjectile_SpookyChess": {
+"gid": 3630615245,
+"type": "Projectile"
+},
+"AxeManProjectile_crazy_1": {
+"gid": 407690647,
+"type": "Projectile"
+},
+"AxeManProjectile_crazy_2": {
+"gid": 424468266,
+"type": "Projectile"
+},
+"AxeManTower_SpookyChess": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2776076653,
+"projectile": "AxeManProjectile_SpookyChess",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"AxeMan_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000045,
+"projectile": "AxeMan_EV1_Projectile_Strong1",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"AxeMan_EV1_Projectile_Normal": {
+"gid": 372631755,
+"type": "Projectile"
+},
+"AxeMan_EV1_Projectile_Strong1": {
+"gid": 3647760746,
+"type": "Projectile"
+},
+"AxeMan_EV1_Projectile_Strong2": {
+"gid": 3630983127,
+"type": "Projectile"
+},
+"AxeMan_Small": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1448471932,
+"projectile": "AxeManProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"AxeMan_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1280965342,
+"projectile": "AxeManProjectile_crazy_1",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"AxeMan_crazy_1_tornado": {
+"gid": 2126476125,
+"type": "AreaEffect"
+},
+"AxeMan_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1264187723,
+"projectile": "AxeManProjectile_crazy_2",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"AxeMan_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1247410104,
+"projectile": "AxeManProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BabyDragon": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000015,
+"projectile": "BabyDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"BabyDragonProjectile": {
+"gid": 10000015,
+"type": "Projectile"
+},
+"BabyDragon_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000015,
+"projectile": "BabyDragon_evo_projectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"BabyDragon_EV1_wind_aeo": {
+"gid": 3274348158,
+"type": "AreaEffect"
+},
+"BabyDragon_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3127964253,
+"projectile": "BabyDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"BabyDragon_crazy_1_Egg": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3273456583,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BabyDragon_crazy_1_Spawn_Projectile": {
+"gid": 421926035,
+"type": "Projectile"
+},
+"BabyDragon_crazy_1_Spawn_dummy_AEO": {
+"gid": 1722666911,
+"type": "AreaEffect"
+},
+"BabyDragon_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3077631396,
+"projectile": "FireballSpell",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"BabyDragon_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3094409015,
+"projectile": "BabyDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 180,
+"type": "Character"
+},
+"BabyDragon_evo_projectile": {
+"gid": 3406520124,
+"type": "Projectile"
+},
+"BabyGoblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 535886811,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BabyGoblin_Projectile": {
+"gid": 204385581,
+"type": "Projectile"
+},
+"Balloon": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000006,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BalloonBomb": {
+"building": true,
+"deploy_ms": 3000,
+"gid": 35000013,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BalloonBombExplosion": {
+"gid": 106603643,
+"type": "AreaEffect"
+},
+"BalloonHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3102473011,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BalloonHeroBombExplosion": {
+"gid": 2378118283,
+"type": "AreaEffect"
+},
+"BalloonHero_Bomb": {
+"building": true,
+"deploy_ms": 3000,
+"gid": 1697746516,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BalloonHero_Skeletrooper_Projectile": {
+"gid": 2173465739,
+"type": "Projectile"
+},
+"BalloonProjectile": {
+"gid": 10000066,
+"type": "Projectile"
+},
+"Balloon_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4225935637,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Balloon_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4175602780,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Balloon_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4192380399,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 72,
+"type": "Character"
+},
+"BarbLogBarbarianHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1949692961,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BarbLogBarbarianHeroNaked": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3170804852,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BarbLogHeroProjectile": {
+"gid": 656976220,
+"type": "Projectile"
+},
+"BarbLogHeroProjectileReRolling": {
+"gid": 4036124682,
+"type": "Projectile"
+},
+"BarbLogHeroProjectileRolling": {
+"gid": 2534249305,
+"type": "Projectile"
+},
+"BarbLogProjectile": {
+"gid": 10000041,
+"type": "Projectile"
+},
+"BarbLogProjectileRolling": {
+"gid": 10000042,
+"type": "Projectile"
+},
+"BarbLogProjectileRolling_crazy3": {
+"gid": 2700158104,
+"type": "Projectile"
+},
+"BarbLogProjectile_crazy1": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2909639719,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BarbLogProjectile_crazy2": {
+"gid": 1868466268,
+"type": "Projectile"
+},
+"BarbLogProjectile_crazy2_controller_aeo": {
+"gid": 983604476,
+"type": "AreaEffect"
+},
+"BarbLogProjectile_crazy3": {
+"gid": 1885243887,
+"type": "Projectile"
+},
+"Barbarian": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000009,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BarbarianHut": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000007,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BarbarianHut_Tiny_MegaKnight": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4224620548,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BarbarianHut_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 599309837,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BarbarianHut_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 548976980,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BarbarianHut_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 565754599,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BarbarianLauncher": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 35000033,
+"projectile": "BarbarianLauncherProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BarbarianLauncherProjectile": {
+"gid": 10000085,
+"type": "Projectile"
+},
+"BarbarianRage": {
+"gid": 22000005,
+"type": "AreaEffect"
+},
+"BarbarianRageDamage": {
+"gid": 22000046,
+"type": "AreaEffect"
+},
+"BarbarianRageEvoAeO": {
+"gid": 2638261867,
+"type": "AreaEffect"
+},
+"Barbarian_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000008,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BarrelGoblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1892649387,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Bat": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000050,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BatProjectile": {
+"gid": 10000036,
+"type": "Projectile"
+},
+"Bat_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000049,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BattleGround_Spawnblocker": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2606106429,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BattleHealer": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000075,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BattleHealerHeal": {
+"gid": 22000031,
+"type": "AreaEffect"
+},
+"BattleHealerHeal_chaos_3": {
+"gid": 3579694033,
+"type": "AreaEffect"
+},
+"BattleHealerSpawnHealArea": {
+"gid": 2640711038,
+"type": "AreaEffect"
+},
+"BattleHealerSpawnHeal_chaos_3": {
+"gid": 3017087246,
+"type": "AreaEffect"
+},
+"BattleHealer_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 725530729,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BattleHealer_crazy_1_dummy_aeo": {
+"gid": 2869771643,
+"type": "AreaEffect"
+},
+"BattleHealer_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 675197872,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BattleHealer_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 691975491,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BattleRam": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000039,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BattleRam_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000036,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Berserker": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 932239209,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"BerserkerHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1222493517,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"BerserkerHero_BearForm": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3427624018,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Berserker_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 193355483,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Berserker_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 210133102,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Berserker_crazy_2_bearform": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3145778811,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Berserker_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 226910721,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"BlowDartPoisonAeO_baseDamage": {
+"gid": 814942404,
+"type": "AreaEffect"
+},
+"BlowDartPoisonAeO_fullDamage": {
+"gid": 147930668,
+"type": "AreaEffect"
+},
+"BlowDartPoisonAeO_midDamage": {
+"gid": 534565307,
+"type": "AreaEffect"
+},
+"BlowdartGoblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000040,
+"projectile": "BlowdartGoblinProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BlowdartGoblinEvoProjectile": {
+"gid": 3441905899,
+"type": "Projectile"
+},
+"BlowdartGoblinEvoProjectile_Special": {
+"gid": 4268963711,
+"type": "Projectile"
+},
+"BlowdartGoblinProjectile": {
+"gid": 10000034,
+"type": "Projectile"
+},
+"BlowdartGoblinProjectileParty": {
+"gid": 10000058,
+"type": "Projectile"
+},
+"BlowdartGoblin_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000040,
+"projectile": "BlowdartGoblinEvoProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BlowdartGoblin_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2343003520,
+"projectile": "BlowdartGoblin_crazy_1_projectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BlowdartGoblin_crazy_1_projectile": {
+"gid": 3364140408,
+"type": "Projectile"
+},
+"BlowdartGoblin_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2393336377,
+"projectile": "EliteArcherArrow",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BlowdartGoblin_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2376558758,
+"projectile": "BlowdartGoblinProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"BombSkeletonProjectile": {
+"gid": 10000010,
+"type": "Projectile"
+},
+"BombSkeletonProjectile_2_EV1": {
+"gid": 757424318,
+"type": "Projectile"
+},
+"BombSkeletonProjectile_EV1": {
+"gid": 1042780819,
+"type": "Projectile"
+},
+"BombTower": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000006,
+"projectile": "BombTowerProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BombTowerBomb": {
+"building": true,
+"deploy_ms": 3000,
+"gid": 35000039,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BombTowerExplosion": {
+"gid": 2811959153,
+"type": "AreaEffect"
+},
+"BombTowerProjectile": {
+"gid": 10000011,
+"type": "Projectile"
+},
+"BombTowerProjectile_Chess": {
+"gid": 10000088,
+"type": "Projectile"
+},
+"BombTower_BetterAimProjectile": {
+"gid": 216888080,
+"type": "Projectile"
+},
+"BombTower_chess": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000078,
+"projectile": "BombTowerProjectile_Chess",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BombTower_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3058671343,
+"projectile": "BombTowerProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BombTower_crazy_1_death_last_resort_projectile": {
+"gid": 1784736567,
+"type": "Projectile"
+},
+"BombTower_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3075448962,
+"projectile": "BombSkeletonProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BombTower_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3092226581,
+"projectile": "BombTower_BetterAimProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Bomber": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000013,
+"projectile": "BombSkeletonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Bomber_Chess": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000116,
+"projectile": "BombSkeletonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Bomber_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000013,
+"projectile": "BombSkeletonProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Bomber_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2740121029,
+"projectile": "BombSkeletonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Bomber_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2689788172,
+"projectile": "BombSkeletonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Bomber_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2706565791,
+"projectile": "BombSkeletonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BoostAOE_Event_LoveBuff": {
+"gid": 3323241904,
+"type": "AreaEffect"
+},
+"BoostAOE_TrickOrTreat_Bomb": {
+"gid": 22000062,
+"type": "AreaEffect"
+},
+"BoostAOE_TrickOrTreat_Clone": {
+"gid": 22000063,
+"type": "AreaEffect"
+},
+"BoostAOE_TrickOrTreat_Elixir": {
+"gid": 22000064,
+"type": "AreaEffect"
+},
+"BoostAOE_TrickOrTreat_Pekka": {
+"gid": 22000061,
+"type": "AreaEffect"
+},
+"BoostAOE_TrickOrTreat_Skeletons": {
+"gid": 22000065,
+"type": "AreaEffect"
+},
+"BoostAOE_TrickOrTreat_SuperRage": {
+"gid": 22000066,
+"type": "AreaEffect"
+},
+"BoostCloneBottle": {
+"gid": 22000025,
+"type": "AreaEffect"
+},
+"BoostCloneBottle_Battleground": {
+"gid": 22000055,
+"type": "AreaEffect"
+},
+"BoostHealBottle": {
+"gid": 22000040,
+"type": "AreaEffect"
+},
+"BoostHealBottle_Battleground": {
+"gid": 22000057,
+"type": "AreaEffect"
+},
+"BoostInvisibilityBottle": {
+"gid": 22000038,
+"type": "AreaEffect"
+},
+"BoostInvisibilityBottle_Battleground": {
+"gid": 22000056,
+"type": "AreaEffect"
+},
+"BoostLevelUp": {
+"gid": 22000041,
+"type": "AreaEffect"
+},
+"BoostRageBottle": {
+"gid": 22000024,
+"type": "AreaEffect"
+},
+"BoostRageBottle_Battleground": {
+"gid": 22000054,
+"type": "AreaEffect"
+},
+"BoostShieldBottle": {
+"gid": 22000042,
+"type": "AreaEffect"
+},
+"BossBandit": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2145947791,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Bowler": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000035,
+"projectile": "BowlerProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"BowlerHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 744940923,
+"projectile": "BowlerProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"BowlerHeroProjectile": {
+"gid": 2263508370,
+"type": "Projectile"
+},
+"BowlerHero_SiegeProjectile": {
+"gid": 21455366,
+"type": "Projectile"
+},
+"BowlerHero_SiegeProjectile_CloseRange": {
+"gid": 2444231278,
+"type": "Projectile"
+},
+"BowlerProjectile": {
+"gid": 10000029,
+"type": "Projectile"
+},
+"Bowler_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 821348413,
+"projectile": "Bowler_crazy_1_projectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Bowler_crazy_1_projectile": {
+"gid": 377719979,
+"type": "Projectile"
+},
+"Bowler_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 771015556,
+"projectile": "Bowler_crazy_2_projectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Bowler_crazy_2_projectile": {
+"gid": 3502267568,
+"type": "Projectile"
+},
+"Bowler_crazy_2_projectile_2": {
+"gid": 1359854493,
+"type": "Projectile"
+},
+"Bowler_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 787793175,
+"projectile": "Bowler_crazy_3_projectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Bowler_crazy_3_projectile": {
+"gid": 1224720465,
+"type": "Projectile"
+},
+"BrokenCannon": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000062,
+"projectile": "MovingCannonProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BrokenCannon_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3521650607,
+"projectile": "MovingCannonProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BrokenCannon_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3504872988,
+"projectile": "MovingCannonProjectile_crazy_3",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BushGoblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2104309777,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"BushSpawner": {
+"building": true,
+"deploy_ms": 500,
+"gid": 2518133730,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"BushStatic": {
+"gid": 1205895857,
+"type": "AreaEffect"
+},
+"BushStatic_Middle": {
+"gid": 2650315711,
+"type": "AreaEffect"
+},
+"BushStatic_Randomiser": {
+"building": true,
+"deploy_ms": 500,
+"gid": 1343436185,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"CWTXbowProjectile": {
+"gid": 10000069,
+"type": "Projectile"
+},
+"CancelTauntAEO": {
+"gid": 2057965344,
+"type": "AreaEffect"
+},
+"CancelTauntAEO_1": {
+"gid": 1126221396,
+"type": "AreaEffect"
+},
+"CancelTauntAEO_2": {
+"gid": 1176554253,
+"type": "AreaEffect"
+},
+"Cannon": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000002,
+"projectile": "TowerCannonball",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Cannon_EV1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 140000000,
+"projectile": "TowerCannonball",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Cannon_EV1_barrage_aeo_JULIO": {
+"gid": 4270528830,
+"type": "AreaEffect"
+},
+"Cannon_EV1_barrage_aeo_fast": {
+"gid": 1364089185,
+"type": "AreaEffect"
+},
+"Cannon_EV1_barrage_aeo_slow": {
+"gid": 751058814,
+"type": "AreaEffect"
+},
+"Cannon_EV1_barrage_projectile": {
+"gid": 2119760969,
+"type": "Projectile"
+},
+"Cannon_EV1_barrage_visualizer_JULIO": {
+"gid": 123838959,
+"type": "AreaEffect"
+},
+"Cannon_EV1_barrage_visualizer_fast": {
+"gid": 240348318,
+"type": "AreaEffect"
+},
+"Cannon_EV1_barrage_visualizer_slow": {
+"gid": 162430037,
+"type": "AreaEffect"
+},
+"Cannon_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3874699279,
+"projectile": "TowerCannonball",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Cannon_crazy_1_spawn_mini_broken_cannon_cart": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 241444134,
+"projectile": "Cannon_crazy_1_spawn_mini_cannon_cart_projectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Cannon_crazy_1_spawn_mini_cannon_cart": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2866785588,
+"projectile": "Cannon_crazy_1_spawn_mini_cannon_cart_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Cannon_crazy_1_spawn_mini_cannon_cart_projectile": {
+"gid": 3832527016,
+"type": "Projectile"
+},
+"Cannon_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3891476898,
+"projectile": "Cannon_crazy_2_projectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Cannon_crazy_2_fiery_aeo": {
+"gid": 878349273,
+"type": "AreaEffect"
+},
+"Cannon_crazy_2_projectile": {
+"gid": 2781905882,
+"type": "Projectile"
+},
+"Cannon_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3908254517,
+"projectile": "TowerCannonball",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"CannoneerProjectile": {
+"gid": 1683711162,
+"type": "Projectile"
+},
+"CannoneerProjectile_AoE": {
+"gid": 3566233694,
+"type": "Projectile"
+},
+"CapturableArcherQueen": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000066,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"CapturableSparky": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000065,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"CaptureTower": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000023,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"CaptureTowerProjectile": {
+"gid": 10000047,
+"type": "Projectile"
+},
+"CaptureTowerTop": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000024,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ChampionGuard": {
+"building": false,
+"deploy_ms": 300,
+"gid": 996533940,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ChampionGuardCleave": {
+"gid": 3093447411,
+"type": "AreaEffect"
+},
+"Chef": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2651514700,
+"projectile": "ChefTower_spatula_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ChefTower_pancake_projectile": {
+"gid": 2736067159,
+"type": "Projectile"
+},
+"ChefTower_spatula_projectile": {
+"gid": 2187740904,
+"type": "Projectile"
+},
+"ClanWarsSpawnFlareProjectile": {
+"gid": 10000070,
+"type": "Projectile"
+},
+"ClanWarsTowerBomb": {
+"building": true,
+"deploy_ms": 1,
+"gid": 35000055,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ClanWarsTowerBombArea": {
+"gid": 4045537666,
+"type": "AreaEffect"
+},
+"ClanWarsTowerXbow": {
+"building": true,
+"deploy_ms": 2000,
+"gid": 35000052,
+"projectile": "CWTXbowProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ClanWarsTowerXbowDestroyedAtStart": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000054,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ClanWarsTowerXbowDestroyedSpawn": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000053,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Clone": {
+"gid": 22000009,
+"type": "AreaEffect"
+},
+"CloneBottle": {
+"building": true,
+"deploy_ms": 500,
+"gid": 35000037,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"CommonBomb": {
+"building": true,
+"deploy_ms": 2500,
+"gid": 35000046,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"CommonBombExplosion": {
+"gid": 2057465491,
+"type": "AreaEffect"
+},
+"DarkElixirAOE": {
+"gid": 22000060,
+"type": "AreaEffect"
+},
+"DarkElixirCollector": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000041,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DarkElixir_Bottle": {
+"building": true,
+"deploy_ms": 500,
+"gid": 35000071,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DarkMagicAOE": {
+"gid": 3618726847,
+"type": "AreaEffect"
+},
+"DarkPrince": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000026,
+"projectile": null,
+"shield_per_hp": 0.20042643923240938,
+"speed": 60,
+"type": "Character"
+},
+"DarkPrinceHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4038962785,
+"projectile": null,
+"shield_per_hp": 0.20042643923240938,
+"speed": 60,
+"type": "Character"
+},
+"DarkPrinceHero_Mount": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1620608363,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"DarkPrinceHero_Mount_Spawn_Damage": {
+"gid": 49999035,
+"type": "Projectile"
+},
+"DarkPrinceHero_Walking": {
+"building": false,
+"deploy_ms": 500,
+"gid": 729590885,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"DarkPrinceTower_SpookyChess": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1035647598,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DarkPrince_Small": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2883371829,
+"projectile": null,
+"shield_per_hp": 0.20042643923240938,
+"speed": 60,
+"type": "Character"
+},
+"DarkPrince_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 380294095,
+"projectile": null,
+"shield_per_hp": 0.20042643923240938,
+"speed": 60,
+"type": "Character"
+},
+"DarkPrince_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 397071714,
+"projectile": null,
+"shield_per_hp": 0.20042643923240938,
+"speed": 60,
+"type": "Character"
+},
+"DarkPrince_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 413849333,
+"projectile": null,
+"shield_per_hp": 0.20042643923240938,
+"speed": 60,
+"type": "Character"
+},
+"DarkWitch": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000049,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"DarkWitch_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2154675717,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"DarkWitch_crazy_1_GlobalBats": {
+"gid": 2385032824,
+"type": "AreaEffect"
+},
+"DarkWitch_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2104342860,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"DarkWitch_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2121120479,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"DartBarrell": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000057,
+"projectile": "DartBarrellProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"DartBarrellProjectile": {
+"gid": 10000039,
+"type": "Projectile"
+},
+"DartBarrell_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3872856817,
+"projectile": "DartBarrellProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"DartBarrell_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3822523960,
+"projectile": "DartBarrellProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"DartBarrell_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3839301579,
+"projectile": "DartBarrellProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Deflect": {
+"gid": 22000016,
+"type": "AreaEffect"
+},
+"DeliveryRecruit": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000076,
+"projectile": null,
+"shield_per_hp": 0.4392523364485981,
+"speed": 60,
+"type": "Character"
+},
+"DragonEgg": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000043,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DummyKingTower": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000020,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DummyKingTower2": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000021,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DummyKingTower3": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2419266921,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DummyKingTowerAnarchy": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2081450798,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"DummySpawnLittlePrinceGuard": {
+"gid": 722114660,
+"type": "AreaEffect"
+},
+"DummyZap_EV1_Visual": {
+"gid": 4062710128,
+"type": "AreaEffect"
+},
+"Dummy_Vines_AeO_crazy_1": {
+"gid": 415169431,
+"type": "AreaEffect"
+},
+"EV1_Witch_Projectile": {
+"gid": 2213760010,
+"type": "Projectile"
+},
+"Earthquake": {
+"gid": 22000014,
+"type": "AreaEffect"
+},
+"EarthquakeHiddenDamage": {
+"gid": 3703800829,
+"type": "AreaEffect"
+},
+"Earthquake_crazy1_miner_dummy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2964005533,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 300,
+"type": "Character"
+},
+"Earthquake_crazy1_path": {
+"gid": 441662165,
+"type": "AreaEffect"
+},
+"Earthquake_crazy1_spawner": {
+"gid": 2288739150,
+"type": "AreaEffect"
+},
+"Earthquake_crazy2": {
+"gid": 1137806876,
+"type": "AreaEffect"
+},
+"Earthquake_crazy2_building": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2925297580,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Earthquake_crazy3": {
+"gid": 1154584495,
+"type": "AreaEffect"
+},
+"Earthquake_crazy3_tornado_aeo": {
+"gid": 1469479293,
+"type": "AreaEffect"
+},
+"ElectroDragon": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000067,
+"projectile": "ElectroDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ElectroDragonProjectile": {
+"gid": 10000051,
+"type": "Projectile"
+},
+"ElectroDragonProjectile_chaos_3": {
+"gid": 1483603855,
+"type": "Projectile"
+},
+"ElectroDragon_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 568022989,
+"projectile": "ElectroDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ElectroDragon_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 517690132,
+"projectile": "ElectroDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ElectroDragon_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 534467751,
+"projectile": "ElectroDragonProjectile_chaos_3",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ElectroGiant": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000083,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElectroGiant_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000075,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElectroGiant_EV1_Pulse_AEO": {
+"gid": 1341872103,
+"type": "AreaEffect"
+},
+"ElectroGiant_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3031483643,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElectroGiant_crazy_1_tornado": {
+"gid": 1057144624,
+"type": "AreaEffect"
+},
+"ElectroGiant_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3048261262,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElectroGiant_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3065038881,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElectroSpirit": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000084,
+"projectile": "ElectroSpiritProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"ElectroSpiritProjectile": {
+"gid": 10000084,
+"type": "Projectile"
+},
+"ElectroSpiritProjectile_crazy_1": {
+"gid": 2762371114,
+"type": "Projectile"
+},
+"ElectroSpiritProjectile_crazy_2": {
+"gid": 2745593495,
+"type": "Projectile"
+},
+"ElectroSpirit_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3867557231,
+"projectile": "ElectroSpiritProjectile_crazy_1",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"ElectroSpirit_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3884334850,
+"projectile": "ElectroSpiritProjectile_crazy_2",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"ElectroSpirit_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3901112469,
+"projectile": "ElectroSpiritProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"ElectroWizard": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000041,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"ElectroWizardHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2014338823,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"ElectroWizardHeroZap": {
+"gid": 3617324463,
+"type": "AreaEffect"
+},
+"ElectroWizardProjectile_crazy_1": {
+"gid": 3879581408,
+"type": "Projectile"
+},
+"ElectroWizardProjectile_crazy_3": {
+"gid": 3913136646,
+"type": "Projectile"
+},
+"ElectroWizardZap": {
+"gid": 22000026,
+"type": "AreaEffect"
+},
+"ElectroWizardZap_crazy_1": {
+"gid": 175023933,
+"type": "AreaEffect"
+},
+"ElectroWizardZap_crazy_2": {
+"gid": 124691076,
+"type": "AreaEffect"
+},
+"ElectroWizardZap_crazy_3": {
+"gid": 141468695,
+"type": "AreaEffect"
+},
+"ElectroWizard_chaos_hands_of_lightning": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 472233626,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"ElectroWizard_chaos_hands_of_lightning_lightning_spell": {
+"gid": 2887878456,
+"type": "Projectile"
+},
+"ElectroWizard_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 526909465,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"ElectroWizard_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 476576608,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"ElectroWizard_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 493354227,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"EliteArcher": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000062,
+"projectile": "EliteArcherArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"EliteArcherArrow": {
+"gid": 10000043,
+"type": "Projectile"
+},
+"EliteArcherArrow_Chess": {
+"gid": 10000087,
+"type": "Projectile"
+},
+"EliteArcherHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2621712316,
+"projectile": "EliteArcherHero_arrow_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"EliteArcherHero_Ability_Power_Shot_Projectile_Middle": {
+"gid": 3124926596,
+"type": "Projectile"
+},
+"EliteArcherHero_Ability_Triple_Shot_Projectile": {
+"gid": 2321330973,
+"type": "Projectile"
+},
+"EliteArcherHero_Dummy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3352247527,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 40,
+"type": "Character"
+},
+"EliteArcherHero_arrow_projectile": {
+"gid": 3435653442,
+"type": "Projectile"
+},
+"EliteArcherTower_chess": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000080,
+"projectile": "EliteArcherArrow_Chess",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"EliteArcher_Chess": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000115,
+"projectile": "EliteArcherArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ElixirBarrel": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2652239571,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ElixirCollector": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000009,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ElixirCollectorNeutral": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000042,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ElixirCollector_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1246719008,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ElixirCollector_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1297051865,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ElixirCollector_crazy_2_death_bomb": {
+"building": true,
+"deploy_ms": 50,
+"gid": 1746061017,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ElixirCollector_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1280274246,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ElixirDrop": {
+"gid": 22000028,
+"type": "AreaEffect"
+},
+"ElixirGolem1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000069,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElixirGolem1_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1272391422,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElixirGolem1_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1255613803,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElixirGolem1_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1238836184,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ElixirGolem2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000070,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ElixirGolem2_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2495980966,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ElixirGolem4": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000071,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"ElixirGolem4_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4212188,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"ElixirGolem4_crazy_babyGolemite": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3174985302,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Event_Blackout_Spawner": {
+"building": true,
+"deploy_ms": 0,
+"gid": 468634399,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Event_BushSpawner": {
+"building": true,
+"deploy_ms": 0,
+"gid": 515638705,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Event_Global_Clone_Setup": {
+"gid": 3782818131,
+"type": "AreaEffect"
+},
+"Event_Global_Freeze": {
+"gid": 1961508891,
+"type": "AreaEffect"
+},
+"Event_Global_Freeze_Setup": {
+"gid": 1926956041,
+"type": "AreaEffect"
+},
+"Event_Global_Heal": {
+"gid": 2039629018,
+"type": "AreaEffect"
+},
+"Event_Global_Heal_Setup": {
+"gid": 3092120704,
+"type": "AreaEffect"
+},
+"Event_Global_Invisibility": {
+"gid": 811940603,
+"type": "AreaEffect"
+},
+"Event_Global_Invisibility_Setup": {
+"gid": 1879448937,
+"type": "AreaEffect"
+},
+"Event_Global_Lightning": {
+"gid": 2136241058,
+"type": "AreaEffect"
+},
+"Event_Global_Lightning_Charge1": {
+"gid": 626194866,
+"type": "AreaEffect"
+},
+"Event_Global_Lightning_Projectile": {
+"gid": 384322261,
+"type": "Projectile"
+},
+"Event_Global_Lightning_Setup": {
+"gid": 4040619960,
+"type": "AreaEffect"
+},
+"Event_Global_Lightning_Strike": {
+"gid": 1687922605,
+"type": "AreaEffect"
+},
+"Event_Global_Rage": {
+"gid": 1992879657,
+"type": "AreaEffect"
+},
+"Event_Global_Rage_Setup": {
+"gid": 2677541647,
+"type": "AreaEffect"
+},
+"Event_Heal": {
+"gid": 556754018,
+"type": "AreaEffect"
+},
+"Event_HolidayFeast_AEO": {
+"gid": 2646994783,
+"type": "AreaEffect"
+},
+"Event_HolidayFeast_Pancake": {
+"building": true,
+"deploy_ms": 0,
+"gid": 3127554626,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Event_HolidayFeast_Pancake_Object": {
+"building": true,
+"deploy_ms": 500,
+"gid": 3113268196,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Event_Invisibility": {
+"gid": 2217261987,
+"type": "AreaEffect"
+},
+"Event_Rage": {
+"gid": 2481178353,
+"type": "AreaEffect"
+},
+"Event_VoodooHog": {
+"building": false,
+"deploy_ms": 200,
+"gid": 34000118,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"EvoRoyalGiantPush_EV1": {
+"gid": 141000000,
+"type": "AreaEffect"
+},
+"FireSpirits": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000032,
+"projectile": "FireSpiritsProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"FireSpiritsProjectile": {
+"gid": 10000026,
+"type": "Projectile"
+},
+"FireSpirits_LongRange_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2824971350,
+"projectile": "Furnace_Rework_LongRange_Projectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"FireSpirits_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1408924676,
+"projectile": "FireSpiritsProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"FireSpirits_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1459257533,
+"projectile": "FireSpiritsProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"FireSpirits_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1442479914,
+"projectile": "FireSpiritsProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"FireWallMovingProjectile": {
+"gid": 10000063,
+"type": "Projectile"
+},
+"FireWallProjectile": {
+"gid": 10000062,
+"type": "Projectile"
+},
+"FireballSpell": {
+"gid": 10000000,
+"type": "Projectile"
+},
+"FireballSpellRocketMan": {
+"gid": 10000079,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_child_1": {
+"gid": 2432756384,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_child_2": {
+"gid": 2483089241,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_child_3": {
+"gid": 2466311622,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_child_4": {
+"gid": 2516644479,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_child_5": {
+"gid": 2499866860,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_child_6": {
+"gid": 2550199717,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_grandchild": {
+"gid": 4243775202,
+"type": "Projectile"
+},
+"FireballSpell_chaos_meteor_impact": {
+"gid": 2710104732,
+"type": "Projectile"
+},
+"FireballSpell_crazy1": {
+"gid": 1806639480,
+"type": "Projectile"
+},
+"FireballSpell_crazy2": {
+"gid": 1856972337,
+"type": "Projectile"
+},
+"FireballSpell_crazy2_mirror": {
+"gid": 2449674253,
+"type": "Projectile"
+},
+"FireballSpell_crazy3": {
+"gid": 1840194718,
+"type": "Projectile"
+},
+"FireballSpell_crazy3_AEO": {
+"gid": 1586905713,
+"type": "AreaEffect"
+},
+"Firecracker": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000074,
+"projectile": "FirecrackerProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"FirecrackerExplosion": {
+"gid": 10000072,
+"type": "Projectile"
+},
+"FirecrackerExplosion_EV1": {
+"gid": 142000002,
+"type": "Projectile"
+},
+"FirecrackerFireworksBig_EV1": {
+"gid": 141000001,
+"type": "AreaEffect"
+},
+"FirecrackerFireworksSmall_EV1": {
+"gid": 141000002,
+"type": "AreaEffect"
+},
+"FirecrackerProjectile": {
+"gid": 10000071,
+"type": "Projectile"
+},
+"FirecrackerProjectile_EV1": {
+"gid": 142000001,
+"type": "Projectile"
+},
+"Firecracker_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000064,
+"projectile": "FirecrackerProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Firecracker_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2881187351,
+"projectile": "Firecracker_crazy_1_projectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Firecracker_crazy_1_projectile": {
+"gid": 2495385837,
+"type": "Projectile"
+},
+"Firecracker_crazy_1_projectile_explosion": {
+"gid": 3480491737,
+"type": "Projectile"
+},
+"Firecracker_crazy_1_projectile_explosion_projectile": {
+"gid": 1144163961,
+"type": "Projectile"
+},
+"Firecracker_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2897964970,
+"projectile": "FirecrackerProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Firecracker_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2914742589,
+"projectile": "FirecrackerProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"FirespiritHut": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000014,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"FishBoat": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000045,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Fisherbarrel": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000044,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Fisherman": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000068,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"FishermanProjectile": {
+"gid": 10000064,
+"type": "Projectile"
+},
+"FishermanProjectile_crazy_1": {
+"gid": 2093247716,
+"type": "Projectile"
+},
+"FishermanProjectile_crazy_2": {
+"gid": 2143580573,
+"type": "Projectile"
+},
+"FishermanProjectile_crazy_4": {
+"gid": 2042914859,
+"type": "Projectile"
+},
+"Fisherman_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 734730021,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Fisherman_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 684397164,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Fisherman_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 701174783,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Fisherman_crazy_4": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 650841926,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Fisherman_crazy_4_MiniCage": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 960102052,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Freeze": {
+"gid": 22000001,
+"type": "AreaEffect"
+},
+"FreezeIceGolemite": {
+"gid": 22000007,
+"type": "AreaEffect"
+},
+"Furnace_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3493463885,
+"projectile": "Furnace_Evolution_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Furnace_EV1_Spawn_Spirit_Projectile": {
+"gid": 700797213,
+"type": "Projectile"
+},
+"Furnace_Evolution_Projectile": {
+"gid": 4006524662,
+"type": "Projectile"
+},
+"Furnace_Rework_LongRange_Projectile": {
+"gid": 2389412935,
+"type": "Projectile"
+},
+"Furnace_Rework_Projectile": {
+"gid": 3488249715,
+"type": "Projectile"
+},
+"Furnace_crazy_2_Spawn_ElectroSpirit_Projectile": {
+"gid": 3730920515,
+"type": "Projectile"
+},
+"Furnace_crazy_2_Spawn_IceSpirit_Projectile": {
+"gid": 3885584562,
+"type": "Projectile"
+},
+"Furnace_rework": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4162986129,
+"projectile": "Furnace_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Furnace_rework_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2088200355,
+"projectile": "Furnace_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Furnace_rework_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2104977974,
+"projectile": "FireSpiritsProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Furnace_rework_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2121755593,
+"projectile": "Furnace_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Ghost": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000046,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GhostOverlay": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000045,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ghost_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000050,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ghost_EV1_Clone": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1117840696,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ghost_EV1_Summon_Base": {
+"building": false,
+"deploy_ms": 800,
+"gid": 521058132,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ghost_EV1_Summon_Damage_Area": {
+"gid": 2197291401,
+"type": "AreaEffect"
+},
+"Ghost_EV1_Summon_Left": {
+"building": false,
+"deploy_ms": 800,
+"gid": 4273504452,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ghost_EV1_Summon_Right": {
+"building": false,
+"deploy_ms": 800,
+"gid": 1301624497,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ghost_EV1_Summon_Spawn_Area": {
+"gid": 4069928583,
+"type": "AreaEffect"
+},
+"Giant": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000003,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"GiantBuffProjectile": {
+"gid": 2999627205,
+"type": "Projectile"
+},
+"GiantBuffProjectile_1": {
+"gid": 336625805,
+"type": "Projectile"
+},
+"GiantBuffProjectile_2": {
+"gid": 286292948,
+"type": "Projectile"
+},
+"GiantBuffProjectile_3": {
+"gid": 303070567,
+"type": "Projectile"
+},
+"GiantBuffer": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3682963355,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GiantBuffer_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2752547753,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GiantBuffer_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2702214896,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GiantBuffer_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2718992515,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GiantEvoRage1": {
+"gid": 3035671258,
+"type": "AreaEffect"
+},
+"GiantEvoRage2": {
+"gid": 3018893639,
+"type": "AreaEffect"
+},
+"GiantEvoRage3": {
+"gid": 3002116020,
+"type": "AreaEffect"
+},
+"GiantEvoRage4": {
+"gid": 2985338401,
+"type": "AreaEffect"
+},
+"GiantEvoRageBase": {
+"gid": 3126315794,
+"type": "AreaEffect"
+},
+"GiantGoblinBrawler": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3080286133,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GiantHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 483711865,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"GiantHero_LandingAEO": {
+"gid": 3719646313,
+"type": "AreaEffect"
+},
+"GiantSkeleton": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000020,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GiantSkeletonBomb": {
+"building": true,
+"deploy_ms": 3000,
+"gid": 35000012,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GiantSkeletonExplosion": {
+"gid": 3554385088,
+"type": "AreaEffect"
+},
+"Giant_Crazy_1_Projectile": {
+"gid": 2178282217,
+"type": "Projectile"
+},
+"Giant_Crazy_1_RollingProjectile": {
+"gid": 146775792,
+"type": "Projectile"
+},
+"Giant_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000003,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Giant_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 251659271,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Giant_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 268436890,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Giant_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 285214509,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 180,
+"type": "Character"
+},
+"Gift_Delivery_AEO": {
+"gid": 1035150292,
+"type": "AreaEffect"
+},
+"Gift_Delivery_Dummy": {
+"building": true,
+"deploy_ms": 0,
+"gid": 714212024,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Gift_Delivery_Projectile": {
+"gid": 3315209669,
+"type": "Projectile"
+},
+"GlobalClone": {
+"gid": 22000017,
+"type": "AreaEffect"
+},
+"Goblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000002,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinBarrel": {
+"gid": 10000061,
+"type": "Projectile"
+},
+"GoblinBarrelSpell": {
+"gid": 10000013,
+"type": "Projectile"
+},
+"GoblinBarrelSpell_EV1": {
+"gid": 43633144,
+"type": "Projectile"
+},
+"GoblinBarrelSpell_EV1_Decoy": {
+"gid": 701259767,
+"type": "Projectile"
+},
+"GoblinBarrelSpell_crazy1": {
+"gid": 3961142130,
+"type": "Projectile"
+},
+"GoblinBarrelSpell_crazy2": {
+"gid": 3944364511,
+"type": "Projectile"
+},
+"GoblinBarrelSpell_crazy3": {
+"gid": 3927586892,
+"type": "Projectile"
+},
+"GoblinBrawler": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000060,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GoblinBrawlerDouble": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2251337551,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GoblinBrawlerParty": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000096,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GoblinCage": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000025,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinCage_EV1_GoblinBrawler": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2815542799,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GoblinCage_EV1_TEMPNAME": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2714703542,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinCage_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1818654701,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinCage_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1768321844,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinCage_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1785099463,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinCage_crazy_3_Brawler": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3083512651,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GoblinCannon": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 35000038,
+"projectile": "GoblinBarrel",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinCurse": {
+"gid": 2826993136,
+"type": "AreaEffect"
+},
+"GoblinCurseBase": {
+"gid": 1337499829,
+"type": "AreaEffect"
+},
+"GoblinCurseBase_1": {
+"gid": 3191709373,
+"type": "AreaEffect"
+},
+"GoblinCurseBase_2": {
+"gid": 3141376516,
+"type": "AreaEffect"
+},
+"GoblinCurseBase_3": {
+"gid": 3158154135,
+"type": "AreaEffect"
+},
+"GoblinCurseGoblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1756035616,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinCurseGoblin_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 662645076,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinCurseGoblin_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 712977933,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinCurseGoblin_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 696200314,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinCurse_crazy_1": {
+"gid": 2075466182,
+"type": "AreaEffect"
+},
+"GoblinCurse_crazy_2": {
+"gid": 2058688563,
+"type": "AreaEffect"
+},
+"GoblinCurse_crazy_3": {
+"gid": 2041910944,
+"type": "AreaEffect"
+},
+"GoblinDemolisher": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1613230935,
+"projectile": "GoblinDemolisherProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDemolisherDeathProjectile": {
+"gid": 3653070442,
+"type": "Projectile"
+},
+"GoblinDemolisherDeathProjectile_1": {
+"gid": 1050761978,
+"type": "Projectile"
+},
+"GoblinDemolisherDeathProjectile_2": {
+"gid": 1033984359,
+"type": "Projectile"
+},
+"GoblinDemolisherProjectile": {
+"gid": 2185747298,
+"type": "Projectile"
+},
+"GoblinDemolisherProjectile_1": {
+"gid": 2708359170,
+"type": "Projectile"
+},
+"GoblinDemolisher_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 714100997,
+"projectile": "GoblinDemolisherProjectile_1",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDemolisher_crazy_1_GiantSkeletonBomb": {
+"building": true,
+"deploy_ms": 3000,
+"gid": 4227173320,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDemolisher_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 663768140,
+"projectile": "BombSkeletonProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDemolisher_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 680545759,
+"projectile": "GoblinDemolisherProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDemolisher_kamikaze_form": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1619157290,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinDemolisher_kamikaze_form_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3352666170,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinDemolisher_kamikaze_form_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3335888551,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinDrill": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000058,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDrillDamageArea": {
+"gid": 3666681883,
+"type": "AreaEffect"
+},
+"GoblinDrillDig": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000079,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDrillDig_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 632492814,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDrillDig_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 615715195,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDrillDig_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 598937576,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDrill_EV1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 140000012,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDrill_EV1_Dig": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3086458362,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDrill_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 517217862,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDrill_crazy_1_Dig": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2253567761,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinDrill_crazy_1_copy1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 400383465,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDrill_crazy_1_copy2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 350050608,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDrill_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 500440243,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDrill_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 483662624,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinDummy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000097,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinGiant": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000061,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinGiant_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000060,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinGiant_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1751357058,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinGiant_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1734579439,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinGiant_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1717801820,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 522702339,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinHero_Base": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3733234881,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinHero_Flag_Building": {
+"building": true,
+"deploy_ms": 0,
+"gid": 3434485527,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinHut": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000003,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinHut_Rework": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1959820449,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinHut_Rework_SpearGoblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4238660344,
+"projectile": "SpearGoblinProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinHut_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2203337146,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinHut_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2186559527,
+"projectile": "BlowdartGoblinProjectileParty",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinHut_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2169781908,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinMachine": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4145715956,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinMachineRocketProjectile": {
+"gid": 1726133257,
+"type": "Projectile"
+},
+"GoblinMachine_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 797298138,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinMachine_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 780520519,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinMachine_crazy_2Projectile": {
+"gid": 793904666,
+"type": "Projectile"
+},
+"GoblinMachine_crazy_2Projectile_mini": {
+"gid": 2026168656,
+"type": "Projectile"
+},
+"GoblinMachine_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 763742900,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoblinMachine_crazy_3Projectile": {
+"gid": 602421625,
+"type": "Projectile"
+},
+"GoblinMorphAOEDamage": {
+"gid": 22000053,
+"type": "AreaEffect"
+},
+"GoblinMorphAOEFoe": {
+"gid": 22000052,
+"type": "AreaEffect"
+},
+"GoblinMorphAOEFriend": {
+"gid": 22000050,
+"type": "AreaEffect"
+},
+"GoblinMorphProjectile": {
+"gid": 10000057,
+"type": "Projectile"
+},
+"GoblinParty": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000094,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoblinPartyHut": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000031,
+"projectile": "BlowdartGoblinProjectileParty",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinProjectile": {
+"gid": 10000056,
+"type": "Projectile"
+},
+"GoblinQueenProjectile": {
+"gid": 2614470570,
+"type": "Projectile"
+},
+"GoblinQueenSecondaryTower": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2174680340,
+"projectile": "GoblinQueenSecondaryTowerProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinQueenSecondaryTowerProjectile": {
+"gid": 2997154821,
+"type": "Projectile"
+},
+"GoblinQueenTower": {
+"building": true,
+"deploy_ms": 0,
+"gid": 713927384,
+"projectile": "GoblinQueenProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinQueenTowerTopCharacter": {
+"building": false,
+"deploy_ms": 0,
+"gid": 156242418,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinRocketSilo": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2327988466,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinRocketSilo1": {
+"building": true,
+"deploy_ms": 0,
+"gid": 853052153,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinRocketSilo2": {
+"building": true,
+"deploy_ms": 0,
+"gid": 802719296,
+"projectile": "GoblinRocketSpell",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"GoblinRocketSpell": {
+"gid": 3967723237,
+"type": "Projectile"
+},
+"Goblin_Crazy_2": {
+"building": false,
+"deploy_ms": 500,
+"gid": 3031432492,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Goblin_Stab": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3565953160,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Goblin_dummy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1215270468,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Goblins_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2870570354,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Goblins_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2853792735,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Goblins_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2837015116,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"GoldenKnight": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000092,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"GoldenKnightShield": {
+"gid": 22000013,
+"type": "AreaEffect"
+},
+"GoldenKnight_hut": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1563116754,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Golem": {
+"building": false,
+"deploy_ms": 3000,
+"gid": 34000010,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"GolemDeathExplosion": {
+"gid": 1920492042,
+"type": "AreaEffect"
+},
+"Golem_bush": {
+"building": false,
+"deploy_ms": 3000,
+"gid": 115637647,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Golem_crazy_1": {
+"building": false,
+"deploy_ms": 3000,
+"gid": 733496866,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Golem_crazy_1_deflect_aeo": {
+"gid": 3270165141,
+"type": "AreaEffect"
+},
+"Golem_crazy_2": {
+"building": false,
+"deploy_ms": 3000,
+"gid": 716719247,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Golem_crazy_3": {
+"building": false,
+"deploy_ms": 3000,
+"gid": 699941628,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Golemite": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000011,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"GolemiteDeathExplosion": {
+"gid": 147778104,
+"type": "AreaEffect"
+},
+"Graveyard": {
+"gid": 22000006,
+"type": "AreaEffect"
+},
+"GraveyardOrb": {
+"gid": 22000029,
+"type": "AreaEffect"
+},
+"Graveyard_crazy_1": {
+"building": false,
+"deploy_ms": 0,
+"gid": 595055167,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Graveyard_crazy_2": {
+"gid": 2007038401,
+"type": "AreaEffect"
+},
+"Graveyard_crazy_3": {
+"gid": 1990260782,
+"type": "AreaEffect"
+},
+"Graveyard_rework": {
+"gid": 737088471,
+"type": "AreaEffect"
+},
+"Graveyard_rework_Skeleton": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 119617828,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"GunnerProjectile": {
+"gid": 10000037,
+"type": "Projectile"
+},
+"Heal": {
+"gid": 22000010,
+"type": "AreaEffect"
+},
+"HealBottle": {
+"building": true,
+"deploy_ms": 500,
+"gid": 35000027,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"HealSpirit": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000072,
+"projectile": "HealSpiritProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"HealSpiritProjectile": {
+"gid": 10000077,
+"type": "Projectile"
+},
+"HealSpiritProjectile_1": {
+"gid": 2790462778,
+"type": "Projectile"
+},
+"HealSpiritProjectile_1_dummy_aeo": {
+"gid": 3035822754,
+"type": "AreaEffect"
+},
+"HealSpiritProjectile_2": {
+"gid": 2773685159,
+"type": "Projectile"
+},
+"HealSpirit_Aeo_2": {
+"gid": 1869306071,
+"type": "AreaEffect"
+},
+"HealSpirit_Aeo_2_enemy_damage": {
+"gid": 2706593628,
+"type": "AreaEffect"
+},
+"HealSpirit_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3690893048,
+"projectile": "HealSpiritProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Heal_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2084781588,
+"projectile": "HealSpiritProjectile_1",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Heal_crazy_1_spawned": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 193516221,
+"projectile": "HealSpiritProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Heal_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2135114445,
+"projectile": "HealSpiritProjectile_2",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Heal_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2118336826,
+"projectile": "HealSpiritProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"HeistStorage": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000029,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"HeistStorage3": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000030,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"HogRider": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000021,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"HogRider_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2841667412,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"HogRider_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2892000269,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"HogRider_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2875222650,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Hunter": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000048,
+"projectile": "HunterProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"HunterProjectile": {
+"gid": 10000044,
+"type": "Projectile"
+},
+"HunterProjectile_crazy_1": {
+"gid": 3357862085,
+"type": "Projectile"
+},
+"HunterProjectile_crazy_2": {
+"gid": 3307529228,
+"type": "Projectile"
+},
+"HunterProjectile_crazy_3": {
+"gid": 3324306847,
+"type": "Projectile"
+},
+"Hunter_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000044,
+"projectile": "Hunter_EV1_shotgun_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Hunter_EV1_bear_trap_projectile": {
+"gid": 3393979876,
+"type": "Projectile"
+},
+"Hunter_EV1_shotgun_projectile": {
+"gid": 3839283746,
+"type": "Projectile"
+},
+"Hunter_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 651158840,
+"projectile": "Hunter_crazy_1_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Hunter_crazy_1_Projectile": {
+"gid": 1271870008,
+"type": "Projectile"
+},
+"Hunter_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 701491697,
+"projectile": "HunterProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Hunter_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 684714078,
+"projectile": "HunterProjectile_crazy_3",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"IceGolemite": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000036,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"IceGolemiteDeathArea": {
+"gid": 388686531,
+"type": "AreaEffect"
+},
+"IceGolemiteHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2979504115,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"IceGolemiteHero_Damage_AEO": {
+"gid": 3888601192,
+"type": "AreaEffect"
+},
+"IceGolemiteHero_Death_Aeo": {
+"gid": 3881926177,
+"type": "AreaEffect"
+},
+"IceGolemiteHero_Slow_AEO": {
+"gid": 3113700392,
+"type": "AreaEffect"
+},
+"IceSpirits": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000031,
+"projectile": "IceSpiritsProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"IceSpiritsAOE_EV1": {
+"gid": 1925389688,
+"type": "AreaEffect"
+},
+"IceSpiritsProjectile": {
+"gid": 10000030,
+"type": "Projectile"
+},
+"IceSpiritsProjectile_EV1": {
+"gid": 4032081219,
+"type": "Projectile"
+},
+"IceSpiritsProjectile_crazy1": {
+"gid": 3133879147,
+"type": "Projectile"
+},
+"IceSpiritsProjectile_crazy2": {
+"gid": 3150656766,
+"type": "Projectile"
+},
+"IceSpirits_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000030,
+"projectile": "IceSpiritsProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"IceSpirits_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2999971873,
+"projectile": "IceSpiritsProjectile_crazy1",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"IceSpirits_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2949639016,
+"projectile": "IceSpiritsProjectile_crazy2",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"IceSpirits_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2966416635,
+"projectile": "IceSpiritsProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"IceWizard": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000023,
+"projectile": "ice_wizardProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"IceWizardCold": {
+"gid": 22000011,
+"type": "AreaEffect"
+},
+"IceWizardColdHero": {
+"gid": 275851837,
+"type": "AreaEffect"
+},
+"IceWizardCold_crazy_1": {
+"gid": 2884787371,
+"type": "AreaEffect"
+},
+"IceWizardCold_crazy_2": {
+"gid": 2901564990,
+"type": "AreaEffect"
+},
+"IceWizardCold_crazy_3": {
+"gid": 2918342609,
+"type": "AreaEffect"
+},
+"IceWizardHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1741956296,
+"projectile": "IceWizardHeroProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"IceWizardHeroFloatingCube": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 719442571,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"IceWizardHeroProjectile": {
+"gid": 2603129653,
+"type": "Projectile"
+},
+"IceWizardHero_FreezeAeo": {
+"gid": 1982660862,
+"type": "AreaEffect"
+},
+"IceWizardHero_FreezeAeo_Dummy": {
+"gid": 1719409909,
+"type": "AreaEffect"
+},
+"IceWizardHero_IceCube": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3860652037,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 40,
+"type": "Character"
+},
+"IceWizard_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2736855422,
+"projectile": "ice_wizardProjectile_crazy_1",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"IceWizard_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2720077803,
+"projectile": "ice_wizardProjectile_crazy_2",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"IceWizard_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2703300184,
+"projectile": "ice_wizardProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"InfernoDragon": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000038,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"InfernoDragon_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000037,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"InfernoDragon_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1466541942,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"InfernoDragon_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1449764323,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"InfernoDragon_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1432986704,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"InfernoTower": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000005,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"InfernoTower_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 4011711258,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"InfernoTower_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3994933639,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"InfernoTower_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3978156020,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"InvisibilityArea": {
+"gid": 22000039,
+"type": "AreaEffect"
+},
+"InvisibilityBottle": {
+"building": true,
+"deploy_ms": 500,
+"gid": 35000061,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingProjectile": {
+"gid": 10000001,
+"type": "Projectile"
+},
+"KingTower3": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000028,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTowerClanBoatAttacker": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000049,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTowerClanBoatDefender": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000050,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTowerMiddle": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000016,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_AllRandom": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2710032823,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_Battleground": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000034,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_Gift_Delivery": {
+"building": true,
+"deploy_ms": 0,
+"gid": 4106604828,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_IgnoreBarrel": {
+"building": true,
+"deploy_ms": 0,
+"gid": 3964723959,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_LowHP": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000074,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_SpawnMelee": {
+"building": true,
+"deploy_ms": 0,
+"gid": 1934379216,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_SpookyChess": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2317816856,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"KingTower_chess": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000077,
+"projectile": "KingProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Knight": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000000,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"KnightHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3857463105,
+"projectile": null,
+"shield_per_hp": 0.2898550724637681,
+"speed": 60,
+"type": "Character"
+},
+"Knight_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000000,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Knight_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2338612975,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Knight_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2355390594,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Knight_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2372168213,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 30,
+"type": "Character"
+},
+"Knight_hero_TauntAEO": {
+"gid": 4133291585,
+"type": "AreaEffect"
+},
+"LavaHound": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000028,
+"projectile": "LavaHoundProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"LavaHoundProjectile": {
+"gid": 10000024,
+"type": "Projectile"
+},
+"LavaHound_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3764221226,
+"projectile": "LavaHoundProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"LavaHound_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3747443607,
+"projectile": "LavaHoundProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"LavaHound_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3730665988,
+"projectile": "LavaHoundProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"LavaPupProjectile": {
+"gid": 10000025,
+"type": "Projectile"
+},
+"LavaPups": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000029,
+"projectile": "LavaPupProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"LighningSpell": {
+"gid": 10000018,
+"type": "Projectile"
+},
+"Lightning": {
+"gid": 22000002,
+"type": "AreaEffect"
+},
+"Lightning_crazy1": {
+"gid": 2348925942,
+"type": "AreaEffect"
+},
+"Lightning_crazy1_projectile": {
+"gid": 4127993453,
+"type": "Projectile"
+},
+"Lightning_crazy2": {
+"gid": 2332148323,
+"type": "AreaEffect"
+},
+"Lightning_crazy2_aeo": {
+"gid": 3397344675,
+"type": "AreaEffect"
+},
+"Lightning_crazy2_projectile": {
+"gid": 1701558086,
+"type": "Projectile"
+},
+"Lightning_crazy3": {
+"gid": 2315370704,
+"type": "AreaEffect"
+},
+"Lightning_crazy3_extra_projectile": {
+"gid": 2985793400,
+"type": "Projectile"
+},
+"Lightning_crazy3_projectile": {
+"gid": 2539313799,
+"type": "Projectile"
+},
+"LittlePrince": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2349794045,
+"projectile": "LittlePrinceProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"LittlePrinceProjectile": {
+"gid": 212668208,
+"type": "Projectile"
+},
+"LogProjectile": {
+"gid": 10000031,
+"type": "Projectile"
+},
+"LogProjectileRolling": {
+"gid": 10000032,
+"type": "Projectile"
+},
+"LogProjectileRolling_crazy1": {
+"gid": 4004769805,
+"type": "Projectile"
+},
+"LogProjectileRolling_crazy2": {
+"gid": 3954436948,
+"type": "Projectile"
+},
+"LogProjectileRolling_crazy3": {
+"gid": 3971214567,
+"type": "Projectile"
+},
+"LogProjectileRolling_crazy3_backwards": {
+"gid": 710761686,
+"type": "Projectile"
+},
+"LogProjectile_crazy1": {
+"gid": 2450137364,
+"type": "Projectile"
+},
+"LogProjectile_crazy2": {
+"gid": 2500470221,
+"type": "Projectile"
+},
+"LogProjectile_crazy3": {
+"gid": 2483692602,
+"type": "Projectile"
+},
+"LogicProjectileRolling_crazy_1_dummy": {
+"gid": 3026460246,
+"type": "AreaEffect"
+},
+"LogicProjectileRolling_crazy_3_dummy": {
+"gid": 2812531804,
+"type": "AreaEffect"
+},
+"LoveBuffAOE": {
+"gid": 3194272763,
+"type": "AreaEffect"
+},
+"MagicBomb": {
+"building": true,
+"deploy_ms": 500,
+"gid": 35000017,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"MagicBombExplosion": {
+"gid": 501578075,
+"type": "AreaEffect"
+},
+"MegaCannonProjectile": {
+"gid": 10000046,
+"type": "Projectile"
+},
+"MegaDeflect": {
+"gid": 22000058,
+"type": "AreaEffect"
+},
+"MegaDeflectBuff": {
+"gid": 22000059,
+"type": "AreaEffect"
+},
+"MegaKnight": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000054,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaKnightAppear": {
+"gid": 10000040,
+"type": "Projectile"
+},
+"MegaKnight_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000055,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaKnight_EV1_appear": {
+"gid": 2451055628,
+"type": "Projectile"
+},
+"MegaKnight_chaos_mega_punch": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2867658580,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaKnight_chaos_mega_punch_appear": {
+"gid": 1069132174,
+"type": "Projectile"
+},
+"MegaKnight_chaos_mega_punch_morph_dummy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2846761506,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaKnight_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 977649725,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaKnight_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 927316868,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaKnight_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 944094487,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaMinion": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000037,
+"projectile": "MegaMinionSpit",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaMinionHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2124818796,
+"projectile": "MegaMinionHeroProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaMinionHeroProjectile": {
+"gid": 1966618565,
+"type": "Projectile"
+},
+"MegaMinionSpit": {
+"gid": 10000033,
+"type": "Projectile"
+},
+"MegaMinionSpit_DoubleDamage": {
+"gid": 3288326569,
+"type": "Projectile"
+},
+"MegaMinion_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 101874082,
+"projectile": "MegaMinion_crazy_1_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaMinion_crazy_1_projectile": {
+"gid": 3480695698,
+"type": "Projectile"
+},
+"MegaMinion_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 85096463,
+"projectile": "MegaMinion_crazy_2_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaMinion_crazy_2_projectile": {
+"gid": 1117045737,
+"type": "Projectile"
+},
+"MegaMinion_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 68318844,
+"projectile": "MegaMinionSpit",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MegaMonk": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000111,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"MergeMaidenProjectile_Mounted": {
+"gid": 2681389206,
+"type": "Projectile"
+},
+"MergeMaiden_Mounted": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 503243775,
+"projectile": "MergeMaidenProjectile_Mounted",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MergeMaiden_Normal": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 410228246,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MightyMiner": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000077,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MightyMinerBomb": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000018,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"MightyMinerExplosion": {
+"gid": 1077577377,
+"type": "AreaEffect"
+},
+"Miner": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000033,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Miner_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1105022089,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Miner_crazy_1_aeo": {
+"gid": 2533240838,
+"type": "AreaEffect"
+},
+"Miner_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1054689232,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Miner_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1071466851,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MiniPekka": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000016,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MiniPekkaHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3126564425,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MiniPekka_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 22090231,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MiniPekka_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 38867850,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MiniPekka_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 55645469,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MiniZapMachine": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000047,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MiniZapMachine_Crazy1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 800164164,
+"projectile": "ZapMachineProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"MiniZapMachine_Crazy3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 833719402,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Minion": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000005,
+"projectile": "MinionSpit",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MinionGiant": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3268746011,
+"projectile": "MinionGiant_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MinionGiant_Projectile": {
+"gid": 3520159213,
+"type": "Projectile"
+},
+"MinionHorde_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000022,
+"projectile": "MinionHorde_EV1_spit",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"MinionHorde_EV1_spit": {
+"gid": 2614052818,
+"type": "Projectile"
+},
+"MinionSpit": {
+"gid": 10000007,
+"type": "Projectile"
+},
+"Monk": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000098,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MonkPushback": {
+"gid": 10000053,
+"type": "Projectile"
+},
+"Morph_SkeletonsDamage_AOE": {
+"gid": 22000070,
+"type": "AreaEffect"
+},
+"Morph_SkeletonsFoe_AOE": {
+"gid": 22000069,
+"type": "AreaEffect"
+},
+"Morph_SkeletonsFriend_AOE": {
+"gid": 22000068,
+"type": "AreaEffect"
+},
+"Mortar": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 35000004,
+"projectile": "MortarProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"MortarMultiProjectile": {
+"gid": 10000052,
+"type": "Projectile"
+},
+"MortarProjectile": {
+"gid": 10000008,
+"type": "Projectile"
+},
+"MortarProjectile_EV1": {
+"gid": 142000003,
+"type": "Projectile"
+},
+"MortarProjectile_EV1_crazy_1": {
+"gid": 3377862691,
+"type": "Projectile"
+},
+"MortarProjectile_EV1_crazy_2": {
+"gid": 3394640310,
+"type": "Projectile"
+},
+"MortarProjectile_EV1_crazy_3": {
+"gid": 3411417929,
+"type": "Projectile"
+},
+"Mortar_EV1": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 140000002,
+"projectile": "MortarProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Mortar_Owned": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000057,
+"projectile": "MortarProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Mortar_Unowned": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000056,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Mortar_crazy_1": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 1345536783,
+"projectile": "MortarProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Mortar_crazy_2": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 1362314402,
+"projectile": "Mortar_crazy_2_projectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Mortar_crazy_2_projectile": {
+"gid": 351435882,
+"type": "Projectile"
+},
+"Mortar_crazy_3": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 1379092021,
+"projectile": "MortarProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"MountedArcher": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3356314603,
+"projectile": "RoyalHogs_crazy_2_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MovingCannon": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000053,
+"projectile": "MovingCannonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MovingCannonProjectile": {
+"gid": 10000038,
+"type": "Projectile"
+},
+"MovingCannonProjectile_crazy_3": {
+"gid": 69482978,
+"type": "Projectile"
+},
+"MovingCannon_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3684679949,
+"projectile": "MovingCannonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MovingCannon_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3634347092,
+"projectile": "MovingCannonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MovingCannon_crazy_2_slower": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1276209227,
+"projectile": "MovingCannonProjectile",
+"shield_per_hp": 0.0,
+"speed": 30,
+"type": "Character"
+},
+"MovingCannon_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3651124711,
+"projectile": "MovingCannonProjectile",
+"shield_per_hp": 0.5007072135785007,
+"speed": 60,
+"type": "Character"
+},
+"Musketeer": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000014,
+"projectile": "MusketeerProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MusketeerHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 130283371,
+"projectile": "MusketeerProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"MusketeerProjectile": {
+"gid": 10000014,
+"type": "Projectile"
+},
+"MusketeerProjectile_crazy1": {
+"gid": 3751584471,
+"type": "Projectile"
+},
+"MusketeerProjectile_crazy2": {
+"gid": 3768362090,
+"type": "Projectile"
+},
+"MusketeerTurret": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 459728457,
+"projectile": "MusketeerTurret_Projectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"MusketeerTurret_KnockBack": {
+"gid": 2303508963,
+"type": "Projectile"
+},
+"MusketeerTurret_Projectile": {
+"gid": 3159342803,
+"type": "Projectile"
+},
+"Musketeer_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000014,
+"projectile": "MusketeerProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Musketeer_EV1_normal_projectile": {
+"gid": 860344804,
+"type": "Projectile"
+},
+"Musketeer_EV1_snipe_projectile": {
+"gid": 4137782218,
+"type": "Projectile"
+},
+"Musketeer_crazy_1_a": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1970967765,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Musketeer_crazy_1_b": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1920634908,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Musketeer_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3548298708,
+"projectile": "MusketeerProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Musketeer_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3565076327,
+"projectile": "Musketeer_crazy_3_Projectile_Scatter",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Musketeer_crazy_3_Projectile_Primary": {
+"gid": 3188524676,
+"type": "Projectile"
+},
+"Musketeer_crazy_3_Projectile_Scatter": {
+"gid": 4158973104,
+"type": "Projectile"
+},
+"Musketeer_hero_DummyBuilding": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 1164891895,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"MysteryBuff_AxeManProjectile": {
+"gid": 10000093,
+"type": "Projectile"
+},
+"MysteryBuff_BlowdartGoblinProjectile": {
+"gid": 1178810398,
+"type": "Projectile"
+},
+"MysteryBuff_BombSkeletonProjectile": {
+"gid": 10000090,
+"type": "Projectile"
+},
+"MysteryBuff_BombTowerProjectile": {
+"gid": 10000091,
+"type": "Projectile"
+},
+"MysteryBuff_SkeletonDragonProjectile": {
+"gid": 10000092,
+"type": "Projectile"
+},
+"MysteryBuff_SpearGoblinProjectile": {
+"gid": 1990208044,
+"type": "Projectile"
+},
+"MysteryBuff_WitchProjectile": {
+"gid": 10000089,
+"type": "Projectile"
+},
+"Neutral_RageBarbarians": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000036,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ObstacleBush": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000026,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Pekka": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000004,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Pekka_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000004,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Pekka_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 792166946,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Pekka_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 758611708,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Pekka_crazy_mini": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1364563576,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"Phoenix": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000107,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"PhoenixEgg": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000109,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 40,
+"type": "Character"
+},
+"PhoenixEgg_crazy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2164620342,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 1,
+"type": "Character"
+},
+"PhoenixFireball": {
+"gid": 10000054,
+"type": "Projectile"
+},
+"PhoenixFireball_chaos_2": {
+"gid": 423110394,
+"type": "Projectile"
+},
+"PhoenixFireball_chaos_3": {
+"gid": 439888013,
+"type": "Projectile"
+},
+"PhoenixFireball_crazy": {
+"gid": 4170420554,
+"type": "Projectile"
+},
+"PhoenixNoRespawn": {
+"building": false,
+"deploy_ms": 733,
+"gid": 34000108,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Phoenix_chaos_3_egg": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 552667400,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 40,
+"type": "Character"
+},
+"Phoenix_crazy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3233923201,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Phoenix_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2887621905,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Phoenix_crazy_1_PhoenixEgg_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4241628994,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 40,
+"type": "Character"
+},
+"Phoenix_crazy_1_projectile_1": {
+"gid": 134980735,
+"type": "Projectile"
+},
+"Phoenix_crazy_1_second": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1229946006,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Phoenix_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2837289048,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Phoenix_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2854066667,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Poison": {
+"gid": 22000004,
+"type": "AreaEffect"
+},
+"Poison_crazy1": {
+"gid": 967578194,
+"type": "AreaEffect"
+},
+"Poison_crazy2": {
+"gid": 950800575,
+"type": "AreaEffect"
+},
+"Poison_crazy2_2": {
+"gid": 2455606742,
+"type": "AreaEffect"
+},
+"Poison_crazy2_3": {
+"gid": 2472384361,
+"type": "AreaEffect"
+},
+"Poison_crazy2_4": {
+"gid": 2489161980,
+"type": "AreaEffect"
+},
+"Poison_crazy2_5": {
+"gid": 2505939599,
+"type": "AreaEffect"
+},
+"Poison_crazy2_6": {
+"gid": 2522717218,
+"type": "AreaEffect"
+},
+"Poison_crazy2_7": {
+"gid": 2539494837,
+"type": "AreaEffect"
+},
+"Poison_crazy2_8": {
+"gid": 2556272456,
+"type": "AreaEffect"
+},
+"Poison_crazy3": {
+"gid": 934022956,
+"type": "AreaEffect"
+},
+"Prince": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000018,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"PrinceBuff": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000117,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"PrinceTower_chess": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000079,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Prince_Chess": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000113,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Prince_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2413300771,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Prince_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2430078390,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Prince_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2446856009,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Princess": {
+"building": false,
+"deploy_ms": 1200,
+"gid": 34000025,
+"projectile": "PrincessProjectileDeco",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"PrincessProjectile": {
+"gid": 10000022,
+"type": "Projectile"
+},
+"PrincessProjectileDeco": {
+"gid": 10000023,
+"type": "Projectile"
+},
+"PrincessTowerClanBoatDefender": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000051,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"PrincessTowerSwapping": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000022,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"PrincessTower_AllRandom": {
+"building": true,
+"deploy_ms": 0,
+"gid": 968743463,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"PrincessTower_Battleground": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000035,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"PrincessTower_IgnoreBarrel": {
+"building": true,
+"deploy_ms": 0,
+"gid": 2470265479,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"PrincessTower_LowHP": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000075,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"PrincessTower_SpookyChess": {
+"building": true,
+"deploy_ms": 0,
+"gid": 1735597064,
+"projectile": "VoodooProjectile_SpookyChess",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"PrincessTower_chess": {
+"building": true,
+"deploy_ms": 0,
+"gid": 35000076,
+"projectile": "ArcherQueenArrow_Chess",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Princess_EV1": {
+"building": false,
+"deploy_ms": 1200,
+"gid": 139000026,
+"projectile": "PrincessProjectileDeco",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Princess_EV1_DeathFreeze": {
+"gid": 4058449089,
+"type": "AreaEffect"
+},
+"Princess_EV1_DeathFreeze_Damage": {
+"gid": 2961610551,
+"type": "AreaEffect"
+},
+"Princess_EV1_FreezeProjectile": {
+"gid": 455200077,
+"type": "Projectile"
+},
+"Princess_EV1_FreezeProjectileDeco": {
+"gid": 947461228,
+"type": "Projectile"
+},
+"Princess_EV1_Projectile": {
+"gid": 3926731502,
+"type": "Projectile"
+},
+"Princess_EV1_ProjectileDeco": {
+"gid": 2696413867,
+"type": "Projectile"
+},
+"Princess_EV1_projectile_aeo": {
+"gid": 3649227639,
+"type": "AreaEffect"
+},
+"Princess_chaos_1": {
+"building": false,
+"deploy_ms": 1200,
+"gid": 2925308572,
+"projectile": "PrincessProjectileDeco",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Princess_crazy_2": {
+"building": false,
+"deploy_ms": 1200,
+"gid": 2330505380,
+"projectile": "PrincessProjectileDeco",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Princess_crazy_3": {
+"building": false,
+"deploy_ms": 1200,
+"gid": 2347282999,
+"projectile": "PrincessProjectileDeco",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Rage": {
+"gid": 22000000,
+"type": "AreaEffect"
+},
+"RageBarbarian": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000030,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RageBarbarianBottle": {
+"building": true,
+"deploy_ms": 500,
+"gid": 35000015,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"RageBarbarianBottleEvo": {
+"building": true,
+"deploy_ms": 500,
+"gid": 3222497659,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"RageBarbarianDummyForSpawn": {
+"gid": 3777384408,
+"type": "AreaEffect"
+},
+"RageBarbarianEvoDummyForSpawn": {
+"gid": 2897836904,
+"type": "AreaEffect"
+},
+"RageBarbarianEvoGhost": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2162857794,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RageBarbarian_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000035,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RageBottle": {
+"building": true,
+"deploy_ms": 500,
+"gid": 35000064,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"RageBottle_crazy_1": {
+"building": true,
+"deploy_ms": 500,
+"gid": 1853727159,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"RageBottle_crazy_2": {
+"building": true,
+"deploy_ms": 500,
+"gid": 1870504778,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"RageBottle_crazy_3": {
+"building": true,
+"deploy_ms": 500,
+"gid": 1887282397,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"RageDamage": {
+"gid": 22000045,
+"type": "AreaEffect"
+},
+"RageDamage_crazy_1": {
+"gid": 2271444871,
+"type": "AreaEffect"
+},
+"RageDamage_crazy_2": {
+"gid": 2288222490,
+"type": "AreaEffect"
+},
+"RageDamage_crazy_3": {
+"gid": 2305000109,
+"type": "AreaEffect"
+},
+"Rage_crazy_1": {
+"gid": 1521680986,
+"type": "AreaEffect"
+},
+"Rage_crazy_2": {
+"gid": 1504903367,
+"type": "AreaEffect"
+},
+"Rage_crazy_3": {
+"gid": 1488125748,
+"type": "AreaEffect"
+},
+"Ram": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000064,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RamRider": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000065,
+"projectile": "RamRiderBola",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RamRiderBola": {
+"gid": 10000050,
+"type": "Projectile"
+},
+"RamRider_crazy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2118133646,
+"projectile": "AxeManProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RamRider_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3756800182,
+"projectile": "RamRider_crazy_1_bola",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RamRider_crazy_1_bola": {
+"gid": 2691518613,
+"type": "Projectile"
+},
+"RamRider_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3740022563,
+"projectile": "RamRider_crazy_2_bola",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RamRider_crazy_2_bola": {
+"gid": 1644972558,
+"type": "Projectile"
+},
+"Ram_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 571698446,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Ram_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 554920827,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Ram_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 538143208,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RascalBoy": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000052,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RascalGirl": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000055,
+"projectile": "RascalGirlProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"RascalGirlProjectile": {
+"gid": 10000048,
+"type": "Projectile"
+},
+"Rascals_chaos_giant": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3913909254,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Recruit": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000051,
+"projectile": null,
+"shield_per_hp": 0.4392523364485981,
+"speed": 60,
+"type": "Character"
+},
+"Recruit_Chess": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000112,
+"projectile": null,
+"shield_per_hp": 0.4519230769230769,
+"speed": 0,
+"type": "Character"
+},
+"Recruit_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000047,
+"projectile": null,
+"shield_per_hp": 0.4392523364485981,
+"speed": 60,
+"type": "Character"
+},
+"RocketSpell": {
+"gid": 10000012,
+"type": "Projectile"
+},
+"RocketSpell_crazy_1": {
+"gid": 2788370538,
+"type": "Projectile"
+},
+"RocketSpell_crazy_1_bounce": {
+"gid": 3091892903,
+"type": "Projectile"
+},
+"RocketSpell_crazy_3": {
+"gid": 2754815300,
+"type": "Projectile"
+},
+"Rocket_chaos_tactical_nuke": {
+"gid": 1140395765,
+"type": "Projectile"
+},
+"Ronin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3444247204,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ronin_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2251615306,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ronin_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2234837687,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Ronin_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2218060068,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"RoyalDelivery": {
+"building": true,
+"deploy_ms": 2000,
+"gid": 35000048,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"RoyalDeliveryArea": {
+"gid": 22000034,
+"type": "AreaEffect"
+},
+"RoyalDeliveryArea_crazy_1": {
+"gid": 1658451899,
+"type": "AreaEffect"
+},
+"RoyalDeliveryArea_crazy_2": {
+"gid": 1675229518,
+"type": "AreaEffect"
+},
+"RoyalDeliveryArea_crazy_3": {
+"gid": 1692007137,
+"type": "AreaEffect"
+},
+"RoyalDeliveryProjectile": {
+"gid": 10000081,
+"type": "Projectile"
+},
+"RoyalDeliveryProjectile_crazy_1": {
+"gid": 3322769400,
+"type": "Projectile"
+},
+"RoyalDeliveryProjectile_crazy_2": {
+"gid": 3373102257,
+"type": "Projectile"
+},
+"RoyalDeliveryProjectile_crazy_3": {
+"gid": 3356324638,
+"type": "Projectile"
+},
+"RoyalDelivery_Dummy_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2631554222,
+"projectile": null,
+"shield_per_hp": 94.0,
+"speed": 60,
+"type": "Character"
+},
+"RoyalGiant": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000024,
+"projectile": "RoyalGiantProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"RoyalGiantProjectile": {
+"gid": 10000021,
+"type": "Projectile"
+},
+"RoyalGiantProjectile_EV1": {
+"gid": 142000000,
+"type": "Projectile"
+},
+"RoyalGiantProjectile_crazy_1": {
+"gid": 3579120779,
+"type": "Projectile"
+},
+"RoyalGiantProjectile_crazy_3": {
+"gid": 3612676017,
+"type": "Projectile"
+},
+"RoyalGiant_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000024,
+"projectile": "RoyalGiantProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"RoyalGiant_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 237323606,
+"projectile": "RoyalGiantProjectile_crazy_1",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"RoyalGiant_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 220545987,
+"projectile": "RoyalGiantProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"RoyalGiant_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 203768368,
+"projectile": "RoyalGiantProjectile_crazy_3",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"RoyalHog": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000059,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RoyalHog_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1788377982,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RoyalHog_EV1_Grounded": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2602427661,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RoyalHog_EV1_Landing_Damage_Area": {
+"gid": 610376843,
+"type": "AreaEffect"
+},
+"RoyalHogs_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1405445978,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RoyalHogs_crazy_1_DeathSpawn": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2686709062,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RoyalHogs_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1388668359,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RoyalHogs_crazy_2_projectile": {
+"gid": 3163341217,
+"type": "Projectile"
+},
+"RoyalHogs_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1371890740,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"RoyalHogs_crazy_3_death_projectile": {
+"gid": 2405813567,
+"type": "Projectile"
+},
+"SantaPresent": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000063,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SantaPresentBoostClone": {
+"gid": 22000044,
+"type": "AreaEffect"
+},
+"SantaPresentBoostHeal": {
+"gid": 22000047,
+"type": "AreaEffect"
+},
+"SantaPresentBoostInvisibility": {
+"gid": 22000048,
+"type": "AreaEffect"
+},
+"SantaPresentBoostRage": {
+"gid": 22000049,
+"type": "AreaEffect"
+},
+"ShieldArea": {
+"gid": 22000043,
+"type": "AreaEffect"
+},
+"Skeleton": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000008,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonArmy_EV1_General": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3028789620,
+"projectile": null,
+"shield_per_hp": 1.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonArmy_EV1_General_Base": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2021803420,
+"projectile": null,
+"shield_per_hp": 1.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonArmy_EV1_Soldier": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3912836134,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonArmy_EV1_Spectral": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2694113564,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SkeletonArmy_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2533598714,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonBalloon": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000056,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonBalloonEvoDummyAeO": {
+"gid": 4270794172,
+"type": "AreaEffect"
+},
+"SkeletonBalloonEvoDummyAeO_DEATH": {
+"gid": 3223142161,
+"type": "AreaEffect"
+},
+"SkeletonBalloonEvoDummyAeO_EXTRA": {
+"gid": 3417761189,
+"type": "AreaEffect"
+},
+"SkeletonBalloonExplosion": {
+"gid": 3782760620,
+"type": "AreaEffect"
+},
+"SkeletonBalloon_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000056,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonBalloon_chaos_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4251971529,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonBalloon_chaos_1_controler": {
+"gid": 2676416751,
+"type": "AreaEffect"
+},
+"SkeletonBalloon_chaos_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4201638672,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonBalloon_chaos_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4218416291,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonBalloon_chaos_3_fly": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1511143893,
+"projectile": "BombSkeletonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SkeletonBalloon_chaos_3_ground": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3244443975,
+"projectile": "BombSkeletonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SkeletonBalloon_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3865275332,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonContainer": {
+"building": true,
+"deploy_ms": 600,
+"gid": 35000019,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SkeletonContainerNew": {
+"building": true,
+"deploy_ms": 600,
+"gid": 2684001628,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SkeletonContainerNew_chaos_1": {
+"building": true,
+"deploy_ms": 600,
+"gid": 3794629071,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SkeletonContainerNew_chaos_2": {
+"building": true,
+"deploy_ms": 600,
+"gid": 3811406690,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SkeletonContainerNew_chaos_3": {
+"building": true,
+"deploy_ms": 600,
+"gid": 3828184309,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SkeletonDragon": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000082,
+"projectile": "SkeletonDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonDragonProjectile": {
+"gid": 10000082,
+"type": "Projectile"
+},
+"SkeletonKing": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000086,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SkeletonKingGraveyard": {
+"gid": 22000015,
+"type": "AreaEffect"
+},
+"SkeletonKingSkeleton": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000089,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonTrooper": {
+"building": false,
+"deploy_ms": 100,
+"gid": 751554542,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SkeletonTrooper_Landing_AEO": {
+"gid": 856278373,
+"type": "AreaEffect"
+},
+"SkeletonWarrior": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000027,
+"projectile": null,
+"shield_per_hp": 3.125,
+"speed": 90,
+"type": "Character"
+},
+"SkeletonWarrior_SpookyChess": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 618920923,
+"projectile": null,
+"shield_per_hp": 3.125,
+"speed": 0,
+"type": "Character"
+},
+"Skeleton_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000010,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Skeleton_chaos_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3634165844,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Skeleton_chaos_1_aeo_controller": {
+"gid": 3809566998,
+"type": "AreaEffect"
+},
+"Skeleton_chaos_2": {
+"gid": 178467383,
+"type": "Projectile"
+},
+"Skeletons_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4128975938,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Skeletons_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4112198319,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Skeletons_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4095420700,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SneakyArcherArrow": {
+"gid": 10000028,
+"type": "Projectile"
+},
+"SnowballSpell": {
+"gid": 10000049,
+"type": "Projectile"
+},
+"SnowballSpell_EV1": {
+"gid": 2027482167,
+"type": "Projectile"
+},
+"SnowballSpell_EV1_Rolling": {
+"gid": 283318005,
+"type": "Projectile"
+},
+"SnowballSpell_EV1_Rolling_after_first_capture": {
+"gid": 3547637804,
+"type": "Projectile"
+},
+"SnowballSpell_crazy_1": {
+"gid": 4187385272,
+"type": "Projectile"
+},
+"SnowballSpell_crazy_2": {
+"gid": 4237718129,
+"type": "Projectile"
+},
+"SnowballSpell_crazy_3": {
+"gid": 4220940510,
+"type": "Projectile"
+},
+"SpearGoblin": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000019,
+"projectile": "SpearGoblinProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SpearGoblinGiant": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000063,
+"projectile": "SpearGoblinGiantProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SpearGoblinGiantProjectile": {
+"gid": 3308507826,
+"type": "Projectile"
+},
+"SpearGoblinGiant_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1717212458,
+"projectile": "SpearGoblinGiantProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SpearGoblinGiant_LongRange": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1666150943,
+"projectile": "SpearGoblinGiantProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SpearGoblinGiant_Sparkies": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1355244836,
+"projectile": "SpearGoblinGiant_Sparkies_ZapMachineProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SpearGoblinGiant_Sparkies_ZapMachineProjectile": {
+"gid": 661637344,
+"type": "Projectile"
+},
+"SpearGoblinParty": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000095,
+"projectile": "SpearGoblinPartyProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SpearGoblinPartyProjectile": {
+"gid": 10000059,
+"type": "Projectile"
+},
+"SpearGoblinProjectile": {
+"gid": 10000019,
+"type": "Projectile"
+},
+"SpearGoblin_Dummy": {
+"building": false,
+"deploy_ms": 500,
+"gid": 3812815857,
+"projectile": "SpearGoblinProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SpellCauldron": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2478819948,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SpellCauldron_effect": {
+"building": true,
+"deploy_ms": 500,
+"gid": 1920767424,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SuperArcher": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000100,
+"projectile": "SuperArcherChargeArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuperArcherChargeArrow": {
+"gid": 10000075,
+"type": "Projectile"
+},
+"SuperArcherChargePull": {
+"gid": 22000035,
+"type": "AreaEffect"
+},
+"SuperEliteArcher": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000088,
+"projectile": "SuperEliteArcherArrow",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuperEliteArcherArrow": {
+"gid": 10000055,
+"type": "Projectile"
+},
+"SuperFreezeIceGolemite": {
+"gid": 22000032,
+"type": "AreaEffect"
+},
+"SuperHogRider": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000090,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SuperHogRider_Terry": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000099,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"SuperIceGolemite": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000091,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 30,
+"type": "Character"
+},
+"SuperIceGolemiteDeathArea": {
+"gid": 933941762,
+"type": "AreaEffect"
+},
+"SuperKnight": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3191230630,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuperKnight_ShieldAEO": {
+"gid": 267228974,
+"type": "AreaEffect"
+},
+"SuperLavaHound": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000085,
+"projectile": "LavaHoundProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"SuperLavaHound2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000087,
+"projectile": "LavaHoundProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"SuperMiniPekka": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000105,
+"projectile": "SuperMiniPekkaHit",
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"SuperMiniPekkaHit": {
+"gid": 10000083,
+"type": "Projectile"
+},
+"SuperMiniPekkaPancakes": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000032,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"SuperMiniPekkaPancakesHeal": {
+"gid": 22000033,
+"type": "AreaEffect"
+},
+"SuperRage_AOE": {
+"gid": 22000071,
+"type": "AreaEffect"
+},
+"SuperWitch": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000078,
+"projectile": "VoodooProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuperWitchCurse": {
+"gid": 22000012,
+"type": "AreaEffect"
+},
+"SuperWitchProjectile": {
+"gid": 10000074,
+"type": "Projectile"
+},
+"SuspiciousBush": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3589612945,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuspiciousBush_Crazy1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1553889738,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuspiciousBush_Crazy2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1537112119,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuspiciousBush_Crazy3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1520334500,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"SuspiciousBush_DummyAEO": {
+"gid": 2322560014,
+"type": "AreaEffect"
+},
+"SuspiciousBush_DummyAEO_Crazy1": {
+"gid": 3771194855,
+"type": "AreaEffect"
+},
+"SuspiciousBush_DummyAEO_Crazy2": {
+"gid": 3787972474,
+"type": "AreaEffect"
+},
+"SuspiciousBush_DummyAEO_Crazy3": {
+"gid": 3804750093,
+"type": "AreaEffect"
+},
+"Tesla": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000008,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tesla_EV1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 140000006,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tesla_EV1_AppearStun": {
+"gid": 1534679551,
+"type": "AreaEffect"
+},
+"Tesla_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 90912677,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tesla_crazy_1_Goblinstein": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1800168198,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Tesla_crazy_1_Goblinstein_doctor": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3738928728,
+"projectile": "prj_goblinstein_doctor",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Tesla_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 40579820,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tesla_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 57357439,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ThreeMusketeer": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000066,
+"projectile": "MusketeerProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeer_Rework": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3239423164,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeer_Rework_Character_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2006608168,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeer_Rework_Character_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2056941025,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeer_Rework_Character_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2040163406,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeer_Rework_Projectile": {
+"gid": 3180875468,
+"type": "Projectile"
+},
+"ThreeMusketeers_crazy_1_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3698485650,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeers_crazy_1_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3681708031,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeers_crazy_1_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3664930412,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeers_crazy_1_death_spawn_troop": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3222957092,
+"projectile": "MusketeerProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeers_crazy_1_projectile": {
+"gid": 1188869298,
+"type": "Projectile"
+},
+"ThreeMusketeers_crazy_2_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3813375267,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeers_crazy_2_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3830152886,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeers_crazy_2_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3846930505,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThreeMusketeers_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 699117260,
+"projectile": "ThreeMusketeer_Rework_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ThrowBombProjectile": {
+"gid": 10000067,
+"type": "Projectile"
+},
+"ThrowBombProjectile2": {
+"gid": 10000068,
+"type": "Projectile"
+},
+"ThrownBomb": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000047,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ThrownBombExplosion": {
+"gid": 203483050,
+"type": "AreaEffect"
+},
+"Tombstone": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000011,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"TombstoneHero": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3368983219,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"TombstoneHeroSkeleton": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1545925260,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"TombstoneHero_Monster_Active": {
+"building": false,
+"deploy_ms": 0,
+"gid": 990069281,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"TombstoneHero_Monster_Death_AEO": {
+"gid": 26479060,
+"type": "AreaEffect"
+},
+"TombstoneHero_Monster_Passive": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2709822912,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"TombstoneHero_broken_visual_dummy": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 3587309677,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"TombstoneHero_visual_dummy": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 2573438603,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tombstone_Skeleton": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000081,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tombstone_Skeleton_SK": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000082,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tombstone_crazy_1": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 959430805,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tombstone_crazy_2": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 909097948,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tombstone_crazy_3": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 925875567,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Tornado": {
+"gid": 22000008,
+"type": "AreaEffect"
+},
+"Tornado_crazy1": {
+"gid": 641101355,
+"type": "AreaEffect"
+},
+"Tornado_crazy1_zap": {
+"gid": 811386747,
+"type": "AreaEffect"
+},
+"Tornado_crazy2": {
+"gid": 657878974,
+"type": "AreaEffect"
+},
+"Tornado_crazy3": {
+"gid": 674656593,
+"type": "AreaEffect"
+},
+"TowerCannonball": {
+"gid": 10000006,
+"type": "Projectile"
+},
+"TowerCannoneer": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 452865984,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"TowerKnifeThrower": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1327027541,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"TowerKnifeThrowerProjectile": {
+"gid": 129331152,
+"type": "Projectile"
+},
+"TowerPrincess": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000022,
+"projectile": "TowerPrincessProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"TowerPrincessProjectile": {
+"gid": 10000003,
+"type": "Projectile"
+},
+"TriWizard": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4216398510,
+"projectile": "chr_wizardProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"TriWizardSpawn": {
+"gid": 1730725308,
+"type": "AreaEffect"
+},
+"TrickOrTreat_Bomb_AOE": {
+"gid": 22000067,
+"type": "AreaEffect"
+},
+"TrickOrTreat_Elixir": {
+"building": true,
+"deploy_ms": 500,
+"gid": 286069028,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Valkyrie": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000012,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ValkyrieHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2057776225,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ValkyrieHero_AEO": {
+"gid": 2734152640,
+"type": "AreaEffect"
+},
+"Valkyrie_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000011,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Valkyrie_MiniTornado_EV1": {
+"gid": 3655708142,
+"type": "AreaEffect"
+},
+"Valkyrie_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1563308495,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Valkyrie_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1580086114,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Valkyrie_crazy_2_axe": {
+"gid": 294769891,
+"type": "Projectile"
+},
+"Valkyrie_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1596863733,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"VineSpellBottle": {
+"gid": 3677734332,
+"type": "Projectile"
+},
+"VinesBottle": {
+"building": true,
+"deploy_ms": 500,
+"gid": 3052319037,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Vines_AeO": {
+"gid": 2189061934,
+"type": "AreaEffect"
+},
+"Vines_AeO_crazy_1": {
+"gid": 1308023848,
+"type": "AreaEffect"
+},
+"Vines_AeO_crazy_2": {
+"gid": 1358356705,
+"type": "AreaEffect"
+},
+"Vines_AeO_crazy_3": {
+"gid": 1341579086,
+"type": "AreaEffect"
+},
+"VoodooHog": {
+"building": false,
+"deploy_ms": 200,
+"gid": 34000081,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"VoodooHog_crazy_2": {
+"building": false,
+"deploy_ms": 200,
+"gid": 4147526903,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"VoodooHog_crazy_2_aeo": {
+"gid": 4216634996,
+"type": "AreaEffect"
+},
+"VoodooProjectile": {
+"gid": 10000080,
+"type": "Projectile"
+},
+"VoodooProjectile_SpookyChess": {
+"gid": 239847199,
+"type": "Projectile"
+},
+"VoodooProjectile_crazy_1": {
+"gid": 2617167925,
+"type": "Projectile"
+},
+"VoodooProjectile_crazy_2": {
+"gid": 2566835068,
+"type": "Projectile"
+},
+"VoodooProjectile_crazy_3": {
+"gid": 2583612687,
+"type": "Projectile"
+},
+"Wallbreaker": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000058,
+"projectile": "WallbreakerProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"WallbreakerBarrelExplosion_EV1": {
+"gid": 1271009044,
+"type": "Projectile"
+},
+"WallbreakerMiniProjectile": {
+"gid": 2945040626,
+"type": "Projectile"
+},
+"WallbreakerProjectile": {
+"gid": 10000065,
+"type": "Projectile"
+},
+"WallbreakerProjectile_EV1": {
+"gid": 1398066136,
+"type": "Projectile"
+},
+"Wallbreaker_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000058,
+"projectile": "WallbreakerProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Wallbreaker_mini": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 302764578,
+"projectile": "WallbreakerMiniProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Wallbreakers_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2295093339,
+"projectile": "WallbreakerProjectile_EV1",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"Wallbreakers_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2311870958,
+"projectile": "WallbreakerProjectile",
+"shield_per_hp": 0.0,
+"speed": 150,
+"type": "Character"
+},
+"Wallbreakers_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2328648577,
+"projectile": "WallbreakerProjectile",
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"WarmAOE": {
+"gid": 555935763,
+"type": "AreaEffect"
+},
+"Witch": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000007,
+"projectile": "WitchProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"WitchMother": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000080,
+"projectile": "VoodooProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"WitchMother_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2172466206,
+"projectile": "VoodooProjectile_crazy_1",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"WitchMother_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2155688587,
+"projectile": "VoodooProjectile_crazy_2",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"WitchMother_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2138910968,
+"projectile": "VoodooProjectile_crazy_3",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"WitchProjectile": {
+"gid": 10000009,
+"type": "Projectile"
+},
+"Witch_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000007,
+"projectile": "EV1_Witch_Projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Witch_EV1_Healing_Skeleton": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 220810267,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Witch_EV1_Skeleton_Interval": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2978942632,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Witch_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1318975041,
+"projectile": "WitchProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Witch_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1268642184,
+"projectile": "WitchProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Witch_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1285419803,
+"projectile": "WitchProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Wizard": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000017,
+"projectile": "chr_wizardProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"WizardHero": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 2741075011,
+"projectile": "Wizard_hero_ground_projectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"WizardHeroAbilityProjectile": {
+"gid": 3106490674,
+"type": "Projectile"
+},
+"WizardHero_DamageAEO": {
+"gid": 3570584125,
+"type": "AreaEffect"
+},
+"WizardHero_MiniTornadoAEO": {
+"gid": 3633635148,
+"type": "AreaEffect"
+},
+"WizardHero_air": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 964110016,
+"projectile": "WizardHeroAbilityProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Wizard_EV1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 139000017,
+"projectile": "Wizard_EV1_Projectile",
+"shield_per_hp": 0.23389830508474577,
+"speed": 60,
+"type": "Character"
+},
+"Wizard_EV1_Projectile": {
+"gid": 3765135846,
+"type": "Projectile"
+},
+"Wizard_EV1_ShieldLostExplosion": {
+"gid": 1489404162,
+"type": "AreaEffect"
+},
+"Wizard_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1787757509,
+"projectile": "chr_wizardProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Wizard_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1737424652,
+"projectile": "FireballSpell",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Wizard_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1754202271,
+"projectile": "chr_wizardProjectile_crazy3",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"Wizard_hero_ground_projectile": {
+"gid": 530968230,
+"type": "Projectile"
+},
+"Xbow": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 35000010,
+"projectile": "xbow_projectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Xbow_crazy_1": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 1181833202,
+"projectile": "xbow_projectile_crazy_1",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Xbow_crazy_2": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 1165055583,
+"projectile": "xbow_projectile_crazy_2",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"Xbow_crazy_3": {
+"building": true,
+"deploy_ms": 3500,
+"gid": 1148277964,
+"projectile": "xbow_projectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"YetAnotherBat": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000110,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 120,
+"type": "Character"
+},
+"YetAnotherSkeleton": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000073,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 90,
+"type": "Character"
+},
+"Zap": {
+"gid": 22000003,
+"type": "AreaEffect"
+},
+"ZapMachine": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 34000034,
+"projectile": "ZapMachineProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ZapMachineProjectile": {
+"gid": 10000027,
+"type": "Projectile"
+},
+"ZapMachineProjectile_chaos_1": {
+"gid": 1788981226,
+"type": "Projectile"
+},
+"ZapMachineProjectile_crazy_1": {
+"gid": 4188205387,
+"type": "Projectile"
+},
+"ZapMachine_Owned": {
+"building": true,
+"deploy_ms": 100,
+"gid": 35000073,
+"projectile": "ZapMachineProjectile",
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ZapMachine_Unowned": {
+"building": true,
+"deploy_ms": 1000,
+"gid": 35000072,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 0,
+"type": "Character"
+},
+"ZapMachine_crazy_1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 49787018,
+"projectile": "ZapMachineProjectile_chaos_1",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ZapMachine_crazy_2": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 33009399,
+"projectile": "ZapMachineProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ZapMachine_crazy_2_fast": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 3468458342,
+"projectile": "ZapMachineProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ZapMachine_crazy_3": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 16231780,
+"projectile": "ZapMachineProjectile",
+"shield_per_hp": 0.0,
+"speed": 45,
+"type": "Character"
+},
+"ZapSpiritProjectile": {
+"gid": 10000045,
+"type": "Projectile"
+},
+"Zap_EV1": {
+"gid": 3000579373,
+"type": "AreaEffect"
+},
+"Zap_EV1_SpawnAOE_medium": {
+"gid": 2512827642,
+"type": "AreaEffect"
+},
+"Zap_crazy1": {
+"gid": 1677681041,
+"type": "AreaEffect"
+},
+"Zap_crazy1_copy": {
+"gid": 566501655,
+"type": "AreaEffect"
+},
+"Zap_crazy1_dummy": {
+"gid": 3935024778,
+"type": "AreaEffect"
+},
+"Zap_crazy1_dummy_crown_tower_aeo": {
+"gid": 2993075432,
+"type": "AreaEffect"
+},
+"Zap_crazy1_dummy_troops_aeo": {
+"gid": 3506641406,
+"type": "AreaEffect"
+},
+"Zap_crazy2": {
+"gid": 1627348184,
+"type": "AreaEffect"
+},
+"Zap_crazy2_Lighning": {
+"gid": 1796070979,
+"type": "AreaEffect"
+},
+"Zap_crazy3": {
+"gid": 1644125803,
+"type": "AreaEffect"
+},
+"bowler_chaos_1_fireball": {
+"gid": 681969886,
+"type": "Projectile"
+},
+"chr_wizardProjectile": {
+"gid": 10000016,
+"type": "Projectile"
+},
+"chr_wizardProjectile_crazy3": {
+"gid": 967562409,
+"type": "Projectile"
+},
+"dead_goblinstein": {
+"gid": 733621596,
+"type": "AreaEffect"
+},
+"electro_dragon_ev1": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 500335147,
+"projectile": "ElectroDragonProjectile",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"electro_dragon_ev1_lightning_1": {
+"gid": 4288710640,
+"type": "Projectile"
+},
+"electro_dragon_ev1_lightning_1_continued": {
+"gid": 1876937608,
+"type": "Projectile"
+},
+"electro_dragon_ev1_lightning_2": {
+"gid": 44076201,
+"type": "Projectile"
+},
+"electro_wizard_chaos_hands_of_lightning": {
+"gid": 3605591870,
+"type": "AreaEffect"
+},
+"electro_wizard_crazy_1_lightning_1": {
+"gid": 2789421447,
+"type": "Projectile"
+},
+"electro_wizard_crazy_1_lightning_chain": {
+"gid": 1324368629,
+"type": "Projectile"
+},
+"electro_wizard_crazy_2_lightning_1": {
+"gid": 3781775386,
+"type": "Projectile"
+},
+"electro_wizard_crazy_2_lightning_chain": {
+"gid": 1939552292,
+"type": "Projectile"
+},
+"goblin_machine_rocket_target_signal": {
+"gid": 3944270996,
+"type": "AreaEffect"
+},
+"goblinstein": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 1369946620,
+"projectile": null,
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"goblinstein_doctor": {
+"building": false,
+"deploy_ms": 1000,
+"gid": 4047250230,
+"projectile": "prj_goblinstein_doctor",
+"shield_per_hp": 0.0,
+"speed": 60,
+"type": "Character"
+},
+"ice_wizardProjectile": {
+"gid": 10000020,
+"type": "Projectile"
+},
+"ice_wizardProjectile_crazy_1": {
+"gid": 2110612596,
+"type": "Projectile"
+},
+"ice_wizardProjectile_crazy_2": {
+"gid": 2160945453,
+"type": "Projectile"
+},
+"prj_goblinstein_doctor": {
+"gid": 1129743725,
+"type": "Projectile"
+},
+"ronin_crazy_2_deflect_aeo": {
+"gid": 3926187240,
+"type": "AreaEffect"
+},
+"tesla_crazy_3_chain_attack_projectile": {
+"gid": 1843657342,
+"type": "Projectile"
+},
+"xbow_projectile": {
+"gid": 10000017,
+"type": "Projectile"
+},
+"xbow_projectile_crazy_1": {
+"gid": 2818243690,
+"type": "Projectile"
+},
+"xbow_projectile_crazy_2": {
+"gid": 2801466071,
+"type": "Projectile"
+},
+"xbow_projectile_crazy_3": {
+"gid": 2784688452,
+"type": "Projectile"
+}
+},
+"row_card": {
+"AngryBarbarian": 26000043,
+"Archer": 26000001,
+"ArcherQueen": 26000072,
+"Archer_EV1": 13000001,
+"ArrowsSpell": 28000001,
+"Assassin": 26000046,
+"AxeMan": 26000045,
+"AxeMan_EV1": 13000045,
+"BabyDragon": 26000015,
+"BabyDragon_EV1": 13000015,
+"Balloon": 26000006,
+"BalloonHero": 203000006,
+"BarbLogHeroProjectile": 203000107,
+"BarbLogProjectile": 28000015,
+"Barbarian": 26000008,
+"BarbarianHut": 27000005,
+"BarbarianLauncher": 27000011,
+"Barbarian_EV1": 13000008,
+"Bat": 26000049,
+"Bat_EV1": 13000049,
+"BattleHealer": 26000068,
+"BattleRam": 26000036,
+"BattleRam_EV1": 13000036,
+"Berserker": 26000102,
+"BerserkerHero": 203000076,
+"BlowdartGoblin": 26000040,
+"BlowdartGoblin_EV1": 13000040,
+"BombTower": 27000004,
+"Bomber": 26000013,
+"Bomber_EV1": 13000013,
+"BossBandit": 26000103,
+"Bowler": 26000034,
+"BowlerHero": 203000034,
+"Cannon": 27000000,
+"Cannon_EV1": 13000096,
+"Clone": 28000013,
+"DarkElixir_Bottle": 27000015,
+"DarkMagicAOE": 28000023,
+"DarkPrince": 26000027,
+"DarkPrinceHero": 203000027,
+"DarkWitch": 26000048,
+"DartBarrell": 26000057,
+"Earthquake": 28000014,
+"ElectroDragon": 26000063,
+"ElectroGiant": 26000085,
+"ElectroGiant_EV1": 13000075,
+"ElectroSpirit": 26000084,
+"ElectroWizard": 26000042,
+"ElectroWizardHeroZap": 203000042,
+"ElectroWizardZap": 26000042,
+"EliteArcher": 26000062,
+"EliteArcherHero": 203000062,
+"ElixirBarrel": 27000016,
+"ElixirCollector": 27000007,
+"ElixirGolem1": 26000067,
+"Event_Global_Lightning_Charge1": 28000022,
+"FireSpirits": 26000031,
+"FireballSpell": 28000000,
+"Firecracker": 26000064,
+"Firecracker_EV1": 13000064,
+"FirespiritHut": 27000010,
+"Fisherman": 26000061,
+"Freeze": 28000005,
+"Furnace_EV1": 13000106,
+"Furnace_rework": 27000010,
+"Ghost": 26000050,
+"Ghost_EV1": 13000050,
+"Giant": 26000003,
+"GiantBuffer": 26000101,
+"GiantHero": 203000003,
+"GiantSkeleton": 26000020,
+"GlobalClone": 28000019,
+"GoblinBarrel": 28000004,
+"GoblinBarrelSpell": 28000004,
+"GoblinBarrelSpell_EV1": 13000081,
+"GoblinCage": 27000012,
+"GoblinCage_EV1_TEMPNAME": 13000107,
+"GoblinCurse": 28000024,
+"GoblinDemolisher": 26000095,
+"GoblinDrill": 27000013,
+"GoblinDrillDig": 27000013,
+"GoblinDrill_EV1_Dig": 13000108,
+"GoblinGiant": 26000060,
+"GoblinGiant_EV1": 13000060,
+"GoblinHero": 203000002,
+"GoblinHut": 27000001,
+"GoblinHut_Rework": 27000001,
+"GoblinMachine": 26000096,
+"GoblinMorphProjectile": 28000020,
+"GoblinPartyHut": 27000014,
+"GoblinRocketSilo": 27000017,
+"Goblin_Stab": 26000002,
+"GoldenKnight": 26000074,
+"Golem": 26000009,
+"Graveyard": 203000102,
+"Graveyard_rework": 28000010,
+"Heal": 28000016,
+"HealSpirit": 28000016,
+"HogRider": 26000021,
+"Hunter": 26000044,
+"Hunter_EV1": 13000044,
+"IceGolemite": 26000038,
+"IceGolemiteHero": 203000038,
+"IceSpirits": 26000030,
+"IceSpirits_EV1": 13000030,
+"IceWizard": 26000023,
+"IceWizardCold": 26000023,
+"IceWizardColdHero": 203000023,
+"InfernoDragon": 26000037,
+"InfernoDragon_EV1": 13000037,
+"InfernoTower": 27000003,
+"Knight": 26000000,
+"KnightHero": 203000000,
+"Knight_EV1": 13000000,
+"LavaHound": 26000029,
+"Lightning": 28000007,
+"LittlePrince": 26000093,
+"LogProjectile": 28000011,
+"MegaKnight": 26000055,
+"MegaKnightAppear": 26000055,
+"MegaKnight_EV1": 13000055,
+"MegaKnight_EV1_appear": 13000055,
+"MegaMinion": 26000039,
+"MegaMinionHero": 203000039,
+"MergeMaiden_Mounted": 26000105,
+"MergeMaiden_Normal": 26000104,
+"MightyMiner": 26000065,
+"Miner": 26000032,
+"MiniPekka": 26000018,
+"MiniPekkaHero": 203000018,
+"MiniZapMachine": 26000052,
+"Minion": 26000005,
+"MinionGiant": 26000107,
+"MinionHorde_EV1": 13000022,
+"Monk": 26000077,
+"Mortar": 27000002,
+"Mortar_EV1": 13000098,
+"MovingCannon": 26000054,
+"Musketeer": 26000014,
+"MusketeerHero": 203000014,
+"Musketeer_EV1": 13000014,
+"Pekka": 26000004,
+"Pekka_EV1": 13000004,
+"Phoenix": 26000087,
+"Poison": 28000009,
+"Prince": 26000016,
+"PrinceBuff": 26000086,
+"Princess": 26000026,
+"Princess_EV1": 13000026,
+"Rage": 28000002,
+"RageBarbarian": 26000035,
+"RageBarbarian_EV1": 13000035,
+"RageBottle": 28000002,
+"Ram": 26000051,
+"RamRider": 26000051,
+"RascalBoy": 26000053,
+"Recruit": 26000047,
+"Recruit_Chess": 26000079,
+"Recruit_EV1": 13000047,
+"RocketSpell": 28000003,
+"Ronin": 26000106,
+"RoyalDelivery": 28000018,
+"RoyalDeliveryArea": 28000018,
+"RoyalGiant": 26000024,
+"RoyalGiant_EV1": 13000024,
+"RoyalHog": 26000059,
+"RoyalHog_EV1": 13000059,
+"Skeleton": 26000010,
+"SkeletonArmy_EV1_Soldier": 13000012,
+"SkeletonBalloon": 26000056,
+"SkeletonBalloon_EV1": 13000056,
+"SkeletonDragon": 26000080,
+"SkeletonKing": 26000069,
+"SkeletonWarrior": 26000025,
+"SkeletonWarrior_SpookyChess": 26000100,
+"Skeleton_EV1": 13000010,
+"SnowballSpell": 28000017,
+"SnowballSpell_EV1": 13000094,
+"SpearGoblin": 26000019,
+"SuperArcher": 26000078,
+"SuperEliteArcher": 26000071,
+"SuperHogRider": 26000073,
+"SuperHogRider_Terry": 26000081,
+"SuperIceGolemite": 26000075,
+"SuperKnight": 26000098,
+"SuperLavaHound": 26000070,
+"SuperMiniPekka": 26000082,
+"SuperWitch": 26000066,
+"SuspiciousBush": 26000097,
+"Tesla": 27000006,
+"Tesla_EV1": 13000102,
+"Tombstone": 27000009,
+"Tornado": 28000012,
+"TriWizardSpawn": 26000094,
+"Valkyrie": 26000011,
+"ValkyrieHero": 203000011,
+"Valkyrie_EV1": 13000011,
+"Vines_AeO": 28000026,
+"Wallbreaker": 26000058,
+"Wallbreaker_EV1": 13000058,
+"WarmAOE": 28000021,
+"Witch": 26000007,
+"WitchMother": 26000083,
+"Witch_EV1": 13000007,
+"Wizard": 26000017,
+"WizardHero": 203000017,
+"Wizard_EV1": 13000017,
+"Xbow": 27000008,
+"Zap": 28000008,
+"ZapMachine": 26000033,
+"Zap_EV1": 13000085,
+"electro_dragon_ev1": 13000063,
+"goblinstein": 26000099
+}
+}

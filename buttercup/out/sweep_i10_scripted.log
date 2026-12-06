@@ -1,0 +1,11 @@
+[runner] 10 games, 0 already written, 10 to play
+[runner] bot buttercup-i10 ready in 3.8 s
+[runner] bot crforge-scripted ready in 0.1 s
+[runner] hardware: {"cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel", "cores": null, "gpu": "NVIDIA GeForce GTX 1650 Ti with Max-Q Design, 7.5", "host": "workstation"}
+[runner] decision deadline: not enforced
+[runner] wave 1: 2/10 games, 19 s, 9.7 s/game
+[runner] wave 2: 4/10 games, 34 s, 8.6 s/game
+[runner] wave 3: 6/10 games, 47 s, 7.8 s/game
+[runner] wave 4: 8/10 games, 59 s, 7.4 s/game
+[runner] wave 5: 10/10 games, 76 s, 7.6 s/game
+{"played": 10, "seconds": 76.0196602344513, "bots": {"buttercup-i10": {"kind": "Buttercup e8 (adapted). Buttercup by B)", "checkpoint_sha256": "59d9221f90a27f2e9ba860c8e954569c8e239b1f844aafd80478416a292de770", "source": "huggingface.co/beeahk/buttercup-clash-royale-ai-model@9f10574dbd96820d0ca9d1f86f1f77ccff410122", "adapter_version": "0.1.0", "adapter_file_sha256": "1cd6154cb9b926635ff00a96433d68ef6cccbf7b351b5ff01bd85267c0dec532", "frame": "flip_y", "interval_ticks": 10, "aliases": true, "decoding": "sample gate, then a legal hand card, then a legal tile (spatial_outcome_policy.choose order), temperature 1, the seat's generator"}, "crforge-scripted": {"kind": "crforge_env.ScriptedBot", "settings": "defaults"}}}

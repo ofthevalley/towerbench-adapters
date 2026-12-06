@@ -1,0 +1,45 @@
+battle 1: 3 s {'flip_y': 27}
+battle 2: 4 s {'flip_y': 60}
+battle 3: 8 s {'flip_y': 167}
+battle 4: 14 s {'flip_y': 284}
+battle 5: 14 s {'flip_y': 298}
+battle 6: 15 s {'flip_y': 327}
+battle 7: 16 s {'flip_y': 352}
+battle 8: 17 s {'flip_y': 386}
+battle 9: 18 s {'flip_y': 412}
+battle 10: 19 s {'flip_y': 439}
+battle 11: 20 s {'flip_y': 457}
+battle 12: 20 s {'flip_y': 465}
+battle 13: 21 s {'flip_y': 485}
+battle 14: 21 s {'flip_y': 504}
+battle 15: 23 s {'flip_y': 545}
+battle 16: 25 s {'flip_y': 589}
+battle 17: 26 s {'flip_y': 620}
+battle 18: 27 s {'flip_y': 641}
+battle 19: 32 s {'flip_y': 765}
+battle 20: 33 s {'flip_y': 790}
+battle 21: 35 s {'flip_y': 822}
+battle 22: 35 s {'flip_y': 844}
+battle 23: 37 s {'flip_y': 870}
+battle 24: 37 s {'flip_y': 891}
+battle 25: 40 s {'flip_y': 965}
+{
+ "flip_y": {
+  "plays": 940,
+  "errors": 0,
+  "unmapped": 25,
+  "mean_logp_card": -0.8321906872849416,
+  "mean_logp_tile": -2.9505263555060135,
+  "mean_logp_tile_unmasked": -2.95961830046964,
+  "troop_plays": 807,
+  "troop_mean_logp_tile": -2.9761092353576717,
+  "troop_own_half_mass": 0.9900427730158855,
+  "mean_p_play_at_plays": 0.1744526351074242,
+  "mean_p_play_at_waits": 0.054717540221581214,
+  "waits_sampled": 403,
+  "need_card_plays": 119,
+  "need_card_mean_logp_card": -0.8335543621889089,
+  "need_card_mean_logp_tile": -3.8759326374384897,
+  "other_cards_mean_logp_card": -0.8319930291685322
+ }
+}

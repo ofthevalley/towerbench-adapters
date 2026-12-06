@@ -1,0 +1,9 @@
+TowerBench adapters
+Copyright (c) 2026 TowerBench contributors. The adapter code is MIT licensed (LICENSE).
+
+The models and upstream code the adapters load keep their own licences and are not included in this repository:
+
+buttercup: Buttercup by B). Buttercup e8 model and live_bot code, huggingface.co/beeahk/buttercup-clash-royale-ai-model, Buttercup Attribution License; not included.
+royalefish: RoyaleFish models and code, github.com/fabiospalla9-tech/RoyaleFish, Apache-2.0; not included.
+firstlight: FirstLight CR models and native_runner code, github.com/Jaasssoooonnnnn/FirstLight_CR, Apache-2.0; not included.
+crrl: cr-rl-public model and cr_ai code, github.com/Superbaaaaber/cr-rl-public, MIT; not included.

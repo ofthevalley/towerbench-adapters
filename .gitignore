@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.onnx
+*.pass
+*.keystore
+*.jks
+.env
+# third-party clones (have their own git history)
+*/upstream/
+# locally built RoyaleFish V4 framework (FirstLight_CR native_runner + RoyaleFish patch and data)
+royalefish/v4rt/

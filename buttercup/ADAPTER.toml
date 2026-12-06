@@ -1,0 +1,41 @@
+# TowerBench adapter manifest (spec_v0 §8.5).
+name = "buttercup-e8"
+version = "0.1.0"
+author = "TowerBench operators (run through our adapter)"
+licence = "Buttercup Attribution License (model; credit 'Buttercup by B)' must be shown on the bot's page); adapter source MIT (this repository)"
+credit = "Buttercup by B)"
+
+[checkpoint]
+repository = "https://huggingface.co/beeahk/buttercup-clash-royale-ai-model"
+commit = "9f10574dbd96820d0ca9d1f86f1f77ccff410122"   # 5 Dec 2026; differs from 93ca7dfa (the analysed one) in README.md only
+file = "buttercup-e8.pt"
+sha256 = "59d9221f90a27f2e9ba860c8e954569c8e239b1f844aafd80478416a292de770"
+loading = "torch.load(weights_only=True); pickle globals: torch._utils._rebuild_tensor_v2, torch.FloatStorage, collections.OrderedDict"
+schema = "buttercup_model_v3 (width 2048, embed 48, pool encoder, 32,601,131 parameters, vocabulary 535)"
+encoder = "the author's live_bot code (fill_battle, public_state, deployment_context, gate_inputs, fast_tensorizer, collate), called, not re-implemented"
+
+[engine]
+home = "crforge (version not named by the author; game data 16.635.3), human replays re-simulated ('crforge v1' corpus recipe)"
+ladder = "crforge v16.635.13-range-16.635.10-16.635.13, tables 16.635.8, schema 4, mask rule 2"
+
+[frame]
+model_frame = "flip_y: model x = seat x / 18000, model y = 1 - seat y / 32000 (own back line at y = 1)"
+evidence = "human replays (1,275 plays, 20 battles): flipped rows log p(tile) -2.82 vs -9.68 unflipped; x mirror not identifiable (paired t 0.39), as the checkpoint trained with 50% mirror augmentation"
+
+[decision]
+rate_ticks = 10            # 500 ms: the checkpoint's shard_options.wait_stride_ms / gate_window_ms; see NOTES.md for the sweep
+gate = "the model's own gate (wait / play / ability), masked by crforge's legal tiles and ability mask; the model is not called when nothing is legal (the gate could only wait)"
+forced_play = "none"
+sampling = "spatial_outcome_policy.choose order: gate, then a legal hand card, then a legal tile; temperature 1 (checkpoint action_temperature); the seat's own numpy generator"
+aliases = "unit_facts.MODEL_CARD_ALIASES on the own deck, hand and own plays (BarbLog -> Log, MinionGiant -> BabyDragon); trained_form on every unit"
+legal_mask = "positions grid = crforge mask rule 2 landing tiles of each hand card, in the model frame; a card whose play is waiting is shown as having left the hand (its queue replacement is not legal yet)"
+
+[hidden_information]
+reads = "the seat's own observation only (crforge's seat view: header + entity rows), no field export, no other seat"
+header_fields = ["tick", "result", "elixir", "elixir_reserved", "full_bar_ms", "last_refusal", "deck", "deck_slot", "hand_card", "hand_pending", "queue", "ability_champion", "entity_count", "enemy_play_count", "enemy_play_card", "enemy_play_form", "enemy_play_ticks", "enemy_play_flags", "enemy_play_x", "enemy_play_y"]
+entity_fields = ["id", "kind", "side", "row", "x", "y", "hp", "max_hp", "flags", "level", "ability_ticks"]
+audit = "tests/checks.py audit: every other header field and entity column scrambled each decision (enemy_elixir included): model input bit-identical in 1,872 of 1,872 model calls, actions identical"
+
+[parity]
+field_parity = "not possible: the author's crforge-to-Buttercup converter is unpublished; human-replay likelihood used as the proxy (NOTES.md)"
+report = "NOTES.md"

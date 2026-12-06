@@ -1,0 +1,508 @@
+[
+{
+"d": [
+"Bats",
+"Cannon",
+"IceWizard",
+"BarbLog",
+"Fireball",
+"Knight",
+"MinionGiant",
+"Skeletons"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Bats",
+"Cannon",
+"IceWizard",
+"BarbLog",
+"Knight",
+"Lightning",
+"MinionGiant",
+"Skeletons"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Mortar",
+"SkeletonBalloon",
+"IceWizard",
+"BarbLog",
+"MovingCannon",
+"Fireball",
+"GoblinGang",
+"Rascals"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"FirespiritHut",
+"Knight",
+"IceWizard",
+"BarbLog",
+"GoblinHut",
+"Graveyard",
+"Poison",
+"Skeletons"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Archer",
+"RoyalHogs",
+"IceWizard",
+"BarbLog",
+"ElectroSpirit",
+"GoblinHut",
+"Knight",
+"Lightning"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Bats",
+"Cannon",
+"IceWizard",
+"BarbLog",
+"Graveyard",
+"Knight",
+"Poison",
+"Skeletons"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"BabyDragon",
+"IceWizard",
+"Tombstone",
+"BarbLog",
+"Graveyard",
+"Knight",
+"Poison",
+"Tornado"
+],
+"f": [
+1,
+2,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"FirespiritHut",
+"Skeletons",
+"IceWizard",
+"BarbLog",
+"GoblinHut",
+"Graveyard",
+"Knight",
+"Poison"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Knight",
+"Tesla",
+"IceWizard",
+"Rocket",
+"Skeletons",
+"Log",
+"Tornado",
+"Xbow"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"MegaKnight",
+"Ghost",
+"IceWizard",
+"Assassin",
+"Poison",
+"RamRider",
+"MergeMaiden",
+"Zap"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Mortar",
+"SkeletonBalloon",
+"IceWizard",
+"BarbLog",
+"MovingCannon",
+"Fireball",
+"Minions",
+"Rascals"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"GoblinBarrel",
+"Princess",
+"IceWizard",
+"GoblinGang",
+"Prince",
+"Rascals",
+"Ghost",
+"Log"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Bats",
+"Cannon",
+"IceWizard",
+"Knight",
+"Lightning",
+"MinionGiant",
+"Skeletons",
+"Log"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"BabyDragon",
+"Pekka",
+"IceWizard",
+"Balloon",
+"BarbLog",
+"Freeze",
+"RageBarbarian",
+"Tornado"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Knight",
+"IceWizard",
+"Tombstone",
+"BabyDragon",
+"BarbLog",
+"Graveyard",
+"Poison",
+"Tornado"
+],
+"f": [
+1,
+2,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Bats",
+"Tesla",
+"IceWizard",
+"BarbLog",
+"Graveyard",
+"Knight",
+"Poison",
+"Skeletons"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Mortar",
+"SkeletonBalloon",
+"IceWizard",
+"MovingCannon",
+"Fireball",
+"GoblinGang",
+"Rascals",
+"Log"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Snowball",
+"GoblinDrill",
+"IceWizard",
+"FireSpirits",
+"Knight",
+"Poison",
+"Skeletons",
+"Tesla"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"ElectroDragon",
+"RageBarbarian",
+"IceWizard",
+"BarbLog",
+"Golem",
+"Lightning",
+"Tombstone",
+"Tornado"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"Archer",
+"RoyalHogs",
+"IceWizard",
+"BarbLog",
+"GoblinHut",
+"Knight",
+"Lightning",
+"Skeletons"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"BabyDragon",
+"Knight",
+"IceWizard",
+"BarbLog",
+"GoblinHut",
+"Graveyard",
+"Poison",
+"Tornado"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+},
+{
+"d": [
+"BabyDragon",
+"Knight",
+"IceWizard",
+"BarbLog",
+"Graveyard",
+"Poison",
+"Tombstone",
+"Tornado"
+],
+"f": [
+1,
+1,
+2,
+0,
+0,
+0,
+0,
+0
+],
+"w": 1.0
+}
+]

@@ -1,0 +1,17 @@
+{
+ "about": "The one deck of each RoyaleFish specialist entry, in the pool's format (eval/pool/decks.json). Both are pool decks (pool_id); a specialist is seated only with this deck (rf_spec.check_deck).",
+ "entries": {
+  "spec-rf-hog26-v1881": {
+   "pool_id": 3,
+   "deck": {"id": 3, "cards": ["Cannon (Evo)", "Skeletons (Evo)", "Musketeer (Hero)", "Fireball", "Hog Rider", "Ice Golem", "Ice Spirit", "The Log"], "tower": "Tower Princess", "crforge": {"cards": ["Cannon", "Skeletons", "Musketeer", "Fireball", "HogRider", "IceGolemite", "IceSpirits", "Log"], "forms": ["evo", "evo", "hero", "normal", "normal", "normal", "normal", "normal"], "tower": "King_PrincessTowers"}},
+   "source": "RoyaleFish royalefish/config.py HOG26_DECK_ID = 523b6428074d4689904add37912722f47182bc6a1679dd89c5d50a19292263d3 (LEARNER_DECK_ID, the deck model A plays in royalefish/ever_collector.py). The id is the V4 framework's content hash (deck_pool.deck_identity_from_keys, schema v4-exact-deck-with-tower.v1); recomputed, it matches exactly one candidate: card keys cannon-ev1, fireball, hog-rider, ice-golem, ice-spirit, musketeer-hero, skeletons-ev1, the-log with tower key tower-princess.",
+   "model_native": {"card_keys": ["cannon-ev1", "fireball", "hog-rider", "ice-golem", "ice-spirit", "musketeer-hero", "skeletons-ev1", "the-log"], "tower_key": "tower-princess", "deck_id": "523b6428074d4689904add37912722f47182bc6a1679dd89c5d50a19292263d3"}
+  },
+  "spec-rf-mgiant-v3634": {
+   "pool_id": 9,
+   "deck": {"id": 9, "cards": ["Bats (Evo)", "Cannon (Evo)", "Ice Wizard (Hero)", "Barbarian Barrel", "Knight", "Lightning", "Minion Giant", "Skeletons"], "tower": "Tower Princess", "crforge": {"cards": ["Bats", "Cannon", "IceWizard", "BarbLog", "Knight", "Lightning", "MinionGiant", "Skeletons"], "forms": ["evo", "evo", "hero", "normal", "normal", "normal", "normal", "normal"], "tower": "King_PrincessTowers"}},
+   "source": "RoyaleFish README (26 Nov release): 'Cannon Evo, Bats Evo, Ice Wizard Hero, Knight, Minion Giant, Barbarian Barrel, Lightning, Skeletons'. training/README.md gives the training deck of the Fireball sibling as A_DECK {d: [Cannon, Bats, IceWizard, Knight, MinionGiant, BarbLog, Fireball, Skeletons], f: [1, 1, 2, 0, 0, 0, 0, 0]} (forms 0 normal, 1 Evolution, 2 Hero); v3634 swaps Fireball for Lightning (training/league_decks_web.json holds this exact deck with the same forms). Tower: RoyaleFish's rl_env.Battle never sets a tower troop (RoyaleSim's Princess towers; the encoder's tower id is <princess>).",
+   "model_native": {"d": ["Cannon", "Bats", "IceWizard", "Knight", "MinionGiant", "BarbLog", "Lightning", "Skeletons"], "f": [1, 1, 2, 0, 0, 0, 0, 0], "tower": "princess (RoyaleSim default)"}
+  }
+ }
+}

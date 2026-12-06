@@ -1,0 +1,26 @@
+{
+ "battles": 300,
+ "entity_rows": 5616610,
+ "unit_types": 214,
+ "unknown_types": 0,
+ "unknown_rows": 0,
+ "unknown": [],
+ "dropped": [
+  [
+   "IceWizardHeroFloatingCube",
+   55558
+  ],
+  [
+   "TombstoneHero_visual_dummy",
+   4880
+  ],
+  [
+   "IceWizardHero_IceCube",
+   3848
+  ],
+  [
+   "BalloonHero_Bomb",
+   1120
+  ]
+ ]
+}

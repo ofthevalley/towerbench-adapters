@@ -1,0 +1,41 @@
+# TowerBench adapter manifest (spec_v0 §8.5).
+name = "crrl-ppo724m"
+version = "0.1.0"
+author = "TowerBench operators (run through our adapter)"
+licence = "MIT (code and weights, cr-rl-public LICENSE); adapter source MIT (this repository)"
+credit = "cr-rl-public by Superbaaaaber"
+
+[checkpoint]
+repository = "https://github.com/Superbaaaaber/cr-rl-public"
+commit = "1e48faccf10f1465d4a88dd018959aafec7eeb0a"   # 30 Oct 2026, HEAD on 5 Dec 2026 (3 commits)
+release = "weights-2026-10-31"
+file = "ppo_step724051358.pt"
+bytes = 141636354
+sha256 = "eb93bd3b44cefc18a059682aff80e82b435087bab05e46120e83e60eed90fef5"
+loading = "torch.load(weights_only=True); pickle globals: collections.OrderedDict, torch.FloatStorage, torch.LongStorage, torch._utils._rebuild_tensor_v2 (no STACK_GLOBAL/BUILD/INST/OBJ)"
+schema = "dict: model (285 tensors, 35,386,365 parameters), cfg (the training config), step 724051358, kind 'ppo'"
+encoder = "the author's cr_ai feature code (rasterize, entities, entity_status, features.*, OpponentTracker, CollectorWatch, masks.*), called, not re-implemented; the author's game tables (unpublished csv_logic + private crx catalog) filled from crforge 16.635.8 tables with the same column rules"
+
+[engine]
+home = "crx: private translation of the native client (snapshot base_1019, Oct 2026 balance), levels 16, Tower Princess default"
+ladder = "crforge v16.635.13-range-16.635.10-16.635.13, tables 16.635.8, schema 4, mask rule 2, level 11"
+
+[frame]
+model_frame = "battle coordinates recovered from the seat frame (seat 0: x = 18000 - x'; seat 1: y = 32000 - y'), then the author's own view rule (player 1: y flipped, x kept); pl = crforge seat"
+evidence = "NOTES.md §4: 10 human battles, 600 plays; world vs naive seat frame paired tile logp diff -0.011 +- 0.026, card +0.013 +- 0.007 (no measurable difference); world kept because it is the author's rule"
+
+[decision]
+rate_ticks = 5             # the author's frame_skip: one model step per crforge decision, LSTM state carried
+forced_play = "none"
+sampling = "arena.Policy / InferEngine._sample order: card head (policy_logits, no-op prior adjustment) sampled at temperature 1, then the placement head on the sampled card sampled at temperature 1 over crforge's legal tiles; the seat's numpy generator (inverse CDF; same distribution as the author's Gumbel-max)"
+precision = "fp16 autocast on GPU (the author's InferEngine), fp32 on CPU"
+legal_mask = "card mask: crforge mask opens the slot, and the card is not Mirror (the author's rule); tiles: crforge mask rule 2 for the slot"
+
+[hidden_information]
+reads = "the seat's own observation only (crforge's seat view: header + entity rows), no field export"
+header_fields = ["tick", "result", "seat", "elixir", "elixir_reserved", "hand_card", "next_card", "deck", "deck_slot", "pending_card", "pending_x", "pending_y", "pending_ticks", "ability_unit", "ability_state", "ability_command_ticks", "last_refusal", "enemy_play_count", "enemy_play_card", "enemy_play_form", "enemy_play_ticks", "enemy_play_flags", "entity_count"]
+entity_fields = ["id", "kind", "side", "row", "x", "y", "hp", "max_hp", "flags", "dx", "dy", "deploy_ms", "buff_0", "buff_1", "buff_2", "ability_ticks"]
+
+[parity]
+field_parity = "not possible: the author's engine (crx) and its unit reader are private; human-replay likelihood used as the proxy (NOTES.md)"
+report = "NOTES.md"

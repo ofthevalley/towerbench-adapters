@@ -1,0 +1,52 @@
+{
+ "games": [
+  {
+   "seed": 9100,
+   "buttercup_seat": 0,
+   "decks": [
+    27,
+    123
+   ],
+   "winner": 0,
+   "stats": {
+    "decisions": 538,
+    "model_calls": 369,
+    "plays": 14,
+    "abilities": 0,
+    "given_plays": 14,
+    "given_abilities": 0,
+    "leak_elixir": 0.0,
+    "ticks": 2685,
+    "p_play_sum": 13.688842514338793,
+    "no_legal": 169,
+    "unknown_units": 0
+   }
+  }
+ ],
+ "decisions": 538,
+ "model_calls": 369,
+ "input_mismatch": 0,
+ "action_mismatch": 0,
+ "plays_given": 14,
+ "play_masked": 0,
+ "play_refused": 0,
+ "pending_point_mismatch": 1,
+ "fields_differing": {},
+ "pending_point_ok": 13,
+ "pending_examples": [
+  {
+   "card": "BattleRam",
+   "tile_centre": [
+    15500,
+    13500
+   ],
+   "pending": [
+    [
+     "BattleRam",
+     15501,
+     13500
+    ]
+   ]
+  }
+ ]
+}

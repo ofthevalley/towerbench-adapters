@@ -1,0 +1,78 @@
+battle 1: 6 s {'flip_y': 46, 'rot180': 46, 'seat': 46, 'mirror_x': 46}
+battle 2: 12 s {'flip_y': 86, 'rot180': 86, 'seat': 86, 'mirror_x': 86}
+battle 3: 14 s {'flip_y': 103, 'rot180': 103, 'seat': 103, 'mirror_x': 103}
+battle 4: 28 s {'flip_y': 197, 'rot180': 197, 'seat': 197, 'mirror_x': 197}
+battle 5: 38 s {'flip_y': 262, 'rot180': 262, 'seat': 262, 'mirror_x': 262}
+battle 6: 47 s {'flip_y': 321, 'rot180': 321, 'seat': 321, 'mirror_x': 321}
+battle 7: 61 s {'flip_y': 416, 'rot180': 416, 'seat': 416, 'mirror_x': 416}
+battle 8: 78 s {'flip_y': 510, 'rot180': 510, 'seat': 510, 'mirror_x': 510}
+battle 9: 84 s {'flip_y': 549, 'rot180': 549, 'seat': 549, 'mirror_x': 549}
+battle 10: 97 s {'flip_y': 635, 'rot180': 635, 'seat': 635, 'mirror_x': 635}
+battle 11: 103 s {'flip_y': 678, 'rot180': 678, 'seat': 678, 'mirror_x': 678}
+battle 12: 126 s {'flip_y': 802, 'rot180': 802, 'seat': 802, 'mirror_x': 802}
+battle 13: 132 s {'flip_y': 849, 'rot180': 849, 'seat': 849, 'mirror_x': 849}
+battle 14: 136 s {'flip_y': 883, 'rot180': 883, 'seat': 883, 'mirror_x': 883}
+battle 15: 143 s {'flip_y': 936, 'rot180': 936, 'seat': 936, 'mirror_x': 936}
+battle 16: 159 s {'flip_y': 1026, 'rot180': 1026, 'seat': 1026, 'mirror_x': 1026}
+battle 17: 171 s {'flip_y': 1099, 'rot180': 1099, 'seat': 1099, 'mirror_x': 1099}
+battle 18: 184 s {'flip_y': 1180, 'rot180': 1180, 'seat': 1180, 'mirror_x': 1180}
+battle 19: 197 s {'flip_y': 1267, 'rot180': 1267, 'seat': 1267, 'mirror_x': 1267}
+battle 20: 206 s {'flip_y': 1328, 'rot180': 1328, 'seat': 1328, 'mirror_x': 1328}
+{
+ "flip_y": {
+  "plays": 1275,
+  "errors": 0,
+  "unmapped": 53,
+  "mean_logp_card": -0.8545112704821235,
+  "mean_logp_tile": -2.8153010062513246,
+  "mean_logp_tile_unmasked": -2.828495900719843,
+  "troop_plays": 1068,
+  "troop_mean_logp_tile": -2.796970525025665,
+  "troop_own_half_mass": 0.9840668643526903,
+  "mean_p_play_at_plays": 0.17089443787014658,
+  "mean_p_play_at_waits": 0.053764997736482245,
+  "waits_sampled": 530
+ },
+ "rot180": {
+  "plays": 1275,
+  "errors": 0,
+  "unmapped": 53,
+  "mean_logp_card": -0.8529649696306105,
+  "mean_logp_tile": -2.8204959160424043,
+  "mean_logp_tile_unmasked": -2.8334491199434133,
+  "troop_plays": 1068,
+  "troop_mean_logp_tile": -2.803828487076652,
+  "troop_own_half_mass": 0.9839210743013174,
+  "mean_p_play_at_plays": 0.1708845709090639,
+  "mean_p_play_at_waits": 0.05966512342910644,
+  "waits_sampled": 521
+ },
+ "seat": {
+  "plays": 1275,
+  "errors": 0,
+  "unmapped": 53,
+  "mean_logp_card": -1.071747069850126,
+  "mean_logp_tile": -9.682686923392597,
+  "mean_logp_tile_unmasked": -12.366315060980904,
+  "troop_plays": 1068,
+  "troop_mean_logp_tile": -10.318917287854566,
+  "troop_own_half_mass": 0.10691759464533526,
+  "mean_p_play_at_plays": 0.12219476654513622,
+  "mean_p_play_at_waits": 0.07625550953624485,
+  "waits_sampled": 524
+ },
+ "mirror_x": {
+  "plays": 1275,
+  "errors": 0,
+  "unmapped": 53,
+  "mean_logp_card": -1.0774214488680756,
+  "mean_logp_tile": -9.743770571762928,
+  "mean_logp_tile_unmasked": -12.422768424069357,
+  "troop_plays": 1068,
+  "troop_mean_logp_tile": -10.386715116755676,
+  "troop_own_half_mass": 0.10714046854000966,
+  "mean_p_play_at_plays": 0.12324161195801513,
+  "mean_p_play_at_waits": 0.07795278344969091,
+  "waits_sampled": 531
+ }
+}

@@ -1,0 +1,11 @@
+[runner] 10 games, 0 already written, 10 to play
+[runner] bot buttercup-i15 ready in 6.9 s
+[runner] bot lily-il-20261130 ready in 0.3 s
+[runner] hardware: {"cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel", "cores": null, "gpu": null, "host": "workstation"}
+[runner] decision deadline: not enforced
+[runner] wave 1: 2/10 games, 79 s, 39.6 s/game
+[runner] wave 2: 4/10 games, 156 s, 39.1 s/game
+[runner] wave 3: 6/10 games, 214 s, 35.7 s/game
+[runner] wave 4: 8/10 games, 280 s, 35.0 s/game
+[runner] wave 5: 10/10 games, 360 s, 36.0 s/game
+{"played": 10, "seconds": 359.99306058883667, "bots": {"buttercup-i15": {"kind": "Buttercup e8 (adapted). Buttercup by B)", "checkpoint_sha256": "59d9221f90a27f2e9ba860c8e954569c8e239b1f844aafd80478416a292de770", "source": "huggingface.co/beeahk/buttercup-clash-royale-ai-model@9f10574dbd96820d0ca9d1f86f1f77ccff410122", "adapter_version": "0.1.0", "adapter_file_sha256": "1cd6154cb9b926635ff00a96433d68ef6cccbf7b351b5ff01bd85267c0dec532", "frame": "flip_y", "interval_ticks": 15, "aliases": true, "decoding": "sample gate, then a legal hand card, then a legal tile (spatial_outcome_policy.choose order), temperature 1, the seat's generator"}, "lily-il-20261130": {"kind": "clash-ai PolicyNet", "checkpoint_sha256": "fc31a2a8b96a1e83705ecee582e2a8eafe1632ffb19aa093ec8bb57689179398", "step": 26000, "decoding": "clash-ai NetPolicy defaults: sample type then tile, temperature 1, card temperature 1, tile temperature 1, top-p 1", "device_class": "cpu", "bf16_autocast": false}}}

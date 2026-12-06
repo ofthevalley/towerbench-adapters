@@ -1,0 +1,64 @@
+{
+ "entry": "spec-fl-hog26-s2",
+ "pool_id": 3,
+ "note": "FirstLight Hog 2.6 specialist 2's training deck. Same cards, forms and tower troop as pool deck 3 (the pool lists Fireball before Hog Rider; crforge shuffles every deck into its battle order, so the listed order changes nothing). Cards and forms: upstream FirstLight_CR 4c82496 docs/training_history.md section 5 ('always used Evolved Cannon, Evolved Skeletons, Hero Musketeer, Hog Rider, Ice Golem, Ice Spirit, Fireball, and The Log') and checkpoints/README.md (same eight, forms set explicitly). Tower troop: not recorded upstream (the checkpoint's extra is empty, and the training deck pool is not published); Tower Princess is FirstLight's default (match_factory.PRINCESS_TOWER_TROOP_ID) and what an earlier local specialist evaluation (FirstLight_CR fork, evaluations/L11-hog2-vs-general/identity.json, tower_troop0_id 159000000) used. Every card and form exists in crforge 16.635.8; no substitution.",
+ "cards": [
+  "Cannon (Evo)",
+  "Skeletons (Evo)",
+  "Musketeer (Hero)",
+  "Hog Rider",
+  "Fireball",
+  "Ice Golem",
+  "Ice Spirit",
+  "The Log"
+ ],
+ "tower": "Tower Princess",
+ "crforge": {
+  "cards": [
+   "Cannon",
+   "Skeletons",
+   "Musketeer",
+   "HogRider",
+   "Fireball",
+   "IceGolemite",
+   "IceSpirits",
+   "Log"
+  ],
+  "forms": [
+   "evo",
+   "evo",
+   "hero",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ],
+  "tower": "King_PrincessTowers"
+ },
+ "native": {
+  "engine": "15.535.13 (catalogs 15.535.86)",
+  "deck": [
+   27000000,
+   26000010,
+   26000014,
+   26000021,
+   28000000,
+   26000038,
+   26000030,
+   28000011
+  ],
+  "form_availability": [
+   1,
+   1,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "tower_troop_id": 159000000,
+  "levels": "PPO trained at battle levels 11 and 16, an exact 50/50 split per batch (native_runner/training/v4/matchmaking.py BATTLE_LEVELS). The board plays level 11 (in the training mix)."
+ }
+}

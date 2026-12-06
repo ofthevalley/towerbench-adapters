@@ -1,0 +1,35 @@
+# TowerBench adapter manifest (spec_v0 §8.5).
+name = "royalefish_b_general_12m_424k"
+version = "0.1.1"
+author = "TowerBench operators (run through our adapter)"
+licence = "Apache-2.0 (RoyaleFish); adapter source MIT (this repository)"
+
+[checkpoint]
+repository = "https://github.com/fabiospalla9-tech/RoyaleFish"
+commit = "706c5c9acfdba50dd901a8d21014f8eba8b9d96d"   # the checkout the adapter imports (RF_HOME)
+file = "models/B-general-12m-424k.pt"
+sha256 = "83d550fdcf6aae2d08f0da4bfc93245a79120d69878e7ee55d997fa6159bb220"
+meta = "royalefish12m/meta.json"
+encoder = "conversion/prepare_dataset.py encode() (called, not re-implemented)"
+unit_table = "RF_TABLE=client160635007_20261103"
+
+[engine]
+home = "RoyaleSim 0.1.55 (royalesim wheel), rl_env.Battle runner"
+ladder = "crforge v16.635.13-range-16.635.10-16.635.13, tables 16.635.8, field registry 1.1"
+
+[decision]
+rate_ticks = 10            # 500 ms: RoyaleFish's rl_env.DECISION_TICKS; other crforge decisions answer the wait
+gate = "rl_env.Battle.can_play: no own command waiting and a card or ability affordable"
+forced_play = "RoyaleFish X rule (league_common._act): first card forced at full elixir if none played yet"
+sampling = "league_common._act re-implemented on the model's forward; torch.Generator seeded per seat"
+legal_mask = "RF masks A/R AND crforge slot mask; RF cell mask AND crforge landing tiles (mask rule 2)"
+
+[hidden_information]
+reads = "seat and public fields only"
+whitelisted_hidden = ["enemy.ability.champion.true", "enemy.ability.state.true", "enemy.ability.cooldown_ms.true", "enemy.ability.charges.true"]
+whitelist_reason = "open_questions.md 2 Dec: enemy champion ability charge is public (fixed countdown); reduced to RF's (avail, active) without the enemy's elixir"
+blanked = ["enemy elixir", "enemy hand", "enemy next card", "enemy evolution progress"]
+
+[parity]
+report = "out/paired2.json (not included), summary in NOTES.md"
+audit = "out/audit.json: hidden fields scrambled, model input bit-identical"

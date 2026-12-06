@@ -1,0 +1,169 @@
+{
+ "games": [
+  {
+   "seed": 9300,
+   "deck": 93,
+   "compared": 59,
+   "identical": 59,
+   "hand_fields_skipped_other_deal": 59,
+   "shared_card_tiles_identical": [
+    177,
+    177
+   ],
+   "elixir_clock_identical": [
+    59,
+    59
+   ],
+   "first_difference": null,
+   "fields_differing": {},
+   "stopped": "seat 1 could not copy at tick 380"
+  },
+  {
+   "seed": 9301,
+   "deck": 142,
+   "compared": 17,
+   "identical": 17,
+   "hand_fields_skipped_other_deal": 17,
+   "shared_card_tiles_identical": [
+    0,
+    0
+   ],
+   "elixir_clock_identical": [
+    17,
+    17
+   ],
+   "first_difference": null,
+   "fields_differing": {},
+   "stopped": "seat 1 could not copy at tick 170"
+  },
+  {
+   "seed": 9302,
+   "deck": 120,
+   "compared": 17,
+   "identical": 17,
+   "hand_fields_skipped_other_deal": 17,
+   "shared_card_tiles_identical": [
+    34,
+    34
+   ],
+   "elixir_clock_identical": [
+    17,
+    17
+   ],
+   "first_difference": null,
+   "fields_differing": {},
+   "stopped": "seat 1 could not copy at tick 170"
+  },
+  {
+   "seed": 9303,
+   "deck": 154,
+   "compared": 5,
+   "identical": 5,
+   "hand_fields_skipped_other_deal": 5,
+   "shared_card_tiles_identical": [
+    10,
+    10
+   ],
+   "elixir_clock_identical": [
+    5,
+    5
+   ],
+   "first_difference": null,
+   "fields_differing": {},
+   "stopped": "seat 1 could not copy at tick 110"
+  },
+  {
+   "seed": 9304,
+   "deck": 59,
+   "compared": 127,
+   "identical": 17,
+   "hand_fields_skipped_other_deal": 111,
+   "shared_card_tiles_identical": [
+    350,
+    350
+   ],
+   "elixir_clock_identical": [
+    111,
+    111
+   ],
+   "first_difference": {
+    "tick": 225,
+    "fields": [
+     "nodes",
+     "cells",
+     "opponent_play_values"
+    ],
+    "detail": {
+     "nodes": {
+      "max_abs": 0.015625,
+      "first_index": [
+       0,
+       0
+      ],
+      "values": [
+       0.4166666567325592,
+       0.41661110520362854
+      ],
+      "columns": [
+       0,
+       1
+      ]
+     },
+     "cells": {
+      "max_abs": 18.0,
+      "first_index": [
+       0
+      ],
+      "values": [
+       25.0,
+       7.0
+      ],
+      "columns": [
+       0
+      ]
+     },
+     "opponent_play_values": {
+      "max_abs": 5.555152893066406e-05,
+      "first_index": [
+       0,
+       2
+      ],
+      "values": [
+       0.4166666567325592,
+       0.41661110520362854
+      ],
+      "columns": [
+       2,
+       3
+      ]
+     }
+    }
+   },
+   "fields_differing": {
+    "nodes": 110,
+    "cells": 74,
+    "opponent_play_values": 110,
+    "positions": 14
+   },
+   "stopped": "battle ended"
+  },
+  {
+   "seed": 9305,
+   "deck": 77,
+   "compared": 13,
+   "identical": 13,
+   "hand_fields_skipped_other_deal": 13,
+   "shared_card_tiles_identical": [
+    26,
+    26
+   ],
+   "elixir_clock_identical": [
+    13,
+    13
+   ],
+   "first_difference": null,
+   "fields_differing": {},
+   "stopped": "seat 1 could not copy at tick 150"
+  }
+ ]
+}
