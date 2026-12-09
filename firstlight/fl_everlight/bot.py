@@ -33,7 +33,15 @@ PLAY_DELAY_TICKS = 20
 class EverlightBot:
     """One seat of one crforge battle."""
 
-    def __init__(self, vector, seat, decks, slots, episode_id="crforge", threads=1, device="cpu"):
+    def __init__(self, vector, seat, decks, slots, episode_id="crforge", threads=1, device="cpu",
+                 decoding="argmax", seed=0):
+        """decoding: "argmax" (the model's deterministic act, FirstLight's evaluation default) or "sample"
+        (sample_for_ppo_rollout at the checkpoint's own PPO temperatures, as the model was trained; torch's
+        generator is reseeded from ``seed`` at every decision, so a game repeats)."""
+        if decoding not in ("argmax", "sample"):
+            raise ValueError(f"decoding {decoding!r}: argmax or sample")
+        self.decoding = decoding
+        self.seed = int(seed)
         self.seat = seat
         self.s = vector.schema
         voc = vector.metadata["vocabulary"]
@@ -137,7 +145,12 @@ class EverlightBot:
             return 0
         t1 = time.perf_counter()
         start = torch.tensor([self.first], dtype=torch.bool, device=self.device)
-        output = self.model.act(batch.to_model_input(self.device), self.state, episode_start=start, validate=False)
+        if self.decoding == "sample":
+            torch.manual_seed((self.seed * 1_000_003 + self.stats["decisions"]) % (1 << 62))
+            output = self.model.sample_for_ppo_rollout(batch.to_model_input(self.device), self.state,
+                                                       episode_start=start, validate=False)
+        else:
+            output = self.model.act(batch.to_model_input(self.device), self.state, episode_start=start, validate=False)
         self.stats["infer_ms"] += (time.perf_counter() - t1) * 1000
         self.stats["decisions"] += 1
         decoded = decode_action_sequence_v4(
