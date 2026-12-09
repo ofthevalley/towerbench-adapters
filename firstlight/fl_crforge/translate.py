@@ -61,6 +61,11 @@ def base_card(cid):
     return maps()["evo_card_base"].get(cid, cid)
 
 
+# crforge tower rows -> the V4 tensorizer's tower troop ids (tensorizer.TOWER_TROOP_TYPE)
+TOWER_TROOP = {"King_PrincessTowers": 159_000_000, "King_CannonTowers": 159_000_001,
+               "King_KnifeTowers": 159_000_002, "King_ChefTowers": 159_000_004}
+
+
 class SeatTranslator:
     """crforge seat observation + mask -> ObservationV1 mapping (dict), for one seat of one battle."""
 
@@ -78,6 +83,8 @@ class SeatTranslator:
         self.slots = [list(slots[o]) for o in (0, 1)]
         self.episode_id = episode_id
         self.flag = schema.flags
+        self.tower_troop = [TOWER_TROOP["King_PrincessTowers"]] * 2  # set_towers gives each seat's own
+
         self.prev = None
         self.first_seen = {}
         self.group_of = {}
@@ -94,6 +101,19 @@ class SeatTranslator:
         self.seq = 0
         self.base_full_bar = None
         self.stats = defaultdict(int)
+
+    def set_towers(self, towers):
+        """towers: per seat, the crforge tower row of the deck (``Game.towers``), dealt openly with the decks.
+        Each princess tower then carries its seat's real tower troop id (an unknown row raises)."""
+        self.tower_troop = [TOWER_TROOP[t] for t in towers]
+
+    def _tower_troop_id(self, owner, king):
+        """FirstLight's own rule (battle_env._tower_troop_id): the Royal Chef sits on the king tower and the side
+        towers keep Tower Princesses; any other troop is on the side towers, and the king tower has none."""
+        configured = self.tower_troop[owner]
+        if configured == TOWER_TROOP["King_ChefTowers"]:
+            return configured if king else TOWER_TROOP["King_PrincessTowers"]
+        return None if king else configured
 
     # ---- small readers
     def h(self, obs, name, k=0):
@@ -200,7 +220,7 @@ class SeatTranslator:
             cur["tgt"][tid] = visible_target
             towers.append({"entity_id": tid, "owner": owner, "tower_kind": TOWER_KIND[tid % 3], "position": list(pos),
                            "hitpoints": max(0.0, hp), "max_hitpoints": mhp,
-                           "tower_troop_id": None if tid % 3 == 0 else 159000000, "shield": 0.0, "active": hp > 0,
+                           "tower_troop_id": self._tower_troop_id(owner, tid % 3 == 0), "shield": 0.0, "active": hp > 0,
                            "visible_target": visible_target, "status": [],
                            "effect_states": self._effects(r, tid, owner, prev, cur, ev, tick) if r is not None else [],
                            "attack_state": self._attack(r, visible_target) if r is not None and hp > 0 else None})

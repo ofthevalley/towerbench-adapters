@@ -43,7 +43,7 @@ for p in (RF / "conversion", RF / "training", RF):
 import prepare_dataset as P  # noqa: E402  RoyaleFish's encoder (imports royalesim for its vocabulary only)
 import royalesim  # noqa: E402
 
-ADAPTER_VERSION = "0.1.0"
+ADAPTER_VERSION = "0.1.1"
 LAND = 20                 # RoyaleFish's COMMAND_DELAY; the ladder's play delay is the same 20 ticks
 DECISION_TICKS = 10       # RoyaleFish's rl_env.DECISION_TICKS
 HISTORY = 160             # rl_env.MAXH: the last 160 plays of the match
@@ -355,7 +355,7 @@ class RoyaleFishAdapter:
 
     def enemy_buttons(self, F, seat, e, idx):
         """The enemy's ability rows, reduced to what the ladder rules public: whether the button is up (a champion
-        stands, a charge is left, nothing pending, no cooldown left) and whether the champion is casting (its
+        stands, a charge is left, no cooldown left; a tap still waiting out its delay is not shown) and whether the champion is casting (its
         unit's state, shown). The state is read only through this reduction: a NotEnoughElixir state, which follows
         the cooldown check, reads as up, exactly as Ready does, so nothing of the enemy's elixir gets through."""
         if not self.enemy_ability:
@@ -371,8 +371,13 @@ class RoyaleFishAdapter:
             # The engine works the state out in a fixed order: absent, no charges, pending, cooldown, THEN short of
             # elixir, then casting, disabled, ready. Every state from "short of elixir" on reads as up and not
             # active, so the enemy's elixir never shows; the states before it are fixed by the champion's own
-            # history (a charge used, an ability pending, the fixed cooldown), which the ladder rules public.
-            used = stt in (AB_PENDING, AB_ALLCONSUMED) or charges == 0
+            # history (a charge used, the fixed cooldown), which the ladder rules public. A tapped ability is not:
+            # until it runs (the 20-tick command delay) it is a pending command (spec_v0 §4.3), so the slot reads
+            # as it did just before the tap: up (a tap needs a ready ability) and no charge used.
+            if stt == AB_PENDING:
+                out.append((1, 0, 0, -1, k))
+                continue
+            used = stt == AB_ALLCONSUMED or charges == 0
             up = stt in (AB_READY, AB_NOELIXIR, AB_CASTING, AB_DISABLED) and cd <= 0
             out.append((1 if up else 0, 1 if used and stt not in (0, AB_ABSENT, AB_DEPLOYING) else 0, 0, -1, k))
         return out
