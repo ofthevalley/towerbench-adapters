@@ -126,6 +126,53 @@ Run:
   `LADDER` is the folder holding the ladder's `crforge/` and `eval/` folders (default: the folder holding this repository).
 - Checks: `crrl/tests/checks.py`.
 
+## clashformer
+
+| | |
+|---|---|
+| Model | ClashFormer v4 (`v4_policy_best.pt` + `v4_gate_best.pt`), generalist, crforge-native |
+| Upstream | [huggingface.co/azygod/clashformer-v2](https://huggingface.co/azygod/clashformer-v2), commit `13c7b62` |
+| Licence | Apache-2.0 |
+| Data version | trained on crforge game data 17.456.261209: give the roster entry `"vocabulary": "17.456.261209"` |
+
+`clashformer_tb.py` only adds TowerBench's `Bot` base class to the author's `ClashFormerV4Bot`. The model reads card
+and unit ids in 17.456.261209's numbering; in TowerBench's 16.635.8 battles the runner translates them by name
+(see "Data versions" below). Without the translation it scores 6/24 against crforge's ScriptedBot, with it 22/24
+(`clashformer/NOTES.md`).
+
+## golemsmash
+
+| | |
+|---|---|
+| Model | GolemSmash (`model.onnx`), generalist and Golem specialist |
+| Upstream | [huggingface.co/willyy5/GolemSmash](https://huggingface.co/willyy5/GolemSmash), commit `f1fc2be` |
+| Licence | MIT |
+
+The author's `bot.py` is already a TowerBench bot on crforge 16.635.8: no adapter, only the roster entries
+(`golemsmash/NOTES.md`).
+
+## lightprobe
+
+| | |
+|---|---|
+| Model | Light Probe v7 (`v7_upd_300.pt`), Graveyard specialist, a fine-tune of FirstLight Everlight |
+| Upstream | [github.com/axiomgitt/Light-Probe-Clash-Royale](https://github.com/axiomgitt/Light-Probe-Clash-Royale), commit `217237d6`; weights on HF `axiomgitt/clash-royale-graveyard-ai` |
+| Licence | MIT |
+| Deck | Evo Furnace, Evo Knight, Ice Wizard hero, Barbarian Barrel, Goblin Hut, Graveyard, Poison, Skeletons (`lightprobe/deck11.json`) |
+
+Same code as Everlight; runtime `firstlight/fl_lightprobe/` (Everlight's bot with the Light Probe weights,
+migrated to 16.635 with `firstlight/tools/migrate_everlight.py`; `LP_MODEL` points at the migrated file).
+Notes and the smoke script: `lightprobe/`.
+
+## Data versions
+
+crforge numbers cards and entities by sorting the row names of one game data version's tables, and the numbering
+changes between versions (a row added or removed moves every later id). TowerBench's battles run on 16.635.8. A bot
+trained on another data version declares it in its roster entry (`"vocabulary": "<data version>"`) and the
+TowerBench runner translates every id of its observation by name ([towerbench-eval](https://github.com/ofthevalley/towerbench-eval),
+`towerbench/vocab.py`, name lists in `pool/vocabularies/`). If your bot was trained on crforge main after
+1 Dec 2026, it is probably on 17.456 data: say which version when you submit it.
+
 ## Licence
 
 The adapter code in this repository is MIT (`LICENSE`). The models and upstream code keep their own licences

@@ -7,3 +7,6 @@ buttercup: Buttercup by B). Buttercup e8 model and live_bot code, huggingface.co
 royalefish: RoyaleFish models and code, github.com/fabiospalla9-tech/RoyaleFish, Apache-2.0; not included.
 firstlight: FirstLight CR models and native_runner code, github.com/Jaasssoooonnnnn/FirstLight_CR, Apache-2.0; not included.
 crrl: cr-rl-public model and cr_ai code, github.com/Superbaaaaber/cr-rl-public, MIT; not included.
+clashformer: ClashFormer v4 model and crforge_v4_bot.py, huggingface.co/azygod/clashformer-v2, Apache-2.0; not included.
+golemsmash: GolemSmash model and bot.py, huggingface.co/willyy5/GolemSmash, MIT; not included.
+lightprobe: Light Probe model and code, github.com/axiomgitt/Light-Probe-Clash-Royale, MIT; not included. Its runtime uses FirstLight CR code (Apache-2.0, above).

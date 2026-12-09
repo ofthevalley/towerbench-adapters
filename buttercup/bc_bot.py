@@ -18,8 +18,9 @@ from towerbench.bots import PerSeatBot  # noqa: E402
 
 class Buttercup(PerSeatBot):
     def __init__(self, interval_ticks: int = 10, threads: int = 1, frame: str | None = None,
-                 aliases: bool = True):
+                 aliases: bool = True, decoding: str = "sample"):
         super().__init__()
+        self.decoding = decoding
         self.interval = int(interval_ticks)
         self.frame = frame or BC.FRAME
         self.aliases = aliases
@@ -32,7 +33,7 @@ class Buttercup(PerSeatBot):
         self.static = BC.Static(self.layout, model=self.model, frame=self.frame, aliases=self.aliases)
 
     def new_player(self, env, seat, game):
-        ad = BC.SeatAdapter(self.static, interval_ticks=self.interval)
+        ad = BC.SeatAdapter(self.static, interval_ticks=self.interval, decoding=self.decoding)
         ad.rng = game.rng
         return ad
 
@@ -58,8 +59,10 @@ class Buttercup(PerSeatBot):
                 "source": f"huggingface.co/beeahk/buttercup-clash-royale-ai-model@{BC.SOURCE_SHA}",
                 "adapter_version": BC.ADAPTER_VERSION, "adapter_file_sha256": self.adapter_sha,
                 "frame": self.frame, "interval_ticks": self.interval, "aliases": self.aliases,
-                "decoding": "sample gate, then a legal hand card, then a legal tile (spatial_outcome_policy.choose "
-                            "order), temperature 1, the seat's generator"}
+                "decoding": ("sample gate, then a legal hand card, then a legal tile (spatial_outcome_policy.choose "
+                             "order), temperature 1, the seat's generator") if self.decoding == "sample" else
+                            ("TowerBench test setting, not the author's: gate sampled at temperature 1 with the seat's "
+                             "generator, then the card and the tile by argmax")}
 
 
 def make(**kw):

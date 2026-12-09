@@ -27,7 +27,8 @@ What the adapter supplies, and where the author's code has no rule, what it chos
 - the frame (``FRAME``), settled empirically (NOTES.md);
 - the decoding: the author's ``spatial_outcome_policy.choose`` order (sample the gate, then a card among the
   legal hand cards, then a tile among the card's legal tiles), at the checkpoint's temperature 1, with the seat's
-  own random generator;
+  own random generator. ``decoding="greedy"`` (a TowerBench test setting, NOT the author's) still samples the gate
+  but takes the card and the tile by argmax;
 - the decision interval (``interval_ticks``): the model is called on ticks that are multiples of it, and the adapter
   answers the wait on the others.
 """
@@ -160,9 +161,12 @@ class SeatAdapter:
     name = "buttercup-e8"
     version = ADAPTER_VERSION
 
-    def __init__(self, static: Static, interval_ticks: int = 10, keep_inputs: bool = False):
+    def __init__(self, static: Static, interval_ticks: int = 10, keep_inputs: bool = False, decoding: str = "sample"):
+        if decoding not in ("sample", "greedy"):
+            raise ValueError(f"decoding {decoding!r}: sample or greedy")
         self.S = static
         self.interval = int(interval_ticks)
+        self.pick = _draw if decoding == "sample" else _argmax
         self.keep_inputs = keep_inputs
         self.events: list[dict] = []          # public plays both sides, model frame, causal
         self.enemy: dict[int, dict] = {}      # enemy play number -> event (shared object with self.events)
@@ -397,8 +401,8 @@ class SeatAdapter:
         choice = _draw(pg, rng)
         if choice == 1:
             legal_rows = positions.any(1)
-            c = _draw(_softmax(np.where(legal_rows, cards, -np.inf)), rng)
-            t = _draw(_softmax(np.where(positions[c], self.tiles(state, batch, c), -np.inf)), rng)
+            c = self.pick(_softmax(np.where(legal_rows, cards, -np.inf)), rng)
+            t = self.pick(_softmax(np.where(positions[c], self.tiles(state, batch, c), -np.inf)), rng)
             seat_tile = int(self.S.seat_of_model_tile[t])
             s = slot_of_row[c]
             name = filled["own"]["hand"][c]["card"]
@@ -434,6 +438,11 @@ def _draw(p, rng) -> int:
     cdf = np.cumsum(p)
     u = rng.random() * cdf[-1]
     return int(min(np.searchsorted(cdf, u, side="right"), len(p) - 1))
+
+
+def _argmax(p, rng=None) -> int:
+    """The most likely index (first on ties); draws nothing from the generator."""
+    return int(np.argmax(p))
 
 
 def split_obs(obs, layout: Layout):

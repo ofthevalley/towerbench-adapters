@@ -189,6 +189,24 @@ Ranges give the two games.
 | 5. Determinism | The same 2 games run twice through the runner: identical actions and state hashes (`out/determinism_*.jsonl`). |
 | 6. Conformance | No errors, faults or illegal actions in any game here. In the runner: 116 games (100 sweep and follow-up, 10 head-to-head, 2 smoke, 4 determinism) plus the 4 timing games in §6. Outside it: 4 audit games and 6 symmetry games. Buttercup made 0 illegal actions and 0 bot errors, and no game had a fault. With the deadline enforced (§6 only), 3 decisions in the 2-core run were late. |
 
+## 7b. Strength audit (6 Dec 2026)
+
+Buttercup rated low on the board: generalist 750; specialist main deck 904; Hog 2.6 454. The author reports 11k trophies, but that was with a search, Hog and Goblin Barrel reflexes and tower-finisher rules, none of which is published.
+
+**Fidelity.** On human replays the card log-likelihood (−0.855) is at the author's validation level. The frame is settled (§4), and the read set and actions pass (§7). Replays of 12 Hog 2.6 games show sensible placements: Hog Rider at the bridge in 40 of 54 plays, and Fireball in front of the enemy towers. No translation fault was found.
+
+**Ablation.** Main deck (pool 115) against Lily Baseline, 30 matchups (60 games) per variant, identical seeds and opponent decks, deadline enforced, no late decisions:
+
+| Variant | W-L | Crowns for–against |
+|---|---|---|
+| As published (alias on, temperature-1 sampling) | 21-39 | 0.83–1.35 |
+| BarbLog alias off | 30-30 | 0.90–0.95 |
+| Argmax card and tile (gate sampled) | 38-22 | 1.33–0.73 |
+
+**Decision (6 Dec 2026):** rate it the creator's way, as published, with the alias and sampling. Improving it is up to the author.
+
+The greedy setting stays a test option (`decoding="greedy"`); the board uses the default.
+
 ## 8. What blocks rating, and what to ask the author
 
 Nothing blocks rating the bare model. Before it is listed:
