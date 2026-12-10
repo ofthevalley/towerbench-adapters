@@ -21,10 +21,20 @@ the checks and their results. `buttercup/`, `crrl/` and `royalefish/` also have 
   `--tables` arguments or from `CRF_INSTALL` / `CRF_TABLES`.
 - The TowerBench runner package (`towerbench`) and its deck pool for the scripts that play ladder games.
 - Ladder settings: decisions every 5 ticks, level 11, crforge's 20-tick play delay, mask rule 2 (landing tiles).
+- Decision deadline: since 9 Dec 2026 the board is CPU only, one core per bot seat and 2,200 ms per decision on the
+  reference core, scaled by CPU speed ([towerbench-eval](https://github.com/ofthevalley/towerbench-eval), README, Rules). Timings
+  in the notes from before that date were taken under the earlier rule (one GPU per seat, 250 ms).
 
 ## buttercup
 
 **Buttercup by B)**
+
+The board's Buttercup entries (since 7 Dec 2026) run **the author's own crforge adapter**, `buttercup_crforge.py`
+(`buttercup_crforge:make_bot`) at upstream commit `28427bf50fe9c321efa440de50410b681a4baa5b` (sha256 `9fb1219f…`),
+with its default settings (play gate 0.45, leak guard 5 s, board advance 850 ms): the bare model, without the author's
+live search. It is not in this repository; take it from the upstream repository. The adapter below (`bc_crforge.py`)
+is TowerBench's own, written before the author's was published; it played the first Buttercup entries (up to run 14),
+which the author's adapter replaced from run 15. It stays here as a reference and for its checks.
 
 | | |
 |---|---|
@@ -92,7 +102,7 @@ unchanged (NOTES.md).
 | FirstLight General (generalist) | main, General, ONNX export of the 16.635 migration | `1e0464cfc8f78776e1f480bc9535d266d4e7f34b7e5bc277f775a8d7fe9d9a53` | any |
 | FirstLight IL (generalist) | main, IL, same route | `4b494a190e4930ecfe16434e45b1931e612532f0d0b1fffd0e42649767f3c491` | any |
 | FirstLight Active IL (generalist) | main, Active IL, same route | `062d28b5cb5d924caccf78a39b8ba8bdfa201bd681c516b5b7fb51f0fa97ac15` | any |
-| FirstLight Everlight (generalist) | `yes-delay`, `checkpoints/Everlight/v15-general-il100-kl5e-2-v80.pt` (sha256 `39e3a6e9929227aea0ad9841c5aa050ac10fa0061b8aa969708331a0f73adf12`), migrated | `d906e131288f810b6409f6760b4b080dc66ba3ce42829ce89fe96db9d9e70965` | any |
+| FirstLight Everlight (generalist) | `yes-delay`, `checkpoints/Everlight/v15-general-il100-kl5e-2-v80.pt` (sha256 `39e3a6e9929227aea0ad9841c5aa050ac10fa0061b8aa969708331a0f73adf12`), migrated; on the board with `decoding="sample"` (see Run) | `d906e131288f810b6409f6760b4b080dc66ba3ce42829ce89fe96db9d9e70965` | any |
 | `spec-fl-hog26-s2` (specialist) | main `4c82496`, `checkpoints/2_6hog_expert/hog26-specialist2.pt` (sha256 `dcd4f272f7c2277c32a6008a489d2995bf4d507a80053ac04140673d43976186`), migrated (`c3d387a32d870646e50ffdb48d497264757b03321d5ee2fed2f7abb404c2d809`) and exported | `5627e48c403aa5405370cf74721e3ea8aeb7b1b97a860269abf92f0caa9a0a01` | Evo Cannon, Evo Skeletons, Hero Musketeer, Hog Rider, Ice Golem, Ice Spirit, Fireball, The Log; Tower Princess (`firstlight/spec_deck.json`) |
 
 Run:
@@ -101,7 +111,10 @@ Run:
   points at the bundle laid out in `fl_crforge/runtime.py` (the numpy tensorizer and decoder, the 16.635 card
   package and the ONNX models); `FL_MODEL` picks the model. Example loop: `fl_crforge/harness.py`.
 - Everlight: `fl_everlight.bot.EverlightBot`, bundle in `EV_BUNDLE` (made by `tools/stage_everlight.py` and
-  `tools/migrate_everlight.py`), plus `FL_BUNDLE` for the shared translator.
+  `tools/migrate_everlight.py`), plus `FL_BUNDLE` for the shared translator. `decoding="argmax"` (default) is the
+  model's deterministic act, FirstLight's evaluation default; `decoding="sample"` samples at the checkpoint's own PPO
+  temperatures, as the model was trained, with torch reseeded from `seed` every decision. Since 9 Dec 2026 the board
+  plays Everlight and Light Probe sampled (both re-placed from zero as new entries).
 - Hog specialist: `fl_hogspec/`, bundle in `HS_BUNDLE` (made by `hogspec_tools/`), plus `FL_BUNDLE`.
 - Tests: `tests/` (`paired_native.py`, `live_checks.py`, `smoke_games.py`, `smoke_everlight.py`, `smoke_hogspec.py`,
   `hogspec_checks.py`); they take crforge's install and tables from arguments or `CRF_INSTALL` / `CRF_TABLES`.
@@ -162,6 +175,7 @@ The author's `bot.py` is already a TowerBench bot on crforge 16.635.8: no adapte
 
 Same code as Everlight; runtime `firstlight/fl_lightprobe/` (Everlight's bot with the Light Probe weights,
 migrated to 16.635 with `firstlight/tools/migrate_everlight.py`; `LP_MODEL` points at the migrated file).
+The board plays it with `decoding="sample"`, as Everlight (entry `spec-lightprobe-v7-sample`).
 Notes and the smoke script: `lightprobe/`.
 
 ## Data versions

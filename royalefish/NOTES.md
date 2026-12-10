@@ -179,6 +179,6 @@ Files:
 | mgiant-v3634 | ScriptedBot | CPU only, Xeon 6242 | 19-0-1 | 0 / 0 | 0 | 0 | 0 | 7.2 / 22.2, 29.1 / 147 |
 | mgiant-v3634 | Lily IL | CPU only, Xeon 6242 | 12-1-7 | 0 / 0 | 0 | 0 | 0 | 6.6 / 20.0, 32.4 / 69 |
 
-- **Hog on 1 core alone:** it fits the deadline but misses about 0.6% of decisions (spikes up to 432 ms). That is under the 5% listing limit but not zero, so run it on a GPU, as the board does.
+- **Hog on 1 core alone:** it fits the deadline but misses about 0.6% of decisions (spikes up to 432 ms). That is under the 5% listing limit but not zero. This was measured under the earlier 250 ms rule; since 9 Dec 2026 the board is CPU only with a 2,200 ms deadline on the reference core, far above these times.
 - **Minion Giant:** its latency is per 5-tick call; its own 10-tick rhythm answers half the calls with an instant wait.
 - **Engine refusals seen (hog):** START_COOLDOWN, and ability run codes 1006 and 1014. These are the same kinds as the generalist entries.

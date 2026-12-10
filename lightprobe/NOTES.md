@@ -6,6 +6,9 @@ Source: [github.com/axiomgitt/Light-Probe-Clash-Royale](https://github.com/axiom
 
 The runtime is `../firstlight/fl_lightprobe/` (Everlight's adapter, unchanged, with the Light Probe weights).
 
+On the board since 9 Dec 2026: `decoding="sample"` (the checkpoint's own PPO temperatures), entry
+`spec-lightprobe-v7-sample`, placed from zero; the earlier argmax entry `spec-lightprobe-v7` is no longer rated.
+
 ## Files
 
 | Path | What |

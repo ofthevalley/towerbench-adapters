@@ -195,7 +195,9 @@ shuffles decks, so it changes nothing). All cards and forms exist in crforge 16.
 recorded upstream (empty `extra`, no published deck pool); Tower Princess is FirstLight's default. PPO used
 levels 11 and 16 (50/50); the board plays 11. Like General, it trained on main **without** the 20-tick delay.
 
-**Decoding.** As FirstLight's `evaluate.py` default (no `--sample`): the deterministic V4 decoder; first play of the
+**Decoding.** Since 9 Dec 2026 the board plays Everlight with `decoding="sample"` (`sample_for_ppo_rollout` at the
+checkpoint's own PPO temperatures, torch reseeded from the seat's seed each decision), re-placed from zero. The
+default, used before, is FirstLight's `evaluate.py` default (no `--sample`): the deterministic V4 decoder; first play of the
 decoded sequence; first decision at tick 90. Same handicaps and neutral fills as General (above).
 
 **Safety.** The `.pt` was inspected with `pickletools` first (globals: `collections.OrderedDict`,
